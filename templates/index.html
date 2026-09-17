@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow — Where teams ship the work that matters</title>
+  
+  <!-- Google Fonts: Editorial Serif + Clean Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet & Favicon -->
+  <link rel="icon" type="image/x-icon" href="/static/taskflow.ico">
+  <link rel="stylesheet" href="/static/css/style.css?v=20260912">
+</head>
+<body>
+
+  <!-- ==================== 1. LOGIN SCREEN OVERLAY ==================== -->
+  <div id="login-view" class="login-container">
+    <!-- Left Hero Banner -->
+    <div class="login-hero">
+      <div class="brand-logo">
+        <div class="logo-circle">TF</div>
+        <span class="brand-name">TaskFlow</span>
+      </div>
+
+      <div class="hero-content">
+        <h1 class="hero-title">Where teams<br>ship the work<br><span class="hero-highlight">that matters.</span></h1>
+        <p class="hero-subtitle">Plans, priorities, and people in one clean workspace. Get out of tools, back into work.</p>
+        
+        <div class="value-props">
+          <div class="value-item">
+            <div class="check-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <span>Bento-style dashboards that surface what's overdue</span>
+          </div>
+          <div class="value-item">
+            <div class="check-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <span>Role-based access — Owner, Manager, Viewer</span>
+          </div>
+          <div class="value-item">
+            <div class="check-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <span>Team workload views to spot burnout early</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Login Form -->
+    <div class="login-form-wrapper">
+      <div class="login-card">
+        <div class="workspace-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+          Demo workspace
+        </div>
+
+        <h2 class="welcome-title">Welcome back.</h2>
+        <p class="welcome-subtitle">Sign in to continue to your workspace.</p>
+
+        <form id="login-form" class="auth-form" onsubmit="handleLogin(event)">
+          <div class="form-group">
+            <label for="login-email">Work email or Username</label>
+            <input type="text" id="login-email" required value="alex.morgan@taskflow.dev" placeholder="name@taskflow.dev">
+          </div>
+
+          <div class="form-group">
+            <div class="label-row">
+              <label for="login-password">Password</label>
+              <a href="#" class="forgot-link" onclick="fillDemoCredentials('Owner'); return false;">Forgot?</a>
+            </div>
+            <div class="password-input-wrapper">
+              <input type="password" id="login-password" required value="Owner@2026!" placeholder="••••••••••">
+              <button type="button" class="btn-toggle-password" onclick="togglePasswordVisibility('login-password', this)" title="Show/Hide password">👁️</button>
+            </div>
+          </div>
+
+          <button type="submit" id="btn-login-submit" class="btn-primary-sign">Sign in</button>
+        </form>
+
+        <div id="login-error" class="login-error-msg" style="display: none;"></div>
+
+        <!-- Demo Credentials Box -->
+        <div class="demo-credentials-box">
+          <div class="demo-cred-header">Demo credentials (Click to autofill)</div>
+          
+          <div class="cred-row" onclick="fillDemoCredentials('Owner')" title="Click to autofill Owner">
+            <span class="cred-role">Owner</span>
+            <span class="cred-email">alex.morgan@taskflow.dev</span>
+            <span class="cred-pwd">Owner@2026!</span>
+          </div>
+          
+          <div class="cred-row" onclick="fillDemoCredentials('Manager')" title="Click to autofill Manager">
+            <span class="cred-role">Manager</span>
+            <span class="cred-email">priya.kapoor@taskflow.dev</span>
+            <span class="cred-pwd">Manager@2026!</span>
+          </div>
+
+          <div class="cred-row" onclick="fillDemoCredentials('Marcus')" title="Click to autofill Marcus Feld">
+            <span class="cred-role">Marcus (Member)</span>
+            <span class="cred-email">marcus@taskflow.dev</span>
+            <span class="cred-pwd">Viewer@2026!</span>
+          </div>
+
+          <div class="cred-row" onclick="fillDemoCredentials('Viewer')" title="Click to autofill Viewer">
+            <span class="cred-role">Viewer</span>
+            <span class="cred-email">sam.liu@taskflow.dev</span>
+            <span class="cred-pwd">Viewer@2026!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 2. MAIN APPLICATION SHELL ==================== -->
+  <div id="app-shell" class="app-layout" style="display: none;">
+    
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="brand-logo">
+          <div class="logo-circle">TF</div>
+          <span class="brand-name">TaskFlow</span>
+        </div>
+
+        <nav class="nav-menu">
+          <button class="nav-item active" onclick="switchTab('dashboard')">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
+            Dashboard
+          </button>
+          
+          <button class="nav-item" onclick="switchTab('team')">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            Team
+          </button>
+
+          <button class="nav-item" onclick="switchTab('my-tasks')">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            My Tasks
+            <span class="nav-badge" id="sidebar-my-tasks-badge" style="display: none;">0</span>
+          </button>
+          
+          <button class="nav-item" onclick="switchTab('projects')">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>
+            Projects
+          </button>
+          
+          <button class="nav-item" onclick="switchTab('calendar')">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg>
+            Calendar
+          </button>
+          
+          <!-- AI Insights Menu (Disabled per user request - uncomment to enable)
+          <button class="nav-item" onclick="switchTab('ai-insights')">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><path d="M12 6v6l4 2"/></svg>
+            AI Insights
+          </button>
+          -->
+
+          <button class="nav-item" onclick="switchTab('settings')">
+
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+            Settings
+          </button>
+        </nav>
+      </div>
+
+      <!-- User Profile Box in Sidebar -->
+      <div class="sidebar-footer">
+        <div class="user-pill-card">
+          <div class="user-subtext">Signed in as</div>
+          <div class="user-name-display" id="sidebar-user-name">Alex Morgan</div>
+          <div class="user-role-display" id="sidebar-user-role">Owner</div>
+          <button class="btn-signout" onclick="handleLogout()">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" x2="9" y1="12" y2="12"/></svg>
+            Sign out
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Content Area -->
+    <div class="main-container">
+      
+      <!-- Top Application Header -->
+      <header class="top-header">
+        <div class="search-container">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="text" id="global-search" placeholder="Search..." oninput="handleGlobalSearch(this.value)">
+        </div>
+
+        <div class="header-actions">
+          <div class="notification-wrapper">
+            <button class="icon-btn" onclick="toggleNotifications()" title="Notifications">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+              <span class="notification-badge" id="top-notification-badge" style="display: none;">0</span>
+            </button>
+
+            <!-- Notifications Popover -->
+            <div id="notifications-menu" class="popover-menu" style="display: none;">
+              <div class="popover-header-row">
+                <span class="popover-title" id="notif-header-title">Notifications</span>
+                <button class="btn-text-sm" onclick="markAllNotificationsRead()">Mark all as read</button>
+              </div>
+              <div class="popover-list" id="notifications-list">
+                <!-- Dynamically populated notifications -->
+              </div>
+            </div>
+          </div>
+
+          <button class="btn-new-task" onclick="openNewTaskModal()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" x2="12" y1="5" y2="19"/><line x1="5" x2="19" y1="12" y2="12"/></svg>
+            New task
+          </button>
+
+          <div class="user-avatar-badge" id="top-user-avatar" title="Alex Morgan">AM</div>
+        </div>
+      </header>
+
+      <!-- Main Dynamic Content Views -->
+      <main class="content-body">
+        
+        <!-- ==================== VIEW A: DASHBOARD ==================== -->
+        <section id="view-dashboard" class="page-view active">
+          
+          <div class="view-header-row">
+            <div>
+              <div class="header-date" id="current-date-label">Sunday, August 23</div>
+              <h1 class="header-serif-title" id="greeting-label">Good afternoon, Alex.</h1>
+              <p class="header-subtitle">Here's the bigger picture across your workspace this month.</p>
+            </div>
+
+            <!-- Timeframe Filter Buttons -->
+            <div class="timeframe-group">
+              <button class="time-btn" onclick="setTimeframe('today', this)">Today</button>
+              <button class="time-btn" onclick="setTimeframe('week', this)">This week</button>
+              <button class="time-btn active" onclick="setTimeframe('month', this)">This month</button>
+            </div>
+          </div>
+
+          <!-- 5 Bento Metric Cards Row -->
+          <div class="bento-grid">
+            <!-- 1. Completed Tasks (Blue Card) -->
+            <div class="metric-card card-blue">
+              <div class="card-top-row">
+                <div class="card-icon-circle blue-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </div>
+                <div class="growth-badge blue-growth">↗ +18%</div>
+              </div>
+              <div class="metric-value" id="val-completed">142</div>
+              <div class="metric-label">Tasks completed · vs last month</div>
+            </div>
+
+            <!-- 2. In Progress (White Card) -->
+            <div class="metric-card card-white">
+              <div class="card-top-row">
+                <div class="card-icon-circle light-blue-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <div class="growth-badge green-growth">↗ +4</div>
+              </div>
+              <div class="metric-value" id="val-in-progress">38</div>
+              <div class="metric-label">In progress</div>
+            </div>
+
+            <!-- 3. Overdue (White Card) -->
+            <div class="metric-card card-white">
+              <div class="card-top-row">
+                <div class="card-icon-circle light-red-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" x2="12" y1="9" y2="13"/><line x1="12" x2="12.01" y1="17" y2="17"/></svg>
+                </div>
+                <div class="growth-badge teal-growth">↗ -3</div>
+              </div>
+              <div class="metric-value" id="val-overdue">7</div>
+              <div class="metric-label">Overdue</div>
+            </div>
+
+            <!-- 4. Velocity (White Card) -->
+            <div class="metric-card card-white">
+              <div class="card-top-row">
+                <div class="card-icon-circle light-green-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+                </div>
+                <div class="growth-badge green-growth">↗ +2.1</div>
+              </div>
+              <div class="metric-value" id="val-velocity">24.6</div>
+              <div class="metric-label">Velocity · tasks/day</div>
+            </div>
+
+            <!-- 5. Active Members (Orange Card) -->
+            <div class="metric-card card-orange">
+              <div class="card-top-row">
+                <div class="card-icon-circle orange-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <div class="growth-badge dark-orange-growth">↗ +1</div>
+              </div>
+              <div class="metric-value" id="val-members">12</div>
+              <div class="metric-label">Active members</div>
+            </div>
+          </div>
+
+          <!-- Bottom Grid: Dual-Line Chart + Activity Log -->
+          <div class="dashboard-bottom-grid">
+            
+            <!-- Left Chart Card -->
+            <div class="analytics-card">
+              <div class="card-header-flex">
+                <div>
+                  <h3 class="card-title">Task completion</h3>
+                  <div class="card-subtitle">Completed vs newly opened · last 4 weeks</div>
+                </div>
+                <div class="chart-legend">
+                  <span class="legend-item" id="legend-completed-btn" onclick="toggleLegendCount('completed')" style="cursor: pointer;" title="Click to view numerical breakdown"><span class="dot dot-completed"></span> Completed (<strong id="legend-completed-count">10</strong>)</span>
+                  <span class="legend-item" id="legend-opened-btn" onclick="toggleLegendCount('opened')" style="cursor: pointer;" title="Click to view numerical breakdown"><span class="dot dot-opened"></span> Opened (<strong id="legend-opened-count">13</strong>)</span>
+                </div>
+              </div>
+
+              <div class="chart-wrapper">
+                <canvas id="taskCompletionChart"></canvas>
+              </div>
+            </div>
+
+            <!-- Right Activity Card -->
+            <div class="activity-card">
+              <div class="card-header-flex">
+                <h3 class="card-title">Activity</h3>
+                <a href="#" class="link-view-all" onclick="switchTab('team'); return false;">View all</a>
+              </div>
+
+              <div class="activity-feed" id="activity-feed-list">
+                <!-- Dynamically loaded activities -->
+              </div>
+            </div>
+
+          </div>
+
+        </section>
+
+        <!-- ==================== VIEW B: TEAM ==================== -->
+        <section id="view-team" class="page-view">
+          
+          <div class="view-header-row">
+            <div>
+              <h1 class="header-serif-title">Team</h1>
+              <p class="header-subtitle" id="team-counter-subtitle">8 members · 6 active</p>
+            </div>
+
+            <div class="btn-group-right">
+              <button class="btn-secondary" onclick="exportTeamCSV()">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                Export CSV
+              </button>
+              <button class="btn-primary-blue" onclick="openInviteModal()">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" x2="12" y1="5" y2="19"/><line x1="5" x2="19" y1="12" y2="12"/></svg>
+                Invite member
+              </button>
+            </div>
+          </div>
+
+          <!-- Team Table Card -->
+          <div class="table-card">
+            <div class="table-filter-bar">
+              <div class="table-search-box">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input type="text" id="team-search-input" placeholder="Search by name or email" oninput="filterTeamTable(this.value)">
+              </div>
+            </div>
+
+            <div class="table-scroll-wrap">
+              <table class="data-table" id="team-data-table">
+                <thead>
+                  <tr>
+                    <th style="width: 40px;"><input type="checkbox" id="select-all-team"></th>
+                    <th>Member <span class="sort-indicator">^</span></th>
+                    <th>Role</th>
+                    <th>STATUS</th>
+                    <th>Tasks</th>
+                    <th>Last active</th>
+                    <th style="width: 40px;"></th>
+                  </tr>
+                </thead>
+                <tbody id="team-table-body">
+                  <!-- Dynamically populated from SQLite -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- ==================== VIEW B-2: MY TASKS ==================== -->
+        <section id="view-my-tasks" class="page-view">
+          
+          <div class="view-header-row">
+            <div>
+              <h1 class="header-serif-title">My Tasks</h1>
+              <p class="header-subtitle">Real-time status tracking, auto-captured start times, and total duration metrics.</p>
+            </div>
+
+            <!-- Status Filter Pills -->
+            <div class="filter-pills-group">
+              <button class="filter-pill active" onclick="filterMyTasks('all', this)">All (<span id="mytasks-pill-all">0</span>)</button>
+              <button class="filter-pill" onclick="filterMyTasks('in_progress', this)">In Progress (<span id="mytasks-pill-active">0</span>)</button>
+              <button class="filter-pill" onclick="filterMyTasks('open', this)">Todo (<span id="mytasks-pill-todo">0</span>)</button>
+              <button class="filter-pill" onclick="filterMyTasks('completed', this)">Completed (<span id="mytasks-pill-done">0</span>)</button>
+            </div>
+          </div>
+
+          <!-- Quick Stats Cards for My Tasks -->
+          <div class="mytasks-stats-grid">
+            <div class="stat-card">
+              <div class="stat-label">TOTAL ASSIGNED</div>
+              <div class="stat-value" id="mytasks-stat-total">0</div>
+              <div class="stat-foot">Your workload across all projects</div>
+            </div>
+            <div class="stat-card card-active-accent">
+              <div class="stat-label">IN PROGRESS (ACTIVE)</div>
+              <div class="stat-value" id="mytasks-stat-active">0</div>
+              <div class="stat-foot">Currently ticking & tracked</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">PENDING / TODO</div>
+              <div class="stat-value" id="mytasks-stat-todo">0</div>
+              <div class="stat-foot">Queued for execution</div>
+            </div>
+            <div class="stat-card card-done-accent">
+              <div class="stat-label">COMPLETED WORK</div>
+              <div class="stat-value" id="mytasks-stat-done">0</div>
+              <div class="stat-foot" id="mytasks-stat-time-foot">Total time: 0 mins</div>
+            </div>
+          </div>
+
+          <!-- My Tasks Table Card -->
+          <div class="table-card">
+            <div class="table-filter-bar" style="display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;">
+              <div class="table-search-box">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input type="text" id="mytasks-search-input" placeholder="Search tasks..." oninput="searchMyTasks(this.value)">
+              </div>
+              <div class="view-toggle-group" style="display: flex; background: #f1f5f9; padding: 4px; border-radius: 8px; gap: 4px;">
+                <button type="button" id="btn-view-mine" class="btn-toggle-view active" onclick="switchTaskViewMode('mine')" style="padding: 0.4rem 0.9rem; font-size: 0.82rem; font-weight: 600; border-radius: 6px; border: none; cursor: pointer; background: #ffffff; color: #0f172a; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">👤 My Tasks</button>
+                <button type="button" id="btn-view-all" class="btn-toggle-view" onclick="switchTaskViewMode('all')" style="padding: 0.4rem 0.9rem; font-size: 0.82rem; font-weight: 600; border-radius: 6px; border: none; cursor: pointer; background: transparent; color: #64748b;">🌐 All Workspace Tasks</button>
+              </div>
+            </div>
+
+            <div class="table-scroll-wrap">
+              <table class="data-table my-tasks-table">
+                <thead>
+                  <tr>
+                    <th>Task & Workstream</th>
+                    <th>Priority</th>
+                    <th>Due Date</th>
+                    <th>Status</th>
+                    <th>Time Tracking & Elapsed</th>
+                    <th style="text-align: right;">Action</th>
+                  </tr>
+                </thead>
+                <tbody id="my-tasks-table-body">
+                  <!-- Dynamically populated from /api/my-tasks -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- ==================== VIEW C: PROJECTS ==================== -->
+        <section id="view-projects" class="page-view">
+          
+          <div class="view-header-row">
+            <div>
+              <h1 class="header-serif-title">Projects</h1>
+              <p class="header-subtitle">All active workstreams and their current progress.</p>
+            </div>
+          </div>
+
+          <div class="projects-grid" id="projects-card-grid">
+            <!-- 6 Project Cards rendered dynamically from SQLite -->
+          </div>
+
+        </section>
+
+        <!-- ==================== VIEW D: CALENDAR ==================== -->
+        <section id="view-calendar" class="page-view">
+          
+          <div class="view-header-row">
+            <div>
+              <h1 class="header-serif-title">Calendar</h1>
+              <p class="header-subtitle">Tasks plotted on their due dates.</p>
+            </div>
+
+            <!-- Month Switcher & Legend -->
+            <div style="display: flex; align-items: center; gap: 1.5rem;">
+              <div class="calendar-legend" style="display: flex; gap: 10px; align-items: center; font-size: 0.78rem; font-weight: 600; background: #f8fafc; padding: 4px 10px; border-radius: 6px; border: 1px solid #e2e8f0;">
+                <span style="display: flex; align-items: center; gap: 4px; color: #166534;"><span style="width: 8px; height: 8px; border-radius: 50%; background: #16a34a;"></span> Completed (Green)</span>
+                <span style="display: flex; align-items: center; gap: 4px; color: #1e40af;"><span style="width: 8px; height: 8px; border-radius: 50%; background: #2563eb;"></span> In Progress (Blue)</span>
+                <span style="display: flex; align-items: center; gap: 4px; color: #991b1b;"><span style="width: 8px; height: 8px; border-radius: 50%; background: #dc2626;"></span> Pending (Red)</span>
+                <span style="display: flex; align-items: center; gap: 4px; color: #92400e;"><span style="width: 8px; height: 8px; border-radius: 50%; background: #d97706;"></span> On Hold (Amber)</span>
+              </div>
+
+              <div class="calendar-nav" style="display: flex; align-items: center; gap: 0.5rem;">
+                <button class="cal-nav-btn" onclick="goToTodayMonth()" style="padding: 3px 8px; font-size: 0.75rem; font-weight: 600; border-radius: 4px; background: #e2e8f0; color: #334155; border: none; cursor: pointer; margin-right: 4px;" title="Go to current month">Today</button>
+                <button class="cal-nav-btn" onclick="prevMonth()">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <span class="cal-month-title" id="cal-current-month-label">Current Month</span>
+                <button class="cal-nav-btn" onclick="nextMonth()">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Calendar Matrix Card -->
+          <div class="calendar-card">
+            <div class="calendar-weekdays">
+              <div>MON</div>
+              <div>TUE</div>
+              <div>WED</div>
+              <div>THU</div>
+              <div>FRI</div>
+              <div>SAT</div>
+              <div>SUN</div>
+            </div>
+            <div class="calendar-days-grid" id="calendar-grid-cells">
+              <!-- Dynamically populated days with tasks -->
+            </div>
+          </div>
+
+        </section>
+
+        <!-- ==================== VIEW E: SETTINGS ==================== -->
+        <section id="view-settings" class="page-view">
+          
+          <div class="view-header-row">
+            <div>
+              <h1 class="header-serif-title">Settings</h1>
+              <p class="header-subtitle">Manage your profile and workspace preferences.</p>
+            </div>
+          </div>
+
+          <div class="settings-container">
+            
+            <!-- 1. Profile Card -->
+            <div class="settings-card profile-settings-card">
+              <div class="settings-card-header">
+                <h3 class="card-title">Profile</h3>
+                <span class="settings-card-subtitle" id="settings-signedin-role">Signed in as Owner</span>
+              </div>
+              
+              <form id="settings-profile-form" class="settings-profile-form" onsubmit="handleSaveProfile(event)">
+                <div class="settings-inputs-grid">
+                  <div class="form-group">
+                    <label for="settings-name-input">Full name</label>
+                    <input type="text" id="settings-name-input" required value="Alex Morgan" placeholder="e.g. Alex Morgan">
+                  </div>
+                  <div class="form-group">
+                    <label for="settings-email-input">Email</label>
+                    <input type="email" id="settings-email-input" required value="alex.morgan@taskflow.dev" placeholder="e.g. alex.morgan@taskflow.dev">
+                  </div>
+                </div>
+
+                <div class="settings-actions">
+                  <button type="submit" id="btn-save-profile" class="btn-save-changes">Save changes</button>
+                </div>
+              </form>
+            </div>
+
+            <!-- 2. Notifications Card -->
+            <div class="settings-card notifications-settings-card">
+              <div class="settings-card-header">
+                <h3 class="card-title">Notifications</h3>
+              </div>
+
+              <div class="settings-toggle-list">
+                <div class="settings-toggle-item">
+                  <div class="toggle-info">
+                    <span class="toggle-title">Email notifications</span>
+                    <span class="toggle-desc">Task assignments and status changes</span>
+                  </div>
+                  <label class="toggle-switch">
+                    <input type="checkbox" id="toggle-email-notifs" checked onchange="handleTogglePreference('email_notifs', this.checked)">
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+
+                <div class="settings-toggle-item">
+                  <div class="toggle-info">
+                    <span class="toggle-title">Mentions</span>
+                    <span class="toggle-desc">When a teammate mentions you in a comment</span>
+                  </div>
+                  <label class="toggle-switch">
+                    <input type="checkbox" id="toggle-mentions-notifs" checked onchange="handleTogglePreference('mentions_notifs', this.checked)">
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. Business Hours & Work Schedule -->
+            <div class="settings-card work-schedule-card">
+              <div class="settings-card-header">
+                <h3 class="card-title">⏰ Business Hours & Work Schedule</h3>
+                <span class="settings-card-subtitle">Global deadline & target completion calculator policy</span>
+              </div>
+              <div class="schedule-details-box" style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; margin-top: 0.75rem; background: #f8fafc; padding: 1rem; border-radius: 8px; border: 1px solid #e2e8f0;">
+                <div>
+                  <div style="font-size: 0.78rem; font-weight: 600; color: #64748b;">Daily Work Hours</div>
+                  <div style="font-size: 1rem; font-weight: 700; color: #0f172a; margin-top: 2px;">8:30 AM – 5:30 PM</div>
+                  <div style="font-size: 0.75rem; color: #94a3b8; margin-top: 2px;">(8.0 active work hours/day)</div>
+                </div>
+                <div>
+                  <div style="font-size: 0.78rem; font-weight: 600; color: #64748b;">Working Days</div>
+                  <div style="font-size: 1rem; font-weight: 700; color: #0f172a; margin-top: 2px;">Monday – Friday</div>
+                  <div style="font-size: 0.75rem; color: #94a3b8; margin-top: 2px;">(Excludes weekends & nights)</div>
+                </div>
+                <div>
+                  <div style="font-size: 0.78rem; font-weight: 600; color: #64748b;">Lunch Break</div>
+                  <div style="font-size: 1rem; font-weight: 700; color: #0f172a; margin-top: 2px;">1:00 PM – 2:00 PM</div>
+                  <div style="font-size: 0.75rem; color: #94a3b8; margin-top: 2px;">(Non-working break hour)</div>
+                </div>
+              </div>
+              <p class="settings-desc" style="margin-top: 0.75rem; font-size: 0.82rem; color: #475569;">
+                ℹ️ Target completion dates are automatically computed based on these standard 8:30 AM – 5:30 PM working hours for all employees across the workspace.
+              </p>
+            </div>
+
+            <!-- 4. Role Permissions & Workspace Info -->
+            <div class="settings-card">
+              <h3 class="card-title">Role-Based Access Control (RBAC)</h3>
+              <p class="settings-desc">Security model implemented in SQLite and verified on API routes:</p>
+              <div class="info-list">
+                <div class="info-row">
+                  <span class="role-chip chip-owner">Owner</span>
+                  <span class="info-val">Full read, write, invite, export, and manage access.</span>
+                </div>
+                <div class="info-row">
+                  <span class="role-chip chip-manager">Manager</span>
+                  <span class="info-val">Create and toggle tasks, update project workstreams.</span>
+                </div>
+                <div class="info-row">
+                  <span class="role-chip chip-viewer">Viewer</span>
+                  <span class="info-val">Read-only view across dashboard, team, and projects.</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4. Database Reset Action -->
+            <div class="settings-card danger-zone">
+              <h3 class="card-title">Reset Demo Database</h3>
+              <p class="settings-desc">Restore the database to its pristine screenshot-accurate state with all original demo records.</p>
+              <button class="btn-danger" onclick="resetDatabase()">Reset Database to Demo State</button>
+            </div>
+
+          </div>
+
+        </section>
+
+        <!-- 7. AI Insights Page View -->
+        <section id="view-ai-insights" class="page-view">
+          <div class="view-header">
+            <div>
+              <h2 class="view-title">🤖 AI Insights & Machine Learning Dashboard</h2>
+              <p class="view-subtitle">Real-time regression, classification, and NLP model performance tracking</p>
+            </div>
+            <button class="btn-secondary" onclick="loadAIInsights()">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+              Refresh Metrics
+            </button>
+          </div>
+
+          <!-- ML Model Performance Grid -->
+          <div class="ai-metrics-grid">
+            <!-- 1. Completion Time Predictor -->
+            <div class="ai-metric-card">
+              <div class="ai-card-header">
+                <span class="ai-tag tag-regressor">ML Model</span>
+                <span class="ai-model-name">Random Forest Regressor</span>
+              </div>
+              <h3 class="ai-card-title">Completion Time Predictor</h3>
+              <p class="ai-card-purpose" style="font-size: 0.78rem; color: #64748b; margin-bottom: 0.75rem;">Purpose: Predicts completion duration in hours using difficulty, priority, and category.</p>
+              <div class="ai-stat-row">
+                <div class="stat-item"><span class="stat-label">MAE</span><span class="stat-val" id="ml-time-mae">0.85 hrs</span></div>
+                <div class="stat-item"><span class="stat-label">RMSE</span><span class="stat-val" id="ml-time-rmse">1.21 hrs</span></div>
+                <div class="stat-item"><span class="stat-label">R² Score</span><span class="stat-val highlight-green" id="ml-time-r2">0.991</span></div>
+              </div>
+              <div class="ai-card-footer" style="margin-top: 0.75rem; padding-top: 0.5rem; border-top: 1px solid #f1f5f9; font-size: 0.75rem; color: #64748b;">
+                Training: <strong id="ml-time-train-cnt">200</strong> records | Test: <strong id="ml-time-test-cnt">50</strong> records
+              </div>
+            </div>
+
+            <!-- 2. Teammate Recommendation Model -->
+            <div class="ai-metric-card">
+              <div class="ai-card-header">
+                <span class="ai-tag tag-classifier">ML Model</span>
+                <span class="ai-model-name">Random Forest Regressor</span>
+              </div>
+              <h3 class="ai-card-title">Teammate Recommendation</h3>
+              <p class="ai-card-purpose" style="font-size: 0.78rem; color: #64748b; margin-bottom: 0.75rem;">Purpose: Evaluates employee suitability scores for optimal task assignment.</p>
+              <div class="ai-stat-row">
+                <div class="stat-item"><span class="stat-label">Top-1 Acc</span><span class="stat-val highlight-blue" id="ml-team-top1">96.0%</span></div>
+                <div class="stat-item"><span class="stat-label">Top-3 Acc</span><span class="stat-val highlight-green" id="ml-team-top3">100.0%</span></div>
+                <div class="stat-item"><span class="stat-label">MAE</span><span class="stat-val" id="ml-team-mae">1.78 pts</span></div>
+              </div>
+              <div class="ai-card-footer" style="margin-top: 0.75rem; padding-top: 0.5rem; border-top: 1px solid #f1f5f9; font-size: 0.75rem; color: #64748b;">
+                Training: <strong id="ml-team-train-cnt">2,000</strong> records | Test: <strong id="ml-team-test-cnt">500</strong> | Employees: <strong>10</strong>
+              </div>
+            </div>
+
+            <!-- 3. Task Category Classifier -->
+            <div class="ai-metric-card">
+              <div class="ai-card-header">
+                <span class="ai-tag tag-nlp">NLP Model</span>
+                <span class="ai-model-name">TF-IDF + Logistic Reg</span>
+              </div>
+              <h3 class="ai-card-title">Task Category Classifier</h3>
+              <p class="ai-card-purpose" style="font-size: 0.78rem; color: #64748b; margin-bottom: 0.75rem;">Purpose: Classifies tasks into workstreams (including Authentication).</p>
+              <div class="ai-stat-row">
+                <div class="stat-item"><span class="stat-label">Accuracy</span><span class="stat-val highlight-purple" id="ml-cat-acc">100.0%</span></div>
+                <div class="stat-item"><span class="stat-label">Precision</span><span class="stat-val" id="ml-cat-prec">1.000</span></div>
+                <div class="stat-item"><span class="stat-label">F1 Score</span><span class="stat-val" id="ml-cat-f1">1.000</span></div>
+              </div>
+              <div class="ai-card-footer" style="margin-top: 0.75rem; padding-top: 0.5rem; border-top: 1px solid #f1f5f9; font-size: 0.75rem; color: #64748b;">
+                Training: <strong id="ml-cat-train-cnt">200</strong> records | Test: <strong id="ml-cat-test-cnt">50</strong> records
+              </div>
+            </div>
+          </div>
+
+          <!-- Model & Continuous Learning Information Section -->
+          <div class="settings-card" style="margin-top: 1.25rem; margin-bottom: 1.25rem; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.25rem;">
+            <div class="settings-card-header" style="display: flex; justify-content: space-between; align-items: center;">
+              <div>
+                <h3 class="card-title" style="font-size: 1rem; font-weight: 700; color: #0f172a; margin: 0;">📊 Model & Continuous Learning Information</h3>
+                <p style="font-size: 0.8rem; color: #64748b; margin-top: 2px;">Baseline training dataset (250 records) combined with actual completed outcomes</p>
+              </div>
+              <span class="role-chip chip-owner" style="font-size: 0.75rem; padding: 3px 8px;" id="info-model-version">Version v1.2-rf</span>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; margin-top: 1rem; text-align: center;">
+              <div style="background: #f8fafc; padding: 0.75rem; border-radius: 8px; border: 1px solid #e2e8f0;">
+                <div style="font-size: 0.75rem; font-weight: 600; color: #64748b;">Training Records</div>
+                <div style="font-size: 1.1rem; font-weight: 700; color: #0f172a; margin-top: 4px;" id="info-train-records">200</div>
+              </div>
+              <div style="background: #f8fafc; padding: 0.75rem; border-radius: 8px; border: 1px solid #e2e8f0;">
+                <div style="font-size: 0.75rem; font-weight: 600; color: #64748b;">Test Records</div>
+                <div style="font-size: 1.1rem; font-weight: 700; color: #2563eb; margin-top: 4px;" id="info-test-records">50</div>
+              </div>
+              <div style="background: #f8fafc; padding: 0.75rem; border-radius: 8px; border: 1px solid #e2e8f0;">
+                <div style="font-size: 0.75rem; font-weight: 600; color: #64748b;">Learning Dataset</div>
+                <div style="font-size: 1.1rem; font-weight: 700; color: #16a34a; margin-top: 4px;" id="info-completed-learning">250</div>
+              </div>
+              <div style="background: #f8fafc; padding: 0.75rem; border-radius: 8px; border: 1px solid #e2e8f0;">
+                <div style="font-size: 0.75rem; font-weight: 600; color: #64748b;">Pending Records</div>
+                <div style="font-size: 1.1rem; font-weight: 700; color: #d97706; margin-top: 4px;" id="info-pending-records">0</div>
+              </div>
+              <div style="background: #f8fafc; padding: 0.75rem; border-radius: 8px; border: 1px solid #e2e8f0; grid-column: span 2;">
+                <div style="font-size: 0.75rem; font-weight: 600; color: #64748b;">Last Model Training</div>
+                <div style="font-size: 0.95rem; font-weight: 700; color: #0f172a; margin-top: 6px;" id="info-last-trained">Sep 12, 2026 19:33</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Active Workstream Tasks Overview (Full Width Table) -->
+          <div class="settings-card" style="margin-top: 1.25rem; margin-bottom: 1.25rem; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.25rem;">
+            <div class="card-header-flex" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+              <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <h3 class="card-title" style="font-size: 1rem; font-weight: 700; color: #0f172a; margin: 0;">⚡ Active Workstream Tasks Overview</h3>
+                <span class="badge-count" id="count-active-workload-badge" style="background: #e2e8f0; color: #334155; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 12px;">0</span>
+              </div>
+              <span style="font-size: 0.78rem; color: #64748b;">AI Predictions & Candidate Recommendations</span>
+            </div>
+            <div class="table-responsive" style="overflow-x: auto; width: 100%;">
+              <table class="data-table" style="width: 100%; border-collapse: collapse; text-align: left;">
+                <thead>
+                  <tr style="background: #f8fafc; border-bottom: 2px solid #e2e8f0;">
+                    <th style="padding: 10px 14px; font-size: 0.78rem; font-weight: 700; color: #475569; text-transform: uppercase;">Task Title</th>
+                    <th style="padding: 10px 14px; font-size: 0.78rem; font-weight: 700; color: #475569; text-transform: uppercase;">Category</th>
+                    <th style="padding: 10px 14px; font-size: 0.78rem; font-weight: 700; color: #475569; text-transform: uppercase;">Priority</th>
+                    <th style="padding: 10px 14px; font-size: 0.78rem; font-weight: 700; color: #475569; text-transform: uppercase;">Predicted Time</th>
+                    <th style="padding: 10px 14px; font-size: 0.78rem; font-weight: 700; color: #475569; text-transform: uppercase;">Recommended Teammate</th>
+                    <th style="padding: 10px 14px; font-size: 0.78rem; font-weight: 700; color: #475569; text-transform: uppercase;">Match Score</th>
+                    <th style="padding: 10px 14px; font-size: 0.78rem; font-weight: 700; color: #475569; text-transform: uppercase;">Assignee</th>
+                  </tr>
+                </thead>
+                <tbody id="high-workload-tasks-body">
+                  <tr><td colspan="7" class="empty-cell" style="padding: 16px; text-align: center; color: #94a3b8; font-size: 0.85rem;">No active tasks currently logged.</td></tr>
+                </tbody>
+
+              </table>
+            </div>
+          </div>
+
+          <!-- AI Workload & Performance Summary -->
+          <div class="settings-card" style="margin-bottom: 1.25rem; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.25rem;">
+            <div class="card-header-flex" style="margin-bottom: 1rem;">
+              <h3 class="card-title" style="font-size: 1rem; font-weight: 700; color: #0f172a; margin: 0;">📈 AI Workload & Performance Summary</h3>
+            </div>
+            <div class="risk-stats-container" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem;">
+              <div class="risk-pill-box risk-high" style="background: #fef2f2; border: 1px solid #fecaca; border-radius: 8px; padding: 1rem; text-align: center;">
+                <div class="risk-val" id="ai-perf-analyzed" style="font-size: 1.5rem; font-weight: 700; color: #dc2626;">0</div>
+                <div class="risk-lbl" style="font-size: 0.75rem; font-weight: 600; color: #991b1b; margin-top: 4px;">Analyzed Tasks</div>
+              </div>
+              <div class="risk-pill-box risk-med" style="background: #fffbe6; border: 1px solid #ffe58f; border-radius: 8px; padding: 1rem; text-align: center;">
+                <div class="risk-val" id="ai-perf-active" style="font-size: 1.5rem; font-weight: 700; color: #d97706;">0</div>
+                <div class="risk-lbl" style="font-size: 0.75rem; font-weight: 600; color: #92400e; margin-top: 4px;">Active Tasks</div>
+              </div>
+              <div class="risk-pill-box risk-low" style="background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px; padding: 1rem; text-align: center;">
+                <div class="risk-val" id="ai-perf-completed" style="font-size: 1.5rem; font-weight: 700; color: #16a34a;">0</div>
+                <div class="risk-lbl" style="font-size: 0.75rem; font-weight: 600; color: #166534; margin-top: 4px;">Completed</div>
+              </div>
+              <div class="risk-pill-box risk-total" style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; padding: 1rem; text-align: center;">
+                <div class="risk-val" id="ai-perf-avg-err" style="font-size: 1.5rem; font-weight: 700; color: #2563eb;">0.0h</div>
+                <div class="risk-lbl" style="font-size: 0.75rem; font-weight: 600; color: #1e40af; margin-top: 4px;">Avg ML Error</div>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- Prediction vs Actual History Table Card -->
+          <div class="settings-card" style="margin-top: 1.25rem; margin-bottom: 1.25rem; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.25rem;">
+            <div class="card-header-flex" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+              <div>
+                <h3 class="card-title" style="font-size: 1rem; font-weight: 700; color: #0f172a; margin: 0;">📈 AI Prediction vs Actual Outcome Log</h3>
+                <p style="font-size: 0.8rem; color: #64748b; margin-top: 2px;">Historical tracking of ML predicted completion times compared against timer execution</p>
+              </div>
+              <span style="font-size: 0.78rem; color: #64748b;">Model Outcome Feedback Loop</span>
+            </div>
+            <div class="table-responsive" style="overflow-x: auto; width: 100%;">
+              <table class="data-table" style="width: 100%; border-collapse: collapse; text-align: left;">
+                <thead>
+                  <tr style="background: #f8fafc; border-bottom: 2px solid #e2e8f0;">
+                    <th style="padding: 10px 14px; font-size: 0.78rem; font-weight: 700; color: #475569; text-transform: uppercase;">Task ID</th>
+                    <th style="padding: 10px 14px; font-size: 0.78rem; font-weight: 700; color: #475569; text-transform: uppercase;">Task Title</th>
+                    <th style="padding: 10px 14px; font-size: 0.78rem; font-weight: 700; color: #475569; text-transform: uppercase;">Prediction Type</th>
+                    <th style="padding: 10px 14px; font-size: 0.78rem; font-weight: 700; color: #475569; text-transform: uppercase;">Predicted Value</th>
+                    <th style="padding: 10px 14px; font-size: 0.78rem; font-weight: 700; color: #475569; text-transform: uppercase;">Actual Value</th>
+                    <th style="padding: 10px 14px; font-size: 0.78rem; font-weight: 700; color: #475569; text-transform: uppercase;">Difference</th>
+                    <th style="padding: 10px 14px; font-size: 0.78rem; font-weight: 700; color: #475569; text-transform: uppercase;">Date Logged</th>
+                  </tr>
+                </thead>
+                <tbody id="ai-history-table-body">
+                  <tr><td colspan="7" class="empty-cell" style="padding: 16px; text-align: center; color: #94a3b8; font-size: 0.85rem;">No predictions logged yet. Create a task with AI analyze!</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </section>
+
+      </main>
+
+    </div>
+  </div>
+
+  <!-- ==================== MODALS ==================== -->
+
+  <!-- 1. New Task Modal -->
+  <div id="modal-new-task" class="modal-backdrop" style="display: none;">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title">+ Create New Task</h3>
+        <button class="btn-close-modal" onclick="closeNewTaskModal()">✕</button>
+      </div>
+
+      <form id="new-task-form" onsubmit="handleCreateTask(event)">
+        <div class="form-group">
+          <label>Task Title *</label>
+          <input type="text" id="task-title-input" required placeholder="e.g. Fix customer authentication issue">
+        </div>
+
+        <div class="form-group">
+          <label>Task Description</label>
+          <textarea id="task-desc-input" rows="3" placeholder="e.g. Resolve timeout and token refresh failure in customer authentication microservice under high concurrency..."></textarea>
+        </div>
+
+        <div class="form-row-3">
+          <div class="form-group">
+            <label>Priority</label>
+            <select id="task-priority-select">
+              <option value="" disabled selected hidden>Select Priority...</option>
+              <option value="Urgent">Urgent</option>
+              <option value="High">High</option>
+              <option value="Medium">Medium</option>
+              <option value="Low">Low</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Difficulty</label>
+            <select id="task-difficulty-select">
+              <option value="Low">Low</option>
+              <option value="Medium" selected>Medium</option>
+              <option value="High">High</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Assigned Time *</label>
+            <input type="time" id="task-assigned-time-input" value="08:30" onchange="recalculateTaskDueDate()">
+          </div>
+        </div>
+
+        <div class="form-row-3">
+          <div class="form-group">
+            <label>Project Category *</label>
+            <select id="task-project-select" required>
+              <option value="" disabled selected hidden>Select Category...</option>
+              <option value="1">Strategy</option>
+              <option value="2">Growth</option>
+              <option value="3">Platform</option>
+              <option value="4">Design System</option>
+              <option value="5">Ops</option>
+              <option value="6">Research</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Assignee</label>
+            <select id="task-assignee-select">
+              <option value="" disabled selected hidden>Select Assignee...</option>
+              <option value="Alex Morgan">Alex Morgan</option>
+              <option value="Sarah Jenkins">Sarah Jenkins</option>
+              <option value="Priya Kapoor">Priya Kapoor</option>
+              <option value="Diego Alvarez">Diego Alvarez</option>
+              <option value="Jordan Reyes">Jordan Reyes</option>
+              <option value="Marcus Feld">Marcus Feld</option>
+              <option value="Sam Liu">Sam Liu</option>
+              <option value="Elena Rostova">Elena Rostova</option>
+              <option value="David Vance">David Vance</option>
+              <option value="Emily Chen">Emily Chen</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Due Date *</label>
+            <input type="date" id="task-duedate-input" value="">
+          </div>
+        </div>
+
+        <!-- AI Analysis Trigger & Results Card -->
+        <div class="ai-trigger-row">
+          <button type="button" class="btn-ai-analyze" onclick="triggerAIAnalysis()">
+            ✨ 🤖 Run AI Task Analysis
+          </button>
+          <span class="ai-trigger-subtext">Predicts Category (NLP), Completion Time (Regression), and Recommended Teammates (Random Forest ML).</span>
+        </div>
+
+        <div id="ai-task-analysis-card" class="ai-task-analysis-card" style="display: none;">
+          <div class="ai-card-badge-row">
+            <span class="ai-analysis-header">🤖 AI ANALYSIS</span>
+            <span class="ai-conf-tag" id="ai-res-conf">Confidence: 85%</span>
+          </div>
+
+          <!-- Top Summary Grid (3 columns) -->
+          <div class="ai-summary-grid">
+            <div class="ai-sum-box">
+              <span class="ai-sum-lbl">Category</span>
+              <span class="ai-sum-val" id="ai-res-category">Platform</span>
+            </div>
+            <div class="ai-sum-box">
+              <span class="ai-sum-lbl">Estimated Time</span>
+              <span class="ai-sum-val highlight-time" id="ai-res-time">8 hours</span>
+            </div>
+            <div class="ai-sum-box">
+              <span class="ai-sum-lbl">Required Skills</span>
+              <span class="ai-sum-val" id="ai-res-skills" style="font-size: 0.85rem; color: #4b5563;">Development, API</span>
+            </div>
+          </div>
+
+          <div class="ai-card-divider"></div>
+
+          <!-- Recommended Employees Section -->
+          <div class="ai-rec-section">
+            <div class="ai-rec-header-label">RECOMMENDED EMPLOYEES</div>
+            <div class="ai-other-numbered-list" id="ai-other-recs-list">
+              <!-- Dynamically populated numbered list (3 entries max):
+                1. Sarah Jenkins 93% [Assign] ℹ️
+                2. Marcus Feld 87% [Assign] ℹ️
+                3. Alex Morgan 81% [Assign] ℹ️
+              -->
+            </div>
+          </div>
+
+          <!-- Hidden storage fields for creation payload -->
+          <input type="hidden" id="ai-hidden-category" value="">
+          <input type="hidden" id="ai-hidden-predicted-hours" value="">
+          <input type="hidden" id="ai-hidden-confidence" value="">
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn-secondary" onclick="closeNewTaskModal()">Cancel</button>
+          <button type="submit" class="btn-primary-blue">Save Task</button>
+        </div>
+      </form>
+
+    </div>
+  </div>
+
+  <!-- Modal: AI Recommendation Rationale (Why?) -->
+  <div id="modal-ai-why" class="modal-backdrop" style="display: none;">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title" id="ai-why-modal-title">🤖 AI Recommendation Rationale</h3>
+        <button class="btn-close-modal" onclick="closeAIWhyModal()">✕</button>
+      </div>
+      
+      <div class="ai-why-modal-body" id="ai-why-modal-content">
+        <!-- Dynamically populated candidate reasoning -->
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" onclick="closeAIWhyModal()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Invite Member Modal -->
+  <div id="modal-invite" class="modal-backdrop" style="display: none;">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title">+ Invite Team Member</h3>
+        <button class="btn-close-modal" onclick="closeInviteModal()">✕</button>
+      </div>
+
+      <form id="invite-member-form" onsubmit="handleInviteMember(event)">
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" id="invite-name-input" required placeholder="e.g. Maya Lin">
+        </div>
+
+        <div class="form-group">
+          <label>Work Email *</label>
+          <input type="email" id="invite-email-input" required placeholder="maya.lin@taskflow.dev">
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label>Role</label>
+            <select id="invite-role-select">
+              <option value="Viewer" selected>Viewer</option>
+              <option value="Manager">Manager</option>
+              <option value="Owner">Owner</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Default Password</label>
+            <input type="text" id="invite-pwd-input" value="Member@2026!">
+          </div>
+        </div>
+
+        <div class="modal-actions" style="display: flex; justify-content: flex-end; gap: 0.5rem; margin-top: 1.25rem; border-top: 1px solid #e2e8f0; padding-top: 1rem;">
+          <button type="button" class="btn-secondary" onclick="closeInviteModal()">Cancel</button>
+          <button type="submit" class="btn-primary-blue">Send Invitation</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 3. Task Details Modal -->
+  <div id="modal-task-details" class="modal-backdrop" style="display: none;">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title" id="detail-task-title">Task Details</h3>
+        <button class="btn-close-modal" onclick="closeTaskDetailsModal()">✕</button>
+      </div>
+      
+      <div class="task-detail-content" id="detail-task-body">
+        <!-- Dynamically rendered task details & AI prediction comparisons -->
+      </div>
+
+      <div class="modal-actions" style="display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; width: 100%; margin-top: 1rem; border-top: 1px solid #e2e8f0; padding-top: 1rem;">
+        <button type="button" class="btn-danger" id="btn-delete-task-modal" style="padding: 0.55rem 1.1rem; background: #ef4444; color: #fff; border: none; border-radius: 6px; font-weight: 600; cursor: pointer;">🗑️ Delete Task</button>
+        <div style="display: flex; gap: 0.5rem;">
+          <button type="button" class="btn-secondary" onclick="closeTaskDetailsModal()" style="padding: 0.55rem 1.1rem; background: #e2e8f0; color: #334155; border: none; border-radius: 6px; font-weight: 600; cursor: pointer;">Cancel</button>
+          <button type="button" class="btn-primary" id="btn-save-task-modal" onclick="saveTaskEdits()" style="padding: 0.55rem 1.25rem; background: var(--primary-color, #2563eb); color: #fff; border: none; border-radius: 6px; font-weight: 600; cursor: pointer;">💾 Save Changes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Toast Notification Popup -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- ==================== AI TEAM ADVISOR CHATBOT ==================== -->
+
+  <!-- Floating Action Button -->
+  <button id="ai-chat-fab" class="ai-fab" onclick="toggleAIChat()" title="AI Team Advisor" aria-label="Open AI Team Advisor">
+    <span class="ai-fab-icon">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 2a8 8 0 0 1 8 8v1a8 8 0 0 1-8 8H7l-4 4V18A8 8 0 0 1 4 10V10a8 8 0 0 1 8-8z"/>
+        <path d="M8 10h.01M12 10h.01M16 10h.01"/>
+      </svg>
+    </span>
+    <span class="ai-fab-label">AI Advisor</span>
+    <span class="ai-fab-pulse"></span>
+  </button>
+
+  <!-- Chat Panel -->
+  <div id="ai-chat-panel" class="ai-chat-panel" role="dialog" aria-label="AI Team Advisor">
+
+    <!-- Panel Header -->
+    <div class="ai-panel-header">
+      <div class="ai-panel-header-left">
+        <div class="ai-avatar-ring">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2a8 8 0 0 1 8 8v1a8 8 0 0 1-8 8H7l-4 4V18A8 8 0 0 1 4 10V10a8 8 0 0 1 8-8z"/>
+            <path d="M8 10h.01M12 10h.01M16 10h.01"/>
+          </svg>
+        </div>
+        <div>
+          <div class="ai-panel-title">AI Team Advisor</div>
+          <div class="ai-panel-subtitle">Powered by TaskFlow Intelligence</div>
+        </div>
+      </div>
+      <button class="ai-panel-close" onclick="closeAIChat()" aria-label="Close AI chat">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Messages -->
+    <div class="ai-chat-messages" id="ai-chat-messages">
+      <!-- Welcome message -->
+      <div class="ai-bubble ai-bubble-bot">
+        👋 Hi! I'm your <strong>AI Team Advisor</strong>.<br><br>
+        Tell me what task needs to be done and I'll analyse your team's
+        <strong>skills, workload, performance,</strong> and <strong>reliability</strong>
+        to find the best person — then assign it in one click.
+        <div class="ai-example-chips">
+          <button class="ai-chip" onclick="document.getElementById('ai-chat-input').value=this.textContent;document.getElementById('ai-chat-input').focus()">Fix the billing webhook bug</button>
+          <button class="ai-chip" onclick="document.getElementById('ai-chat-input').value=this.textContent;document.getElementById('ai-chat-input').focus()">Design new empty states UI</button>
+          <button class="ai-chip" onclick="document.getElementById('ai-chat-input').value=this.textContent;document.getElementById('ai-chat-input').focus()">Write investor update report</button>
+          <button class="ai-chip" onclick="document.getElementById('ai-chat-input').value=this.textContent;document.getElementById('ai-chat-input').focus()">Analyse customer interviews</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Input Area -->
+    <div class="ai-input-area">
+      <textarea
+        id="ai-chat-input"
+        class="ai-textarea"
+        placeholder="Describe the task you need done…"
+        rows="1"
+        onkeydown="aiChatKeydown(event)"
+        oninput="aiInputAutoResize(this)"
+      ></textarea>
+      <button class="ai-send-btn" onclick="sendAIMessage()" aria-label="Send">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="22" y1="2" x2="11" y2="13"/>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Panel Footer -->
+    <div class="ai-panel-footer">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+        <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+      </svg>
+      Scores skill match · availability · performance · reliability
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="/static/js/chart.js"></script>
+  <script src="/static/js/main.js?v=20260912"></script>
+  <script src="/static/js/ai_chat.js?v=20260912"></script>
+</body>
+</html>

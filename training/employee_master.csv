@@ -1,0 +1,11 @@
+employee_id,employee_name,role,skills,experience_years,category_expertise,availability,current_workload
+1,Alex Morgan,Owner,"strategy,ops,leadership,management,analytics,finance",8,Strategy,100,0
+2,Priya Kapoor,Manager,"research,interviews,analysis,onboarding,copy,growth,product",6,Research,75,2
+3,Diego Alvarez,Viewer,"design,ui,ux,figma,prototype,wireframe,frontend",5,Design System,82,1
+4,Jordan Reyes,Viewer,"growth,seo,marketing,conversion,analytics,copy",4,Growth,90,1
+5,Marcus Feld,Viewer,"platform,analytics,migration,data,backend,python,api,authentication",7,Platform,82,1
+6,Sam Liu,Viewer,"frontend,javascript,css,testing,documentation,react,qa",4,Testing / QA,82,1
+7,Elena Rostova,Viewer,"operations,reporting,finance,investor,ops,compliance",6,Ops,100,0
+8,Sarah Jenkins,Manager,"development,backend,python,api,authentication,debugging,database",8,Development,90,1
+9,David Vance,Viewer,"data analysis,reporting,sql,python,powerbi,dashboards",5,Data Analysis,75,2
+10,Emily Chen,Viewer,"testing,qa,automation,cypress,documentation,support",3,Testing / QA,95,0

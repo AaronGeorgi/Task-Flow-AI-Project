@@ -1,0 +1,41 @@
+{
+  "time_model": {
+    "name": "Completion Time Predictor",
+    "algorithm": "Random Forest Regressor",
+    "type": "Supervised Regression",
+    "mae": 0.85,
+    "rmse": 1.21,
+    "r2": 0.991,
+    "train_samples": 212,
+    "test_samples": 53,
+    "version": "v1.2-rf",
+    "last_trained_at": "Sep 12, 2026 19:33"
+  },
+  "category_model": {
+    "name": "NLP Task Category Classifier",
+    "algorithm": "TF-IDF + Logistic Regression",
+    "type": "NLP Text Classifier",
+    "accuracy": 100.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "train_samples": 212,
+    "test_samples": 53,
+    "version": "v1.2-tf",
+    "last_trained_at": "Sep 12, 2026 19:33"
+  },
+  "teammate_model": {
+    "name": "Teammate Recommendation Model",
+    "algorithm": "Random Forest Regressor",
+    "type": "Supervised Learning",
+    "top1_accuracy": 96.0,
+    "top3_accuracy": 100.0,
+    "mae": 1.78,
+    "r2": 0.953,
+    "train_samples": 2000,
+    "test_samples": 500,
+    "num_employees_evaluated": 10,
+    "version": "v1.2-rf",
+    "last_trained_at": "Sep 12, 2026 19:33"
+  }
+}

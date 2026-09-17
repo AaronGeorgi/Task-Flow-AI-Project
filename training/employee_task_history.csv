@@ -1,0 +1,2501 @@
+history_id,employee_name,task_id,category,difficulty,priority,estimated_hours,skill_match_ratio,category_match,experience_years,similar_tasks_count,historical_success_rate,workload_active_tasks,availability_pct,suitability_score
+1,Alex Morgan,1,Research,Medium,Low,6.5,0.0,0,8,1,0.97,2,100,67.9
+2,Priya Kapoor,1,Research,Medium,Low,6.5,0.14,1,6,12,0.93,1,75,95.7
+3,Diego Alvarez,1,Research,Medium,Low,6.5,0.0,0,5,5,0.91,2,82,62.7
+4,Jordan Reyes,1,Research,Medium,Low,6.5,0.0,0,4,5,0.81,0,90,71.4
+5,Marcus Feld,1,Research,Medium,Low,6.5,0.0,0,7,4,0.91,3,82,65.3
+6,Sam Liu,1,Research,Medium,Low,6.5,0.0,0,4,2,0.97,1,82,65.6
+7,Elena Rostova,1,Research,Medium,Low,6.5,0.0,0,6,2,0.76,0,100,71.4
+8,Sarah Jenkins,1,Research,Medium,Low,6.5,0.0,0,8,2,0.92,1,90,74.5
+9,David Vance,1,Research,Medium,Low,6.5,0.0,0,5,1,0.94,2,75,66.0
+10,Emily Chen,1,Research,Medium,Low,6.5,0.0,0,3,1,0.78,1,95,62.3
+11,Alex Morgan,2,Design System,Low,Low,1.1,0.0,0,8,1,0.76,1,100,70.7
+12,Priya Kapoor,2,Design System,Low,Low,1.1,0.14,0,6,3,0.83,3,75,62.2
+13,Diego Alvarez,2,Design System,Low,Low,1.1,0.14,1,5,6,0.91,1,82,94.4
+14,Jordan Reyes,2,Design System,Low,Low,1.1,0.17,0,4,1,0.84,3,90,60.0
+15,Marcus Feld,2,Design System,Low,Low,1.1,0.0,0,7,3,0.9,2,82,65.9
+16,Sam Liu,2,Design System,Low,Low,1.1,0.0,0,4,0,0.9,1,82,67.7
+17,Elena Rostova,2,Design System,Low,Low,1.1,0.0,0,6,4,0.92,0,100,76.3
+18,Sarah Jenkins,2,Design System,Low,Low,1.1,0.0,0,8,1,0.96,0,90,76.0
+19,David Vance,2,Design System,Low,Low,1.1,0.0,0,5,3,0.93,1,75,72.8
+20,Emily Chen,2,Design System,Low,Low,1.1,0.0,0,3,2,0.95,0,95,67.8
+21,Alex Morgan,3,Growth,Medium,Medium,6.9,0.0,0,8,2,0.88,0,100,78.4
+22,Priya Kapoor,3,Growth,Medium,Medium,6.9,0.0,0,6,3,0.98,3,75,61.3
+23,Diego Alvarez,3,Growth,Medium,Medium,6.9,0.14,0,5,1,0.95,3,82,61.2
+24,Jordan Reyes,3,Growth,Medium,Medium,6.9,0.0,1,4,13,0.79,3,90,86.5
+25,Marcus Feld,3,Growth,Medium,Medium,6.9,0.0,0,7,5,0.81,1,82,73.0
+26,Sam Liu,3,Growth,Medium,Medium,6.9,0.0,0,4,2,0.88,1,82,66.1
+27,Elena Rostova,3,Growth,Medium,Medium,6.9,0.0,0,6,1,0.89,3,100,62.5
+28,Sarah Jenkins,3,Growth,Medium,Medium,6.9,0.0,0,8,0,0.84,0,90,72.8
+29,David Vance,3,Growth,Medium,Medium,6.9,0.0,0,5,1,0.98,3,75,58.9
+30,Emily Chen,3,Growth,Medium,Medium,6.9,0.0,0,3,2,0.84,3,95,58.0
+31,Alex Morgan,4,Platform,High,Medium,7.0,0.0,0,8,2,0.97,2,100,67.4
+32,Priya Kapoor,4,Platform,High,Medium,7.0,0.0,0,6,2,0.9,1,75,67.5
+33,Diego Alvarez,4,Platform,High,Medium,7.0,0.0,0,5,0,0.9,3,82,57.9
+34,Jordan Reyes,4,Platform,High,Medium,7.0,0.0,0,4,4,0.96,2,90,66.0
+35,Marcus Feld,4,Platform,High,Medium,7.0,0.0,1,7,6,0.9,2,82,87.6
+36,Sam Liu,4,Platform,High,Medium,7.0,0.0,0,4,1,0.86,3,82,58.2
+37,Elena Rostova,4,Platform,High,Medium,7.0,0.0,0,6,5,0.98,2,100,66.1
+38,Sarah Jenkins,4,Platform,High,Medium,7.0,0.0,1,8,18,0.92,1,90,99.0
+39,David Vance,4,Platform,High,Medium,7.0,0.0,0,5,1,0.91,0,75,68.4
+40,Emily Chen,4,Platform,High,Medium,7.0,0.0,0,3,2,0.77,0,95,67.6
+41,Alex Morgan,5,Platform,Low,Low,1.4,0.0,0,8,0,0.94,1,100,71.4
+42,Priya Kapoor,5,Platform,Low,Low,1.4,0.0,0,6,2,0.95,3,75,60.7
+43,Diego Alvarez,5,Platform,Low,Low,1.4,0.0,0,5,0,0.91,3,82,60.7
+44,Jordan Reyes,5,Platform,Low,Low,1.4,0.0,0,4,0,0.85,3,90,58.3
+45,Marcus Feld,5,Platform,Low,Low,1.4,0.12,1,7,17,0.88,3,82,91.0
+46,Sam Liu,5,Platform,Low,Low,1.4,0.0,0,4,0,0.84,0,82,67.0
+47,Elena Rostova,5,Platform,Low,Low,1.4,0.0,0,6,5,0.8,0,100,76.3
+48,Sarah Jenkins,5,Platform,Low,Low,1.4,0.14,1,8,5,0.87,0,90,99.0
+49,David Vance,5,Platform,Low,Low,1.4,0.0,0,5,0,0.98,3,75,61.1
+50,Emily Chen,5,Platform,Low,Low,1.4,0.0,0,3,1,0.93,3,95,57.5
+51,Alex Morgan,6,Platform,High,Medium,6.5,0.0,0,8,2,0.98,3,100,61.6
+52,Priya Kapoor,6,Platform,High,Medium,6.5,0.0,0,6,3,0.84,1,75,70.1
+53,Diego Alvarez,6,Platform,High,Medium,6.5,0.0,0,5,5,0.95,0,82,74.7
+54,Jordan Reyes,6,Platform,High,Medium,6.5,0.0,0,4,4,0.78,1,90,68.5
+55,Marcus Feld,6,Platform,High,Medium,6.5,0.12,1,7,3,0.92,2,82,86.1
+56,Sam Liu,6,Platform,High,Medium,6.5,0.0,0,4,3,0.87,1,82,67.0
+57,Elena Rostova,6,Platform,High,Medium,6.5,0.0,0,6,1,0.86,1,100,68.3
+58,Sarah Jenkins,6,Platform,High,Medium,6.5,0.14,1,8,6,0.76,3,90,91.9
+59,David Vance,6,Platform,High,Medium,6.5,0.0,0,5,4,0.93,0,75,72.6
+60,Emily Chen,6,Platform,High,Medium,6.5,0.0,0,3,4,0.76,0,95,69.6
+61,Alex Morgan,7,Growth,High,Urgent,10.5,0.0,0,8,1,0.92,3,100,62.4
+62,Priya Kapoor,7,Growth,High,Urgent,10.5,0.0,0,6,0,0.78,2,75,63.5
+63,Diego Alvarez,7,Growth,High,Urgent,10.5,0.14,0,5,1,0.94,2,82,62.6
+64,Jordan Reyes,7,Growth,High,Urgent,10.5,0.17,1,4,13,0.8,1,90,91.9
+65,Marcus Feld,7,Growth,High,Urgent,10.5,0.0,0,7,5,0.87,3,82,63.6
+66,Sam Liu,7,Growth,High,Urgent,10.5,0.0,0,4,4,0.95,1,82,68.3
+67,Elena Rostova,7,Growth,High,Urgent,10.5,0.0,0,6,5,0.91,3,100,65.4
+68,Sarah Jenkins,7,Growth,High,Urgent,10.5,0.0,0,8,5,0.9,2,90,70.5
+69,David Vance,7,Growth,High,Urgent,10.5,0.0,0,5,5,0.85,1,75,67.9
+70,Emily Chen,7,Growth,High,Urgent,10.5,0.0,0,3,4,0.86,1,95,67.1
+71,Alex Morgan,8,Platform,Medium,High,6.2,0.0,0,8,2,0.95,1,100,75.0
+72,Priya Kapoor,8,Platform,Medium,High,6.2,0.0,0,6,4,0.84,3,75,57.0
+73,Diego Alvarez,8,Platform,Medium,High,6.2,0.0,0,5,4,0.87,3,82,60.4
+74,Jordan Reyes,8,Platform,Medium,High,6.2,0.0,0,4,5,0.77,3,90,60.0
+75,Marcus Feld,8,Platform,Medium,High,6.2,0.0,1,7,14,0.77,1,82,97.1
+76,Sam Liu,8,Platform,Medium,High,6.2,0.0,0,4,4,0.89,0,82,71.6
+77,Elena Rostova,8,Platform,Medium,High,6.2,0.0,0,6,1,0.94,1,100,65.9
+78,Sarah Jenkins,8,Platform,Medium,High,6.2,0.0,1,8,13,0.82,0,90,99.0
+79,David Vance,8,Platform,Medium,High,6.2,0.0,0,5,1,0.97,0,75,71.4
+80,Emily Chen,8,Platform,Medium,High,6.2,0.0,0,3,1,0.91,1,95,61.5
+81,Alex Morgan,9,Growth,Medium,Low,8.0,0.0,0,8,3,0.96,2,100,70.4
+82,Priya Kapoor,9,Growth,Medium,Low,8.0,0.0,0,6,4,0.9,2,75,63.8
+83,Diego Alvarez,9,Growth,Medium,Low,8.0,0.14,0,5,2,0.83,3,82,57.5
+84,Jordan Reyes,9,Growth,Medium,Low,8.0,0.0,1,4,18,0.93,2,90,91.6
+85,Marcus Feld,9,Growth,Medium,Low,8.0,0.0,0,7,1,0.84,3,82,65.3
+86,Sam Liu,9,Growth,Medium,Low,8.0,0.0,0,4,5,0.78,2,82,63.5
+87,Elena Rostova,9,Growth,Medium,Low,8.0,0.0,0,6,4,0.96,3,100,63.2
+88,Sarah Jenkins,9,Growth,Medium,Low,8.0,0.0,0,8,1,0.84,1,90,72.7
+89,David Vance,9,Growth,Medium,Low,8.0,0.0,0,5,3,0.88,2,75,63.4
+90,Emily Chen,9,Growth,Medium,Low,8.0,0.0,0,3,5,0.9,3,95,62.5
+91,Alex Morgan,10,Research,Low,Low,1.8,0.0,0,8,3,0.79,2,100,70.0
+92,Priya Kapoor,10,Research,Low,Low,1.8,0.0,1,6,18,0.79,0,75,99.0
+93,Diego Alvarez,10,Research,Low,Low,1.8,0.0,0,5,4,0.76,0,82,74.0
+94,Jordan Reyes,10,Research,Low,Low,1.8,0.0,0,4,0,0.84,1,90,63.9
+95,Marcus Feld,10,Research,Low,Low,1.8,0.0,0,7,0,0.91,0,82,74.1
+96,Sam Liu,10,Research,Low,Low,1.8,0.0,0,4,0,0.89,3,82,59.2
+97,Elena Rostova,10,Research,Low,Low,1.8,0.0,0,6,5,0.86,0,100,73.1
+98,Sarah Jenkins,10,Research,Low,Low,1.8,0.0,0,8,0,0.87,2,90,66.8
+99,David Vance,10,Research,Low,Low,1.8,0.0,0,5,4,0.97,0,75,69.9
+100,Emily Chen,10,Research,Low,Low,1.8,0.0,0,3,3,0.94,1,95,66.1
+101,Alex Morgan,11,Growth,High,Medium,10.0,0.0,0,8,0,0.96,1,100,72.8
+102,Priya Kapoor,11,Growth,High,Medium,10.0,0.0,0,6,2,0.94,2,75,67.9
+103,Diego Alvarez,11,Growth,High,Medium,10.0,0.14,0,5,3,0.77,3,82,59.5
+104,Jordan Reyes,11,Growth,High,Medium,10.0,0.0,1,4,10,0.82,0,90,94.1
+105,Marcus Feld,11,Growth,High,Medium,10.0,0.0,0,7,5,0.98,0,82,78.5
+106,Sam Liu,11,Growth,High,Medium,10.0,0.0,0,4,4,0.86,0,82,71.8
+107,Elena Rostova,11,Growth,High,Medium,10.0,0.0,0,6,5,0.79,3,100,64.0
+108,Sarah Jenkins,11,Growth,High,Medium,10.0,0.0,0,8,2,0.88,0,90,73.9
+109,David Vance,11,Growth,High,Medium,10.0,0.0,0,5,4,0.96,1,75,69.8
+110,Emily Chen,11,Growth,High,Medium,10.0,0.0,0,3,4,0.86,0,95,73.8
+111,Alex Morgan,12,Platform,Low,Medium,2.3,0.0,0,8,0,0.91,2,100,70.2
+112,Priya Kapoor,12,Platform,Low,Medium,2.3,0.0,0,6,0,0.79,2,75,61.1
+113,Diego Alvarez,12,Platform,Low,Medium,2.3,0.0,0,5,0,0.97,1,82,67.3
+114,Jordan Reyes,12,Platform,Low,Medium,2.3,0.0,0,4,3,0.96,2,90,60.4
+115,Marcus Feld,12,Platform,Low,Medium,2.3,0.0,1,7,8,0.88,3,82,84.3
+116,Sam Liu,12,Platform,Low,Medium,2.3,0.0,0,4,3,0.92,1,82,64.6
+117,Elena Rostova,12,Platform,Low,Medium,2.3,0.0,0,6,5,0.92,2,100,69.7
+118,Sarah Jenkins,12,Platform,Low,Medium,2.3,0.0,1,8,5,0.83,3,90,86.0
+119,David Vance,12,Platform,Low,Medium,2.3,0.0,0,5,2,0.76,2,75,62.3
+120,Emily Chen,12,Platform,Low,Medium,2.3,0.0,0,3,1,0.83,3,95,53.9
+121,Alex Morgan,13,Ops,Low,Urgent,1.3,0.0,0,8,3,0.79,3,100,66.8
+122,Priya Kapoor,13,Ops,Low,Urgent,1.3,0.0,0,6,1,0.91,0,75,73.8
+123,Diego Alvarez,13,Ops,Low,Urgent,1.3,0.0,0,5,2,0.79,1,82,66.4
+124,Jordan Reyes,13,Ops,Low,Urgent,1.3,0.0,0,4,0,0.77,2,90,58.5
+125,Marcus Feld,13,Ops,Low,Urgent,1.3,0.0,0,7,3,0.83,2,82,67.1
+126,Sam Liu,13,Ops,Low,Urgent,1.3,0.0,0,4,3,0.85,3,82,58.6
+127,Elena Rostova,13,Ops,Low,Urgent,1.3,0.0,1,6,6,0.76,2,100,84.1
+128,Sarah Jenkins,13,Ops,Low,Urgent,1.3,0.0,0,8,2,0.95,0,90,76.1
+129,David Vance,13,Ops,Low,Urgent,1.3,0.0,0,5,2,0.85,0,75,70.3
+130,Emily Chen,13,Ops,Low,Urgent,1.3,0.0,0,3,1,0.88,1,95,62.0
+131,Alex Morgan,14,Research,High,Medium,9.8,0.0,0,8,5,0.84,1,100,73.7
+132,Priya Kapoor,14,Research,High,Medium,9.8,0.14,1,6,7,0.76,3,75,85.6
+133,Diego Alvarez,14,Research,High,Medium,9.8,0.0,0,5,2,0.85,3,82,59.5
+134,Jordan Reyes,14,Research,High,Medium,9.8,0.0,0,4,1,0.92,3,90,56.3
+135,Marcus Feld,14,Research,High,Medium,9.8,0.0,0,7,4,0.89,3,82,64.8
+136,Sam Liu,14,Research,High,Medium,9.8,0.14,0,4,3,0.83,3,82,61.1
+137,Elena Rostova,14,Research,High,Medium,9.8,0.0,0,6,2,0.85,3,100,63.1
+138,Sarah Jenkins,14,Research,High,Medium,9.8,0.0,0,8,4,0.78,2,90,64.7
+139,David Vance,14,Research,High,Medium,9.8,0.0,0,5,4,0.97,1,75,67.7
+140,Emily Chen,14,Research,High,Medium,9.8,0.17,0,3,3,0.97,2,95,65.1
+141,Alex Morgan,15,Design System,Low,Medium,3.0,0.0,0,8,5,0.91,3,100,70.0
+142,Priya Kapoor,15,Design System,Low,Medium,3.0,0.0,0,6,2,0.84,3,75,59.4
+143,Diego Alvarez,15,Design System,Low,Medium,3.0,0.14,1,5,14,0.78,1,82,92.4
+144,Jordan Reyes,15,Design System,Low,Medium,3.0,0.0,0,4,5,0.93,0,90,70.9
+145,Marcus Feld,15,Design System,Low,Medium,3.0,0.0,0,7,5,0.86,1,82,70.2
+146,Sam Liu,15,Design System,Low,Medium,3.0,0.0,0,4,5,0.77,3,82,58.9
+147,Elena Rostova,15,Design System,Low,Medium,3.0,0.0,0,6,5,0.86,2,100,67.2
+148,Sarah Jenkins,15,Design System,Low,Medium,3.0,0.0,0,8,5,0.85,3,90,68.4
+149,David Vance,15,Design System,Low,Medium,3.0,0.0,0,5,0,0.85,3,75,55.6
+150,Emily Chen,15,Design System,Low,Medium,3.0,0.0,0,3,5,0.85,0,95,69.0
+151,Alex Morgan,16,Research,Low,Low,3.9,0.0,0,8,2,0.91,0,100,78.3
+152,Priya Kapoor,16,Research,Low,Low,3.9,0.0,1,6,14,0.79,0,75,98.6
+153,Diego Alvarez,16,Research,Low,Low,3.9,0.0,0,5,4,0.98,3,82,63.2
+154,Jordan Reyes,16,Research,Low,Low,3.9,0.0,0,4,3,0.77,0,90,69.3
+155,Marcus Feld,16,Research,Low,Low,3.9,0.0,0,7,2,0.8,1,82,67.7
+156,Sam Liu,16,Research,Low,Low,3.9,0.0,0,4,5,0.89,1,82,68.2
+157,Elena Rostova,16,Research,Low,Low,3.9,0.0,0,6,2,0.98,3,100,64.4
+158,Sarah Jenkins,16,Research,Low,Low,3.9,0.0,0,8,0,0.78,1,90,71.6
+159,David Vance,16,Research,Low,Low,3.9,0.0,0,5,2,0.82,3,75,59.0
+160,Emily Chen,16,Research,Low,Low,3.9,0.0,0,3,2,0.86,3,95,54.5
+161,Alex Morgan,17,Growth,High,Urgent,12.1,0.0,0,8,5,0.91,2,100,71.2
+162,Priya Kapoor,17,Growth,High,Urgent,12.1,0.0,0,6,5,0.78,2,75,65.3
+163,Diego Alvarez,17,Growth,High,Urgent,12.1,0.14,0,5,5,0.78,1,82,73.0
+164,Jordan Reyes,17,Growth,High,Urgent,12.1,0.0,1,4,19,0.79,1,90,92.5
+165,Marcus Feld,17,Growth,High,Urgent,12.1,0.0,0,7,2,0.88,3,82,62.6
+166,Sam Liu,17,Growth,High,Urgent,12.1,0.0,0,4,1,0.79,3,82,58.5
+167,Elena Rostova,17,Growth,High,Urgent,12.1,0.0,0,6,3,0.76,1,100,67.1
+168,Sarah Jenkins,17,Growth,High,Urgent,12.1,0.0,0,8,0,0.91,1,90,72.3
+169,David Vance,17,Growth,High,Urgent,12.1,0.0,0,5,2,0.92,0,75,68.3
+170,Emily Chen,17,Growth,High,Urgent,12.1,0.0,0,3,4,0.79,2,95,59.5
+171,Alex Morgan,18,Ops,High,Medium,7.1,0.0,0,8,1,0.86,2,100,67.0
+172,Priya Kapoor,18,Ops,High,Medium,7.1,0.0,0,6,5,0.82,3,75,59.4
+173,Diego Alvarez,18,Ops,High,Medium,7.1,0.0,0,5,4,0.84,0,82,69.8
+174,Jordan Reyes,18,Ops,High,Medium,7.1,0.0,0,4,4,0.79,2,90,65.6
+175,Marcus Feld,18,Ops,High,Medium,7.1,0.12,0,7,4,0.89,1,82,72.8
+176,Sam Liu,18,Ops,High,Medium,7.1,0.0,0,4,0,0.79,1,82,65.4
+177,Elena Rostova,18,Ops,High,Medium,7.1,0.17,1,6,19,0.84,1,100,98.5
+178,Sarah Jenkins,18,Ops,High,Medium,7.1,0.0,0,8,3,0.9,1,90,72.0
+179,David Vance,18,Ops,High,Medium,7.1,0.0,0,5,4,0.79,2,75,64.3
+180,Emily Chen,18,Ops,High,Medium,7.1,0.0,0,3,3,0.89,2,95,63.0
+181,Alex Morgan,19,Platform,Low,Urgent,3.2,0.0,0,8,0,0.86,1,100,73.7
+182,Priya Kapoor,19,Platform,Low,Urgent,3.2,0.0,0,6,4,0.9,3,75,57.0
+183,Diego Alvarez,19,Platform,Low,Urgent,3.2,0.0,0,5,5,0.86,3,82,59.9
+184,Jordan Reyes,19,Platform,Low,Urgent,3.2,0.0,0,4,0,0.93,1,90,65.9
+185,Marcus Feld,19,Platform,Low,Urgent,3.2,0.12,1,7,12,0.76,1,82,94.9
+186,Sam Liu,19,Platform,Low,Urgent,3.2,0.0,0,4,3,0.88,3,82,58.1
+187,Elena Rostova,19,Platform,Low,Urgent,3.2,0.0,0,6,4,0.87,0,100,74.4
+188,Sarah Jenkins,19,Platform,Low,Urgent,3.2,0.14,1,8,14,0.87,0,90,99.0
+189,David Vance,19,Platform,Low,Urgent,3.2,0.0,0,5,5,0.85,1,75,69.2
+190,Emily Chen,19,Platform,Low,Urgent,3.2,0.0,0,3,5,0.92,2,95,62.9
+191,Alex Morgan,20,Ops,Low,Medium,1.8,0.0,0,8,0,0.85,2,100,68.1
+192,Priya Kapoor,20,Ops,Low,Medium,1.8,0.0,0,6,0,0.93,1,75,67.4
+193,Diego Alvarez,20,Ops,Low,Medium,1.8,0.0,0,5,1,0.94,2,82,65.3
+194,Jordan Reyes,20,Ops,Low,Medium,1.8,0.0,0,4,3,0.79,1,90,63.8
+195,Marcus Feld,20,Ops,Low,Medium,1.8,0.0,0,7,1,0.94,0,82,72.3
+196,Sam Liu,20,Ops,Low,Medium,1.8,0.0,0,4,4,0.87,2,82,61.7
+197,Elena Rostova,20,Ops,Low,Medium,1.8,0.0,1,6,12,0.82,2,100,92.5
+198,Sarah Jenkins,20,Ops,Low,Medium,1.8,0.0,0,8,5,0.94,1,90,73.7
+199,David Vance,20,Ops,Low,Medium,1.8,0.0,0,5,3,0.96,2,75,65.0
+200,Emily Chen,20,Ops,Low,Medium,1.8,0.0,0,3,1,0.81,2,95,59.1
+201,Alex Morgan,21,Ops,High,Urgent,13.1,0.0,0,8,1,0.93,3,100,62.2
+202,Priya Kapoor,21,Ops,High,Urgent,13.1,0.0,0,6,2,0.89,3,75,60.8
+203,Diego Alvarez,21,Ops,High,Urgent,13.1,0.0,0,5,3,0.77,0,82,68.1
+204,Jordan Reyes,21,Ops,High,Urgent,13.1,0.0,0,4,5,0.97,2,90,66.6
+205,Marcus Feld,21,Ops,High,Urgent,13.1,0.0,0,7,3,0.97,2,82,64.3
+206,Sam Liu,21,Ops,High,Urgent,13.1,0.0,0,4,5,0.77,3,82,56.3
+207,Elena Rostova,21,Ops,High,Urgent,13.1,0.0,1,6,14,0.95,3,100,88.9
+208,Sarah Jenkins,21,Ops,High,Urgent,13.1,0.0,0,8,1,0.86,2,90,69.7
+209,David Vance,21,Ops,High,Urgent,13.1,0.0,0,5,2,0.83,1,75,64.4
+210,Emily Chen,21,Ops,High,Urgent,13.1,0.0,0,3,2,0.96,0,95,68.9
+211,Alex Morgan,22,Platform,Low,Low,2.8,0.0,0,8,0,0.77,3,100,67.3
+212,Priya Kapoor,22,Platform,Low,Low,2.8,0.0,0,6,1,0.85,0,75,72.2
+213,Diego Alvarez,22,Platform,Low,Low,2.8,0.14,0,5,3,0.8,1,82,70.5
+214,Jordan Reyes,22,Platform,Low,Low,2.8,0.0,0,4,2,0.77,2,90,60.1
+215,Marcus Feld,22,Platform,Low,Low,2.8,0.0,1,7,11,0.77,1,82,96.5
+216,Sam Liu,22,Platform,Low,Low,2.8,0.0,0,4,5,0.91,1,82,68.6
+217,Elena Rostova,22,Platform,Low,Low,2.8,0.0,0,6,3,0.9,0,100,76.8
+218,Sarah Jenkins,22,Platform,Low,Low,2.8,0.0,1,8,7,0.89,3,90,86.9
+219,David Vance,22,Platform,Low,Low,2.8,0.0,0,5,0,0.75,2,75,63.2
+220,Emily Chen,22,Platform,Low,Low,2.8,0.0,0,3,3,0.91,3,95,52.4
+221,Alex Morgan,23,Growth,Low,Low,1.7,0.0,0,8,0,0.8,0,100,74.9
+222,Priya Kapoor,23,Growth,Low,Low,1.7,0.0,0,6,2,0.83,2,75,63.1
+223,Diego Alvarez,23,Growth,Low,Low,1.7,0.14,0,5,1,0.84,1,82,66.7
+224,Jordan Reyes,23,Growth,Low,Low,1.7,0.0,1,4,5,0.87,0,90,89.4
+225,Marcus Feld,23,Growth,Low,Low,1.7,0.0,0,7,4,0.9,3,82,62.8
+226,Sam Liu,23,Growth,Low,Low,1.7,0.0,0,4,5,0.78,3,82,59.5
+227,Elena Rostova,23,Growth,Low,Low,1.7,0.0,0,6,4,0.91,1,100,71.9
+228,Sarah Jenkins,23,Growth,Low,Low,1.7,0.0,0,8,0,0.89,3,90,63.9
+229,David Vance,23,Growth,Low,Low,1.7,0.0,0,5,2,0.97,2,75,64.3
+230,Emily Chen,23,Growth,Low,Low,1.7,0.0,0,3,5,0.77,2,95,60.0
+231,Alex Morgan,24,Strategy,Low,High,1.4,0.0,1,8,3,0.95,2,100,90.8
+232,Priya Kapoor,24,Strategy,Low,High,1.4,0.29,0,6,1,0.92,2,75,71.4
+233,Diego Alvarez,24,Strategy,Low,High,1.4,0.0,0,5,5,0.76,1,82,66.7
+234,Jordan Reyes,24,Strategy,Low,High,1.4,0.0,0,4,3,0.9,0,90,71.0
+235,Marcus Feld,24,Strategy,Low,High,1.4,0.0,0,7,4,0.95,0,82,80.7
+236,Sam Liu,24,Strategy,Low,High,1.4,0.0,0,4,1,0.84,3,82,56.6
+237,Elena Rostova,24,Strategy,Low,High,1.4,0.0,0,6,2,0.88,1,100,70.2
+238,Sarah Jenkins,24,Strategy,Low,High,1.4,0.0,0,8,0,0.75,0,90,69.0
+239,David Vance,24,Strategy,Low,High,1.4,0.0,0,5,0,0.81,0,75,73.7
+240,Emily Chen,24,Strategy,Low,High,1.4,0.0,0,3,3,0.87,3,95,55.2
+241,Alex Morgan,25,Ops,Low,Medium,1.3,0.0,0,8,3,0.91,0,100,76.0
+242,Priya Kapoor,25,Ops,Low,Medium,1.3,0.0,0,6,1,0.81,2,75,61.4
+243,Diego Alvarez,25,Ops,Low,Medium,1.3,0.0,0,5,0,0.87,1,82,67.4
+244,Jordan Reyes,25,Ops,Low,Medium,1.3,0.0,0,4,2,0.84,0,90,69.7
+245,Marcus Feld,25,Ops,Low,Medium,1.3,0.12,0,7,2,0.91,1,82,73.4
+246,Sam Liu,25,Ops,Low,Medium,1.3,0.0,0,4,3,0.78,0,82,69.7
+247,Elena Rostova,25,Ops,Low,Medium,1.3,0.17,1,6,12,0.9,1,100,99.0
+248,Sarah Jenkins,25,Ops,Low,Medium,1.3,0.0,0,8,5,0.75,3,90,66.6
+249,David Vance,25,Ops,Low,Medium,1.3,0.0,0,5,2,0.87,2,75,63.5
+250,Emily Chen,25,Ops,Low,Medium,1.3,0.0,0,3,2,0.92,0,95,70.4
+251,Alex Morgan,26,Design System,High,Low,6.6,0.0,0,8,0,0.83,3,100,63.2
+252,Priya Kapoor,26,Design System,High,Low,6.6,0.0,0,6,5,0.97,0,75,75.7
+253,Diego Alvarez,26,Design System,High,Low,6.6,0.0,1,5,18,0.85,2,82,94.8
+254,Jordan Reyes,26,Design System,High,Low,6.6,0.0,0,4,1,0.83,2,90,62.7
+255,Marcus Feld,26,Design System,High,Low,6.6,0.0,0,7,0,0.96,0,82,74.5
+256,Sam Liu,26,Design System,High,Low,6.6,0.0,0,4,0,0.95,0,82,72.0
+257,Elena Rostova,26,Design System,High,Low,6.6,0.0,0,6,1,0.76,2,100,63.3
+258,Sarah Jenkins,26,Design System,High,Low,6.6,0.0,0,8,0,0.88,3,90,64.1
+259,David Vance,26,Design System,High,Low,6.6,0.0,0,5,1,0.82,3,75,59.5
+260,Emily Chen,26,Design System,High,Low,6.6,0.0,0,3,0,0.88,0,95,67.2
+261,Alex Morgan,27,Research,High,Low,11.4,0.0,0,8,4,0.9,0,100,79.6
+262,Priya Kapoor,27,Research,High,Low,11.4,0.0,1,6,4,0.97,0,75,97.7
+263,Diego Alvarez,27,Research,High,Low,11.4,0.0,0,5,3,0.95,2,82,63.4
+264,Jordan Reyes,27,Research,High,Low,11.4,0.0,0,4,0,0.83,2,90,63.0
+265,Marcus Feld,27,Research,High,Low,11.4,0.0,0,7,4,0.93,1,82,69.3
+266,Sam Liu,27,Research,High,Low,11.4,0.0,0,4,3,0.98,1,82,68.0
+267,Elena Rostova,27,Research,High,Low,11.4,0.0,0,6,5,0.96,1,100,74.8
+268,Sarah Jenkins,27,Research,High,Low,11.4,0.0,0,8,0,0.8,2,90,70.3
+269,David Vance,27,Research,High,Low,11.4,0.0,0,5,5,0.94,0,75,73.3
+270,Emily Chen,27,Research,High,Low,11.4,0.0,0,3,5,0.84,2,95,62.1
+271,Alex Morgan,28,Design System,Medium,Urgent,3.7,0.0,0,8,0,0.8,1,100,66.5
+272,Priya Kapoor,28,Design System,Medium,Urgent,3.7,0.0,0,6,1,0.91,0,75,74.8
+273,Diego Alvarez,28,Design System,Medium,Urgent,3.7,0.14,1,5,4,0.96,3,82,82.8
+274,Jordan Reyes,28,Design System,Medium,Urgent,3.7,0.0,0,4,5,0.77,0,90,68.9
+275,Marcus Feld,28,Design System,Medium,Urgent,3.7,0.0,0,7,4,0.78,3,82,64.7
+276,Sam Liu,28,Design System,Medium,Urgent,3.7,0.14,0,4,3,0.9,1,82,69.9
+277,Elena Rostova,28,Design System,Medium,Urgent,3.7,0.0,0,6,1,0.82,2,100,66.5
+278,Sarah Jenkins,28,Design System,Medium,Urgent,3.7,0.0,0,8,5,0.83,3,90,64.4
+279,David Vance,28,Design System,Medium,Urgent,3.7,0.0,0,5,2,0.8,1,75,68.5
+280,Emily Chen,28,Design System,Medium,Urgent,3.7,0.0,0,3,0,0.79,1,95,65.7
+281,Alex Morgan,29,Ops,High,Urgent,7.7,0.0,0,8,3,0.86,3,100,66.5
+282,Priya Kapoor,29,Ops,High,Urgent,7.7,0.0,0,6,1,0.85,3,75,61.0
+283,Diego Alvarez,29,Ops,High,Urgent,7.7,0.0,0,5,2,0.95,0,82,73.8
+284,Jordan Reyes,29,Ops,High,Urgent,7.7,0.0,0,4,5,0.91,0,90,74.6
+285,Marcus Feld,29,Ops,High,Urgent,7.7,0.0,0,7,1,0.94,2,82,68.4
+286,Sam Liu,29,Ops,High,Urgent,7.7,0.0,0,4,2,0.84,0,82,72.0
+287,Elena Rostova,29,Ops,High,Urgent,7.7,0.17,1,6,12,0.81,1,100,98.6
+288,Sarah Jenkins,29,Ops,High,Urgent,7.7,0.0,0,8,3,0.88,1,90,73.2
+289,David Vance,29,Ops,High,Urgent,7.7,0.0,0,5,0,0.86,1,75,66.4
+290,Emily Chen,29,Ops,High,Urgent,7.7,0.0,0,3,1,0.78,3,95,56.0
+291,Alex Morgan,30,Design System,Low,Low,3.8,0.0,0,8,2,0.91,0,100,75.8
+292,Priya Kapoor,30,Design System,Low,Low,3.8,0.14,0,6,0,0.76,0,75,71.7
+293,Diego Alvarez,30,Design System,Low,Low,3.8,0.14,1,5,9,0.96,3,82,86.2
+294,Jordan Reyes,30,Design System,Low,Low,3.8,0.17,0,4,2,0.78,3,90,59.0
+295,Marcus Feld,30,Design System,Low,Low,3.8,0.0,0,7,0,0.79,3,82,61.4
+296,Sam Liu,30,Design System,Low,Low,3.8,0.0,0,4,0,0.84,3,82,54.7
+297,Elena Rostova,30,Design System,Low,Low,3.8,0.0,0,6,1,0.83,1,100,68.5
+298,Sarah Jenkins,30,Design System,Low,Low,3.8,0.0,0,8,1,0.76,1,90,72.7
+299,David Vance,30,Design System,Low,Low,3.8,0.0,0,5,5,0.82,3,75,61.6
+300,Emily Chen,30,Design System,Low,Low,3.8,0.0,0,3,0,0.81,1,95,61.8
+301,Alex Morgan,31,Design System,Medium,High,6.5,0.0,0,8,3,0.8,1,100,70.0
+302,Priya Kapoor,31,Design System,Medium,High,6.5,0.0,0,6,0,0.98,2,75,61.9
+303,Diego Alvarez,31,Design System,Medium,High,6.5,0.14,1,5,18,0.88,3,82,88.1
+304,Jordan Reyes,31,Design System,Medium,High,6.5,0.0,0,4,2,0.84,1,90,68.0
+305,Marcus Feld,31,Design System,Medium,High,6.5,0.0,0,7,0,0.82,1,82,72.4
+306,Sam Liu,31,Design System,Medium,High,6.5,0.0,0,4,2,0.76,3,82,57.4
+307,Elena Rostova,31,Design System,Medium,High,6.5,0.17,0,6,4,0.83,1,100,73.7
+308,Sarah Jenkins,31,Design System,Medium,High,6.5,0.0,0,8,5,0.81,0,90,77.0
+309,David Vance,31,Design System,Medium,High,6.5,0.0,0,5,1,0.88,3,75,56.2
+310,Emily Chen,31,Design System,Medium,High,6.5,0.0,0,3,1,0.79,2,95,62.7
+311,Alex Morgan,32,Growth,Medium,Medium,3.8,0.0,0,8,5,0.91,0,100,78.1
+312,Priya Kapoor,32,Growth,Medium,Medium,3.8,0.29,0,6,4,0.88,1,75,72.1
+313,Diego Alvarez,32,Growth,Medium,Medium,3.8,0.0,0,5,3,0.87,1,82,66.9
+314,Jordan Reyes,32,Growth,Medium,Medium,3.8,0.17,1,4,10,0.89,0,90,97.0
+315,Marcus Feld,32,Growth,Medium,Medium,3.8,0.0,0,7,4,0.86,2,82,68.4
+316,Sam Liu,32,Growth,Medium,Medium,3.8,0.0,0,4,1,0.83,1,82,64.2
+317,Elena Rostova,32,Growth,Medium,Medium,3.8,0.0,0,6,2,0.76,1,100,64.8
+318,Sarah Jenkins,32,Growth,Medium,Medium,3.8,0.0,0,8,0,0.94,2,90,65.6
+319,David Vance,32,Growth,Medium,Medium,3.8,0.0,0,5,0,0.84,3,75,56.1
+320,Emily Chen,32,Growth,Medium,Medium,3.8,0.0,0,3,2,0.78,1,95,63.1
+321,Alex Morgan,33,Ops,Medium,Urgent,7.8,0.0,0,8,5,0.97,3,100,66.5
+322,Priya Kapoor,33,Ops,Medium,Urgent,7.8,0.0,0,6,4,0.91,2,75,64.9
+323,Diego Alvarez,33,Ops,Medium,Urgent,7.8,0.0,0,5,1,0.9,1,82,64.8
+324,Jordan Reyes,33,Ops,Medium,Urgent,7.8,0.0,0,4,2,0.78,0,90,71.6
+325,Marcus Feld,33,Ops,Medium,Urgent,7.8,0.0,0,7,5,0.97,3,82,66.8
+326,Sam Liu,33,Ops,Medium,Urgent,7.8,0.0,0,4,4,0.76,2,82,58.9
+327,Elena Rostova,33,Ops,Medium,Urgent,7.8,0.0,1,6,10,0.9,0,100,99.0
+328,Sarah Jenkins,33,Ops,Medium,Urgent,7.8,0.0,0,8,5,0.77,2,90,68.3
+329,David Vance,33,Ops,Medium,Urgent,7.8,0.0,0,5,2,0.79,0,75,71.4
+330,Emily Chen,33,Ops,Medium,Urgent,7.8,0.0,0,3,5,0.95,3,95,56.6
+331,Alex Morgan,34,Ops,Medium,Urgent,6.1,0.0,0,8,0,0.81,1,100,70.5
+332,Priya Kapoor,34,Ops,Medium,Urgent,6.1,0.0,0,6,0,0.92,0,75,70.2
+333,Diego Alvarez,34,Ops,Medium,Urgent,6.1,0.0,0,5,3,0.85,3,82,63.7
+334,Jordan Reyes,34,Ops,Medium,Urgent,6.1,0.0,0,4,3,0.95,2,90,62.7
+335,Marcus Feld,34,Ops,Medium,Urgent,6.1,0.0,0,7,4,0.84,3,82,63.6
+336,Sam Liu,34,Ops,Medium,Urgent,6.1,0.0,0,4,5,0.8,3,82,56.1
+337,Elena Rostova,34,Ops,Medium,Urgent,6.1,0.17,1,6,5,0.93,0,100,97.8
+338,Sarah Jenkins,34,Ops,Medium,Urgent,6.1,0.0,0,8,0,0.77,1,90,71.9
+339,David Vance,34,Ops,Medium,Urgent,6.1,0.0,0,5,3,0.79,0,75,66.6
+340,Emily Chen,34,Ops,Medium,Urgent,6.1,0.0,0,3,0,0.83,3,95,54.3
+341,Alex Morgan,35,Strategy,Low,High,1.9,0.0,1,8,3,0.85,1,100,91.3
+342,Priya Kapoor,35,Strategy,Low,High,1.9,0.29,0,6,0,0.77,1,75,69.4
+343,Diego Alvarez,35,Strategy,Low,High,1.9,0.0,0,5,1,0.84,2,82,61.6
+344,Jordan Reyes,35,Strategy,Low,High,1.9,0.0,0,4,0,0.76,3,90,54.7
+345,Marcus Feld,35,Strategy,Low,High,1.9,0.0,0,7,1,0.76,0,82,71.2
+346,Sam Liu,35,Strategy,Low,High,1.9,0.0,0,4,5,0.89,3,82,60.2
+347,Elena Rostova,35,Strategy,Low,High,1.9,0.0,0,6,1,0.77,1,100,69.0
+348,Sarah Jenkins,35,Strategy,Low,High,1.9,0.0,0,8,0,0.86,0,90,76.6
+349,David Vance,35,Strategy,Low,High,1.9,0.0,0,5,2,0.93,3,75,56.6
+350,Emily Chen,35,Strategy,Low,High,1.9,0.0,0,3,0,0.9,3,95,56.5
+351,Alex Morgan,36,Platform,Low,Low,2.4,0.0,0,8,1,0.84,3,100,62.4
+352,Priya Kapoor,36,Platform,Low,Low,2.4,0.0,0,6,2,0.85,2,75,65.8
+353,Diego Alvarez,36,Platform,Low,Low,2.4,0.0,0,5,1,0.94,0,82,73.3
+354,Jordan Reyes,36,Platform,Low,Low,2.4,0.0,0,4,0,0.77,2,90,62.7
+355,Marcus Feld,36,Platform,Low,Low,2.4,0.0,1,7,20,0.85,1,82,95.5
+356,Sam Liu,36,Platform,Low,Low,2.4,0.0,0,4,4,0.85,3,82,57.3
+357,Elena Rostova,36,Platform,Low,Low,2.4,0.0,0,6,4,0.95,3,100,62.9
+358,Sarah Jenkins,36,Platform,Low,Low,2.4,0.0,1,8,4,0.87,1,90,95.1
+359,David Vance,36,Platform,Low,Low,2.4,0.0,0,5,0,0.97,3,75,61.6
+360,Emily Chen,36,Platform,Low,Low,2.4,0.0,0,3,1,0.94,1,95,70.3
+361,Alex Morgan,37,Strategy,Medium,Medium,5.9,0.17,1,8,4,0.85,3,100,89.1
+362,Priya Kapoor,37,Strategy,Medium,Medium,5.9,0.0,0,6,1,0.94,2,75,68.2
+363,Diego Alvarez,37,Strategy,Medium,Medium,5.9,0.0,0,5,2,0.96,0,82,74.4
+364,Jordan Reyes,37,Strategy,Medium,Medium,5.9,0.0,0,4,4,0.83,2,90,64.1
+365,Marcus Feld,37,Strategy,Medium,Medium,5.9,0.0,0,7,4,0.86,0,82,75.8
+366,Sam Liu,37,Strategy,Medium,Medium,5.9,0.0,0,4,4,0.93,0,82,68.7
+367,Elena Rostova,37,Strategy,Medium,Medium,5.9,0.0,0,6,3,0.78,0,100,75.6
+368,Sarah Jenkins,37,Strategy,Medium,Medium,5.9,0.0,0,8,0,0.93,2,90,66.6
+369,David Vance,37,Strategy,Medium,Medium,5.9,0.0,0,5,3,0.81,3,75,56.8
+370,Emily Chen,37,Strategy,Medium,Medium,5.9,0.0,0,3,1,0.81,1,95,62.9
+371,Alex Morgan,38,Platform,High,Medium,14.3,0.0,0,8,4,0.89,3,100,70.0
+372,Priya Kapoor,38,Platform,High,Medium,14.3,0.0,0,6,2,0.91,0,75,73.9
+373,Diego Alvarez,38,Platform,High,Medium,14.3,0.0,0,5,5,0.86,2,82,65.0
+374,Jordan Reyes,38,Platform,High,Medium,14.3,0.0,0,4,2,0.82,3,90,57.5
+375,Marcus Feld,38,Platform,High,Medium,14.3,0.12,1,7,6,0.97,1,82,98.8
+376,Sam Liu,38,Platform,High,Medium,14.3,0.0,0,4,3,0.93,2,82,66.9
+377,Elena Rostova,38,Platform,High,Medium,14.3,0.0,0,6,2,0.92,0,100,74.7
+378,Sarah Jenkins,38,Platform,High,Medium,14.3,0.14,1,8,16,0.92,2,90,99.0
+379,David Vance,38,Platform,High,Medium,14.3,0.0,0,5,0,0.87,1,75,68.8
+380,Emily Chen,38,Platform,High,Medium,14.3,0.0,0,3,3,0.78,0,95,69.8
+381,Alex Morgan,39,Research,Medium,Urgent,3.5,0.0,0,8,1,0.79,1,100,72.2
+382,Priya Kapoor,39,Research,Medium,Urgent,3.5,0.0,1,6,17,0.76,2,75,89.6
+383,Diego Alvarez,39,Research,Medium,Urgent,3.5,0.0,0,5,5,0.8,2,82,65.2
+384,Jordan Reyes,39,Research,Medium,Urgent,3.5,0.0,0,4,5,0.96,0,90,70.5
+385,Marcus Feld,39,Research,Medium,Urgent,3.5,0.0,0,7,1,0.84,3,82,63.3
+386,Sam Liu,39,Research,Medium,Urgent,3.5,0.0,0,4,4,0.88,2,82,66.5
+387,Elena Rostova,39,Research,Medium,Urgent,3.5,0.0,0,6,1,0.94,2,100,65.9
+388,Sarah Jenkins,39,Research,Medium,Urgent,3.5,0.0,0,8,2,0.76,0,90,72.0
+389,David Vance,39,Research,Medium,Urgent,3.5,0.0,0,5,1,0.95,1,75,69.1
+390,Emily Chen,39,Research,Medium,Urgent,3.5,0.0,0,3,5,0.8,3,95,55.5
+391,Alex Morgan,40,Research,Low,Urgent,1.5,0.0,0,8,4,0.75,0,100,75.4
+392,Priya Kapoor,40,Research,Low,Urgent,1.5,0.14,1,6,8,0.89,0,75,98.0
+393,Diego Alvarez,40,Research,Low,Urgent,1.5,0.0,0,5,1,0.81,2,82,61.5
+394,Jordan Reyes,40,Research,Low,Urgent,1.5,0.0,0,4,2,0.85,3,90,54.9
+395,Marcus Feld,40,Research,Low,Urgent,1.5,0.0,0,7,2,0.86,1,82,67.3
+396,Sam Liu,40,Research,Low,Urgent,1.5,0.0,0,4,4,0.84,0,82,71.1
+397,Elena Rostova,40,Research,Low,Urgent,1.5,0.0,0,6,0,0.87,2,100,62.2
+398,Sarah Jenkins,40,Research,Low,Urgent,1.5,0.0,0,8,2,0.82,0,90,74.7
+399,David Vance,40,Research,Low,Urgent,1.5,0.0,0,5,3,0.76,2,75,59.8
+400,Emily Chen,40,Research,Low,Urgent,1.5,0.0,0,3,2,0.9,2,95,58.2
+401,Alex Morgan,41,Platform,Low,Medium,2.5,0.0,0,8,1,0.78,1,100,74.2
+402,Priya Kapoor,41,Platform,Low,Medium,2.5,0.0,0,6,4,0.84,2,75,63.0
+403,Diego Alvarez,41,Platform,Low,Medium,2.5,0.0,0,5,5,0.78,0,82,68.0
+404,Jordan Reyes,41,Platform,Low,Medium,2.5,0.0,0,4,2,0.96,3,90,53.4
+405,Marcus Feld,41,Platform,Low,Medium,2.5,0.12,1,7,15,0.92,1,82,97.4
+406,Sam Liu,41,Platform,Low,Medium,2.5,0.0,0,4,5,0.87,3,82,61.9
+407,Elena Rostova,41,Platform,Low,Medium,2.5,0.0,0,6,5,0.83,2,100,69.0
+408,Sarah Jenkins,41,Platform,Low,Medium,2.5,0.14,1,8,20,0.79,0,90,99.0
+409,David Vance,41,Platform,Low,Medium,2.5,0.0,0,5,3,0.78,2,75,62.2
+410,Emily Chen,41,Platform,Low,Medium,2.5,0.0,0,3,1,0.97,2,95,58.9
+411,Alex Morgan,42,Strategy,Medium,High,5.0,0.17,1,8,5,0.8,1,100,95.9
+412,Priya Kapoor,42,Strategy,Medium,High,5.0,0.0,0,6,2,0.84,2,75,62.4
+413,Diego Alvarez,42,Strategy,Medium,High,5.0,0.0,0,5,3,0.95,3,82,63.3
+414,Jordan Reyes,42,Strategy,Medium,High,5.0,0.0,0,4,4,0.97,0,90,73.1
+415,Marcus Feld,42,Strategy,Medium,High,5.0,0.0,0,7,3,0.95,0,82,76.9
+416,Sam Liu,42,Strategy,Medium,High,5.0,0.0,0,4,2,0.85,1,82,64.1
+417,Elena Rostova,42,Strategy,Medium,High,5.0,0.0,0,6,1,0.98,2,100,64.1
+418,Sarah Jenkins,42,Strategy,Medium,High,5.0,0.0,0,8,3,0.78,1,90,73.2
+419,David Vance,42,Strategy,Medium,High,5.0,0.0,0,5,0,0.86,1,75,65.6
+420,Emily Chen,42,Strategy,Medium,High,5.0,0.0,0,3,3,0.81,1,95,65.5
+421,Alex Morgan,43,Growth,Medium,Medium,3.5,0.0,0,8,4,0.93,3,100,67.1
+422,Priya Kapoor,43,Growth,Medium,Medium,3.5,0.0,0,6,1,0.89,3,75,56.8
+423,Diego Alvarez,43,Growth,Medium,Medium,3.5,0.14,0,5,3,0.85,3,82,61.3
+424,Jordan Reyes,43,Growth,Medium,Medium,3.5,0.17,1,4,9,0.92,0,90,97.1
+425,Marcus Feld,43,Growth,Medium,Medium,3.5,0.0,0,7,2,0.92,1,82,71.0
+426,Sam Liu,43,Growth,Medium,Medium,3.5,0.0,0,4,5,0.81,2,82,62.7
+427,Elena Rostova,43,Growth,Medium,Medium,3.5,0.0,0,6,2,0.78,3,100,59.1
+428,Sarah Jenkins,43,Growth,Medium,Medium,3.5,0.0,0,8,0,0.94,2,90,67.9
+429,David Vance,43,Growth,Medium,Medium,3.5,0.0,0,5,2,0.85,2,75,60.0
+430,Emily Chen,43,Growth,Medium,Medium,3.5,0.0,0,3,1,0.83,3,95,57.3
+431,Alex Morgan,44,Growth,Low,Medium,2.3,0.0,0,8,2,0.92,1,100,77.4
+432,Priya Kapoor,44,Growth,Low,Medium,2.3,0.0,0,6,3,0.75,1,75,66.3
+433,Diego Alvarez,44,Growth,Low,Medium,2.3,0.14,0,5,5,0.98,1,82,71.8
+434,Jordan Reyes,44,Growth,Low,Medium,2.3,0.0,1,4,8,0.78,0,90,89.6
+435,Marcus Feld,44,Growth,Low,Medium,2.3,0.0,0,7,3,0.95,2,82,68.0
+436,Sam Liu,44,Growth,Low,Medium,2.3,0.0,0,4,4,0.98,0,82,69.1
+437,Elena Rostova,44,Growth,Low,Medium,2.3,0.0,0,6,5,0.94,0,100,75.1
+438,Sarah Jenkins,44,Growth,Low,Medium,2.3,0.0,0,8,3,0.78,2,90,65.9
+439,David Vance,44,Growth,Low,Medium,2.3,0.0,0,5,3,0.91,1,75,66.9
+440,Emily Chen,44,Growth,Low,Medium,2.3,0.0,0,3,2,0.85,0,95,66.1
+441,Alex Morgan,45,Strategy,Medium,Urgent,7.5,0.17,1,8,19,0.81,1,100,99.0
+442,Priya Kapoor,45,Strategy,Medium,Urgent,7.5,0.0,0,6,4,0.92,0,75,76.0
+443,Diego Alvarez,45,Strategy,Medium,Urgent,7.5,0.0,0,5,2,0.78,0,82,67.7
+444,Jordan Reyes,45,Strategy,Medium,Urgent,7.5,0.0,0,4,2,0.94,1,90,66.9
+445,Marcus Feld,45,Strategy,Medium,Urgent,7.5,0.0,0,7,2,0.91,2,82,68.0
+446,Sam Liu,45,Strategy,Medium,Urgent,7.5,0.0,0,4,1,0.91,3,82,59.8
+447,Elena Rostova,45,Strategy,Medium,Urgent,7.5,0.0,0,6,2,0.8,0,100,70.9
+448,Sarah Jenkins,45,Strategy,Medium,Urgent,7.5,0.0,0,8,4,0.9,1,90,69.7
+449,David Vance,45,Strategy,Medium,Urgent,7.5,0.0,0,5,0,0.93,0,75,70.4
+450,Emily Chen,45,Strategy,Medium,Urgent,7.5,0.0,0,3,2,0.9,3,95,56.3
+451,Alex Morgan,46,Strategy,High,High,15.8,0.17,1,8,12,0.81,0,100,99.0
+452,Priya Kapoor,46,Strategy,High,High,15.8,0.0,0,6,0,0.95,2,75,65.0
+453,Diego Alvarez,46,Strategy,High,High,15.8,0.0,0,5,5,0.82,0,82,75.1
+454,Jordan Reyes,46,Strategy,High,High,15.8,0.0,0,4,0,0.75,1,90,65.9
+455,Marcus Feld,46,Strategy,High,High,15.8,0.0,0,7,5,0.9,2,82,66.8
+456,Sam Liu,46,Strategy,High,High,15.8,0.0,0,4,4,0.81,0,82,71.9
+457,Elena Rostova,46,Strategy,High,High,15.8,0.0,0,6,2,0.94,1,100,71.9
+458,Sarah Jenkins,46,Strategy,High,High,15.8,0.0,0,8,3,0.81,3,90,65.4
+459,David Vance,46,Strategy,High,High,15.8,0.0,0,5,5,0.95,3,75,59.1
+460,Emily Chen,46,Strategy,High,High,15.8,0.0,0,3,0,0.78,0,95,64.2
+461,Alex Morgan,47,Growth,Low,High,3.4,0.0,0,8,1,0.77,3,100,64.2
+462,Priya Kapoor,47,Growth,Low,High,3.4,0.0,0,6,1,0.89,2,75,61.3
+463,Diego Alvarez,47,Growth,Low,High,3.4,0.0,0,5,4,0.76,1,82,64.9
+464,Jordan Reyes,47,Growth,Low,High,3.4,0.17,1,4,16,0.85,0,90,99.0
+465,Marcus Feld,47,Growth,Low,High,3.4,0.0,0,7,2,0.9,0,82,73.8
+466,Sam Liu,47,Growth,Low,High,3.4,0.0,0,4,5,0.88,1,82,64.5
+467,Elena Rostova,47,Growth,Low,High,3.4,0.0,0,6,5,0.95,0,100,73.1
+468,Sarah Jenkins,47,Growth,Low,High,3.4,0.0,0,8,3,0.83,3,90,65.6
+469,David Vance,47,Growth,Low,High,3.4,0.0,0,5,1,0.94,0,75,75.8
+470,Emily Chen,47,Growth,Low,High,3.4,0.0,0,3,4,0.95,3,95,59.1
+471,Alex Morgan,48,Platform,High,Low,14.6,0.0,0,8,1,0.77,3,100,62.4
+472,Priya Kapoor,48,Platform,High,Low,14.6,0.0,0,6,2,0.76,1,75,69.0
+473,Diego Alvarez,48,Platform,High,Low,14.6,0.0,0,5,4,0.9,3,82,60.9
+474,Jordan Reyes,48,Platform,High,Low,14.6,0.0,0,4,3,0.93,3,90,58.6
+475,Marcus Feld,48,Platform,High,Low,14.6,0.0,1,7,5,0.95,3,82,82.3
+476,Sam Liu,48,Platform,High,Low,14.6,0.0,0,4,5,0.9,0,82,76.7
+477,Elena Rostova,48,Platform,High,Low,14.6,0.0,0,6,3,0.84,0,100,75.5
+478,Sarah Jenkins,48,Platform,High,Low,14.6,0.0,1,8,12,0.95,1,90,94.9
+479,David Vance,48,Platform,High,Low,14.6,0.0,0,5,5,0.9,2,75,64.3
+480,Emily Chen,48,Platform,High,Low,14.6,0.0,0,3,1,0.94,2,95,61.7
+481,Alex Morgan,49,Growth,Medium,High,4.5,0.0,0,8,4,0.93,3,100,65.9
+482,Priya Kapoor,49,Growth,Medium,High,4.5,0.0,0,6,3,0.78,1,75,66.2
+483,Diego Alvarez,49,Growth,Medium,High,4.5,0.14,0,5,0,0.83,2,82,62.2
+484,Jordan Reyes,49,Growth,Medium,High,4.5,0.0,1,4,6,0.76,1,90,86.5
+485,Marcus Feld,49,Growth,Medium,High,4.5,0.0,0,7,3,0.78,3,82,64.1
+486,Sam Liu,49,Growth,Medium,High,4.5,0.0,0,4,1,0.78,3,82,58.1
+487,Elena Rostova,49,Growth,Medium,High,4.5,0.0,0,6,1,0.86,1,100,68.9
+488,Sarah Jenkins,49,Growth,Medium,High,4.5,0.0,0,8,3,0.76,0,90,74.7
+489,David Vance,49,Growth,Medium,High,4.5,0.0,0,5,3,0.86,1,75,67.5
+490,Emily Chen,49,Growth,Medium,High,4.5,0.0,0,3,5,0.76,3,95,57.3
+491,Alex Morgan,50,Platform,High,Medium,10.0,0.0,0,8,4,0.86,1,100,73.2
+492,Priya Kapoor,50,Platform,High,Medium,10.0,0.0,0,6,1,0.77,2,75,61.8
+493,Diego Alvarez,50,Platform,High,Medium,10.0,0.0,0,5,4,0.95,3,82,65.5
+494,Jordan Reyes,50,Platform,High,Medium,10.0,0.0,0,4,1,0.81,2,90,60.5
+495,Marcus Feld,50,Platform,High,Medium,10.0,0.12,1,7,12,0.85,1,82,98.7
+496,Sam Liu,50,Platform,High,Medium,10.0,0.0,0,4,5,0.87,2,82,65.4
+497,Elena Rostova,50,Platform,High,Medium,10.0,0.0,0,6,5,0.92,1,100,72.5
+498,Sarah Jenkins,50,Platform,High,Medium,10.0,0.14,1,8,12,0.91,1,90,99.0
+499,David Vance,50,Platform,High,Medium,10.0,0.0,0,5,5,0.9,1,75,65.7
+500,Emily Chen,50,Platform,High,Medium,10.0,0.0,0,3,2,0.91,2,95,61.3
+501,Alex Morgan,51,Ops,High,Low,11.8,0.0,0,8,4,0.86,3,100,63.7
+502,Priya Kapoor,51,Ops,High,Low,11.8,0.0,0,6,4,0.82,3,75,57.2
+503,Diego Alvarez,51,Ops,High,Low,11.8,0.0,0,5,0,0.87,0,82,69.8
+504,Jordan Reyes,51,Ops,High,Low,11.8,0.0,0,4,0,0.8,1,90,64.9
+505,Marcus Feld,51,Ops,High,Low,11.8,0.0,0,7,2,0.91,1,82,72.3
+506,Sam Liu,51,Ops,High,Low,11.8,0.0,0,4,2,0.8,0,82,66.5
+507,Elena Rostova,51,Ops,High,Low,11.8,0.0,1,6,14,0.94,0,100,98.2
+508,Sarah Jenkins,51,Ops,High,Low,11.8,0.0,0,8,4,0.95,3,90,64.0
+509,David Vance,51,Ops,High,Low,11.8,0.0,0,5,1,0.87,2,75,62.2
+510,Emily Chen,51,Ops,High,Low,11.8,0.0,0,3,3,0.84,2,95,60.6
+511,Alex Morgan,52,Ops,Medium,Medium,4.0,0.0,0,8,4,0.76,2,100,69.8
+512,Priya Kapoor,52,Ops,Medium,Medium,4.0,0.0,0,6,3,0.94,2,75,69.5
+513,Diego Alvarez,52,Ops,Medium,Medium,4.0,0.0,0,5,4,0.88,1,82,69.2
+514,Jordan Reyes,52,Ops,Medium,Medium,4.0,0.0,0,4,2,0.85,0,90,64.9
+515,Marcus Feld,52,Ops,Medium,Medium,4.0,0.0,0,7,1,0.97,0,82,73.3
+516,Sam Liu,52,Ops,Medium,Medium,4.0,0.0,0,4,4,0.81,1,82,67.7
+517,Elena Rostova,52,Ops,Medium,Medium,4.0,0.0,1,6,11,0.75,3,100,84.7
+518,Sarah Jenkins,52,Ops,Medium,Medium,4.0,0.0,0,8,1,0.96,0,90,75.5
+519,David Vance,52,Ops,Medium,Medium,4.0,0.0,0,5,5,0.89,2,75,62.0
+520,Emily Chen,52,Ops,Medium,Medium,4.0,0.0,0,3,2,0.77,2,95,60.1
+521,Alex Morgan,53,Ops,Low,High,3.8,0.0,0,8,4,0.8,1,100,69.5
+522,Priya Kapoor,53,Ops,Low,High,3.8,0.0,0,6,1,0.85,3,75,59.3
+523,Diego Alvarez,53,Ops,Low,High,3.8,0.0,0,5,0,0.83,1,82,65.0
+524,Jordan Reyes,53,Ops,Low,High,3.8,0.0,0,4,2,0.8,3,90,56.0
+525,Marcus Feld,53,Ops,Low,High,3.8,0.0,0,7,4,0.94,0,82,77.4
+526,Sam Liu,53,Ops,Low,High,3.8,0.0,0,4,1,0.96,1,82,67.4
+527,Elena Rostova,53,Ops,Low,High,3.8,0.0,1,6,4,0.91,2,100,84.5
+528,Sarah Jenkins,53,Ops,Low,High,3.8,0.0,0,8,0,0.84,2,90,69.3
+529,David Vance,53,Ops,Low,High,3.8,0.0,0,5,0,0.96,2,75,60.5
+530,Emily Chen,53,Ops,Low,High,3.8,0.0,0,3,3,0.76,1,95,64.1
+531,Alex Morgan,54,Research,Medium,Low,6.3,0.0,0,8,2,0.87,0,100,79.2
+532,Priya Kapoor,54,Research,Medium,Low,6.3,0.14,1,6,20,0.87,0,75,99.0
+533,Diego Alvarez,54,Research,Medium,Low,6.3,0.0,0,5,1,0.9,1,82,68.5
+534,Jordan Reyes,54,Research,Medium,Low,6.3,0.0,0,4,0,0.8,3,90,54.9
+535,Marcus Feld,54,Research,Medium,Low,6.3,0.0,0,7,5,0.94,0,82,76.5
+536,Sam Liu,54,Research,Medium,Low,6.3,0.14,0,4,3,0.91,0,82,71.7
+537,Elena Rostova,54,Research,Medium,Low,6.3,0.0,0,6,0,0.77,1,100,68.4
+538,Sarah Jenkins,54,Research,Medium,Low,6.3,0.0,0,8,4,0.94,2,90,67.4
+539,David Vance,54,Research,Medium,Low,6.3,0.0,0,5,3,0.84,3,75,58.8
+540,Emily Chen,54,Research,Medium,Low,6.3,0.17,0,3,5,0.78,0,95,72.2
+541,Alex Morgan,55,Research,Medium,High,6.6,0.0,0,8,5,0.92,0,100,78.8
+542,Priya Kapoor,55,Research,Medium,High,6.6,0.14,1,6,5,0.83,0,75,93.0
+543,Diego Alvarez,55,Research,Medium,High,6.6,0.0,0,5,2,0.93,2,82,62.6
+544,Jordan Reyes,55,Research,Medium,High,6.6,0.0,0,4,3,0.84,0,90,69.4
+545,Marcus Feld,55,Research,Medium,High,6.6,0.0,0,7,3,0.79,1,82,71.3
+546,Sam Liu,55,Research,Medium,High,6.6,0.0,0,4,4,0.82,1,82,67.8
+547,Elena Rostova,55,Research,Medium,High,6.6,0.0,0,6,2,0.91,2,100,66.4
+548,Sarah Jenkins,55,Research,Medium,High,6.6,0.0,0,8,4,0.78,0,90,76.2
+549,David Vance,55,Research,Medium,High,6.6,0.0,0,5,0,0.88,3,75,53.3
+550,Emily Chen,55,Research,Medium,High,6.6,0.0,0,3,2,0.8,2,95,59.1
+551,Alex Morgan,56,Research,Medium,Urgent,4.9,0.0,0,8,1,0.84,1,100,72.6
+552,Priya Kapoor,56,Research,Medium,Urgent,4.9,0.14,1,6,11,0.79,1,75,95.5
+553,Diego Alvarez,56,Research,Medium,Urgent,4.9,0.0,0,5,5,0.93,0,82,76.2
+554,Jordan Reyes,56,Research,Medium,Urgent,4.9,0.0,0,4,4,0.86,0,90,67.4
+555,Marcus Feld,56,Research,Medium,Urgent,4.9,0.0,0,7,2,0.9,2,82,69.2
+556,Sam Liu,56,Research,Medium,Urgent,4.9,0.0,0,4,3,0.97,2,82,65.2
+557,Elena Rostova,56,Research,Medium,Urgent,4.9,0.0,0,6,1,0.9,1,100,71.7
+558,Sarah Jenkins,56,Research,Medium,Urgent,4.9,0.0,0,8,1,0.82,3,90,64.8
+559,David Vance,56,Research,Medium,Urgent,4.9,0.0,0,5,2,0.89,2,75,62.7
+560,Emily Chen,56,Research,Medium,Urgent,4.9,0.0,0,3,4,0.83,2,95,60.5
+561,Alex Morgan,57,Ops,Medium,Low,6.2,0.0,0,8,3,0.79,2,100,68.4
+562,Priya Kapoor,57,Ops,Medium,Low,6.2,0.0,0,6,5,0.9,2,75,67.7
+563,Diego Alvarez,57,Ops,Medium,Low,6.2,0.0,0,5,2,0.78,2,82,64.0
+564,Jordan Reyes,57,Ops,Medium,Low,6.2,0.0,0,4,2,0.93,3,90,57.3
+565,Marcus Feld,57,Ops,Medium,Low,6.2,0.0,0,7,4,0.78,0,82,76.6
+566,Sam Liu,57,Ops,Medium,Low,6.2,0.0,0,4,1,0.95,1,82,62.8
+567,Elena Rostova,57,Ops,Medium,Low,6.2,0.17,1,6,11,0.92,0,100,99.0
+568,Sarah Jenkins,57,Ops,Medium,Low,6.2,0.0,0,8,4,0.9,3,90,61.3
+569,David Vance,57,Ops,Medium,Low,6.2,0.0,0,5,4,0.8,0,75,68.9
+570,Emily Chen,57,Ops,Medium,Low,6.2,0.0,0,3,4,0.86,1,95,65.1
+571,Alex Morgan,58,Research,High,Urgent,12.6,0.0,0,8,2,0.84,2,100,70.0
+572,Priya Kapoor,58,Research,High,Urgent,12.6,0.14,1,6,5,0.84,0,75,97.6
+573,Diego Alvarez,58,Research,High,Urgent,12.6,0.0,0,5,5,0.8,1,82,68.1
+574,Jordan Reyes,58,Research,High,Urgent,12.6,0.0,0,4,1,0.79,1,90,63.8
+575,Marcus Feld,58,Research,High,Urgent,12.6,0.0,0,7,5,0.92,2,82,71.6
+576,Sam Liu,58,Research,High,Urgent,12.6,0.14,0,4,1,0.76,2,82,63.2
+577,Elena Rostova,58,Research,High,Urgent,12.6,0.0,0,6,1,0.76,1,100,64.6
+578,Sarah Jenkins,58,Research,High,Urgent,12.6,0.0,0,8,3,0.86,3,90,64.2
+579,David Vance,58,Research,High,Urgent,12.6,0.0,0,5,0,0.76,2,75,65.0
+580,Emily Chen,58,Research,High,Urgent,12.6,0.17,0,3,5,0.94,2,95,68.8
+581,Alex Morgan,59,Platform,Medium,High,6.5,0.0,0,8,4,0.88,1,100,72.4
+582,Priya Kapoor,59,Platform,Medium,High,6.5,0.0,0,6,4,0.9,0,75,75.1
+583,Diego Alvarez,59,Platform,Medium,High,6.5,0.0,0,5,4,0.81,1,82,65.8
+584,Jordan Reyes,59,Platform,Medium,High,6.5,0.0,0,4,2,0.86,3,90,57.9
+585,Marcus Feld,59,Platform,Medium,High,6.5,0.12,1,7,3,0.87,1,82,91.3
+586,Sam Liu,59,Platform,Medium,High,6.5,0.0,0,4,4,0.9,1,82,67.6
+587,Elena Rostova,59,Platform,Medium,High,6.5,0.0,0,6,1,0.79,2,100,61.4
+588,Sarah Jenkins,59,Platform,Medium,High,6.5,0.14,1,8,10,0.85,2,90,91.9
+589,David Vance,59,Platform,Medium,High,6.5,0.0,0,5,5,0.78,3,75,56.9
+590,Emily Chen,59,Platform,Medium,High,6.5,0.0,0,3,5,0.94,0,95,71.5
+591,Alex Morgan,60,Strategy,Low,Medium,2.4,0.17,1,8,10,0.76,1,100,99.0
+592,Priya Kapoor,60,Strategy,Low,Medium,2.4,0.0,0,6,4,0.78,1,75,70.3
+593,Diego Alvarez,60,Strategy,Low,Medium,2.4,0.0,0,5,2,0.96,3,82,58.1
+594,Jordan Reyes,60,Strategy,Low,Medium,2.4,0.0,0,4,0,0.95,2,90,60.5
+595,Marcus Feld,60,Strategy,Low,Medium,2.4,0.0,0,7,0,0.8,3,82,61.4
+596,Sam Liu,60,Strategy,Low,Medium,2.4,0.0,0,4,3,0.89,1,82,65.6
+597,Elena Rostova,60,Strategy,Low,Medium,2.4,0.0,0,6,4,0.9,2,100,68.5
+598,Sarah Jenkins,60,Strategy,Low,Medium,2.4,0.0,0,8,3,0.89,0,90,79.5
+599,David Vance,60,Strategy,Low,Medium,2.4,0.0,0,5,1,0.84,1,75,67.2
+600,Emily Chen,60,Strategy,Low,Medium,2.4,0.0,0,3,4,0.91,1,95,67.2
+601,Alex Morgan,61,Research,Medium,Medium,4.2,0.0,0,8,4,0.77,3,100,66.9
+602,Priya Kapoor,61,Research,Medium,Medium,4.2,0.0,1,6,20,0.87,0,75,99.0
+603,Diego Alvarez,61,Research,Medium,Medium,4.2,0.0,0,5,0,0.86,1,82,68.2
+604,Jordan Reyes,61,Research,Medium,Medium,4.2,0.0,0,4,0,0.96,3,90,56.7
+605,Marcus Feld,61,Research,Medium,Medium,4.2,0.0,0,7,4,0.85,0,82,74.4
+606,Sam Liu,61,Research,Medium,Medium,4.2,0.0,0,4,3,0.93,3,82,56.9
+607,Elena Rostova,61,Research,Medium,Medium,4.2,0.0,0,6,2,0.89,0,100,72.5
+608,Sarah Jenkins,61,Research,Medium,Medium,4.2,0.0,0,8,1,0.96,0,90,77.3
+609,David Vance,61,Research,Medium,Medium,4.2,0.0,0,5,2,0.89,3,75,59.1
+610,Emily Chen,61,Research,Medium,Medium,4.2,0.0,0,3,5,0.93,0,95,71.3
+611,Alex Morgan,62,Strategy,Low,High,2.4,0.0,1,8,19,0.75,1,100,99.0
+612,Priya Kapoor,62,Strategy,Low,High,2.4,0.0,0,6,2,0.77,3,75,57.8
+613,Diego Alvarez,62,Strategy,Low,High,2.4,0.0,0,5,5,0.88,2,82,66.2
+614,Jordan Reyes,62,Strategy,Low,High,2.4,0.0,0,4,2,0.89,3,90,56.7
+615,Marcus Feld,62,Strategy,Low,High,2.4,0.12,0,7,1,0.85,3,82,64.6
+616,Sam Liu,62,Strategy,Low,High,2.4,0.0,0,4,3,0.81,2,82,64.0
+617,Elena Rostova,62,Strategy,Low,High,2.4,0.0,0,6,4,0.83,3,100,61.9
+618,Sarah Jenkins,62,Strategy,Low,High,2.4,0.0,0,8,5,0.78,1,90,68.9
+619,David Vance,62,Strategy,Low,High,2.4,0.0,0,5,3,0.93,1,75,70.0
+620,Emily Chen,62,Strategy,Low,High,2.4,0.0,0,3,2,0.93,0,95,71.0
+621,Alex Morgan,63,Ops,High,Low,12.7,0.0,0,8,1,0.84,0,100,77.1
+622,Priya Kapoor,63,Ops,High,Low,12.7,0.0,0,6,3,0.96,3,75,58.3
+623,Diego Alvarez,63,Ops,High,Low,12.7,0.0,0,5,0,0.76,1,82,63.3
+624,Jordan Reyes,63,Ops,High,Low,12.7,0.0,0,4,5,0.84,3,90,61.4
+625,Marcus Feld,63,Ops,High,Low,12.7,0.0,0,7,4,0.9,2,82,67.0
+626,Sam Liu,63,Ops,High,Low,12.7,0.0,0,4,1,0.9,3,82,55.0
+627,Elena Rostova,63,Ops,High,Low,12.7,0.0,1,6,3,0.8,2,100,86.7
+628,Sarah Jenkins,63,Ops,High,Low,12.7,0.0,0,8,4,0.87,1,90,76.5
+629,David Vance,63,Ops,High,Low,12.7,0.0,0,5,4,0.79,0,75,69.3
+630,Emily Chen,63,Ops,High,Low,12.7,0.0,0,3,1,0.77,2,95,61.7
+631,Alex Morgan,64,Design System,High,Medium,10.5,0.0,0,8,3,0.83,3,100,63.7
+632,Priya Kapoor,64,Design System,High,Medium,10.5,0.0,0,6,0,0.92,0,75,72.7
+633,Diego Alvarez,64,Design System,High,Medium,10.5,0.14,1,5,5,0.88,2,82,84.9
+634,Jordan Reyes,64,Design System,High,Medium,10.5,0.0,0,4,1,0.89,1,90,68.9
+635,Marcus Feld,64,Design System,High,Medium,10.5,0.0,0,7,3,0.96,0,82,75.6
+636,Sam Liu,64,Design System,High,Medium,10.5,0.0,0,4,0,0.88,2,82,62.9
+637,Elena Rostova,64,Design System,High,Medium,10.5,0.0,0,6,2,0.97,2,100,69.3
+638,Sarah Jenkins,64,Design System,High,Medium,10.5,0.0,0,8,4,0.81,3,90,62.0
+639,David Vance,64,Design System,High,Medium,10.5,0.0,0,5,3,0.88,1,75,67.8
+640,Emily Chen,64,Design System,High,Medium,10.5,0.0,0,3,3,0.91,0,95,64.8
+641,Alex Morgan,65,Growth,High,Medium,8.7,0.0,0,8,3,0.78,0,100,73.7
+642,Priya Kapoor,65,Growth,High,Medium,8.7,0.0,0,6,1,0.91,1,75,70.7
+643,Diego Alvarez,65,Growth,High,Medium,8.7,0.14,0,5,2,0.84,2,82,64.9
+644,Jordan Reyes,65,Growth,High,Medium,8.7,0.17,1,4,11,0.81,0,90,96.6
+645,Marcus Feld,65,Growth,High,Medium,8.7,0.0,0,7,3,0.9,2,82,71.2
+646,Sam Liu,65,Growth,High,Medium,8.7,0.0,0,4,3,0.82,1,82,67.9
+647,Elena Rostova,65,Growth,High,Medium,8.7,0.0,0,6,4,0.81,1,100,68.8
+648,Sarah Jenkins,65,Growth,High,Medium,8.7,0.0,0,8,5,0.81,2,90,69.1
+649,David Vance,65,Growth,High,Medium,8.7,0.0,0,5,1,0.8,1,75,66.7
+650,Emily Chen,65,Growth,High,Medium,8.7,0.0,0,3,0,0.78,0,95,65.4
+651,Alex Morgan,66,Platform,Medium,Medium,4.5,0.0,0,8,5,0.97,3,100,64.6
+652,Priya Kapoor,66,Platform,Medium,Medium,4.5,0.0,0,6,4,0.97,3,75,60.2
+653,Diego Alvarez,66,Platform,Medium,Medium,4.5,0.0,0,5,2,0.89,3,82,62.8
+654,Jordan Reyes,66,Platform,Medium,Medium,4.5,0.0,0,4,4,0.95,3,90,57.5
+655,Marcus Feld,66,Platform,Medium,Medium,4.5,0.12,1,7,8,0.98,2,82,89.6
+656,Sam Liu,66,Platform,Medium,Medium,4.5,0.0,0,4,1,0.76,3,82,58.2
+657,Elena Rostova,66,Platform,Medium,Medium,4.5,0.0,0,6,3,0.97,0,100,73.2
+658,Sarah Jenkins,66,Platform,Medium,Medium,4.5,0.14,1,8,8,0.86,0,90,99.0
+659,David Vance,66,Platform,Medium,Medium,4.5,0.0,0,5,5,0.87,2,75,64.3
+660,Emily Chen,66,Platform,Medium,Medium,4.5,0.0,0,3,1,0.84,0,95,67.9
+661,Alex Morgan,67,Research,Low,Medium,2.2,0.0,0,8,2,0.83,2,100,68.9
+662,Priya Kapoor,67,Research,Low,Medium,2.2,0.14,1,6,11,0.86,2,75,92.4
+663,Diego Alvarez,67,Research,Low,Medium,2.2,0.0,0,5,2,0.79,3,82,59.3
+664,Jordan Reyes,67,Research,Low,Medium,2.2,0.0,0,4,2,0.83,3,90,60.8
+665,Marcus Feld,67,Research,Low,Medium,2.2,0.0,0,7,2,0.85,1,82,73.1
+666,Sam Liu,67,Research,Low,Medium,2.2,0.14,0,4,0,0.92,1,82,67.0
+667,Elena Rostova,67,Research,Low,Medium,2.2,0.0,0,6,4,0.85,3,100,63.7
+668,Sarah Jenkins,67,Research,Low,Medium,2.2,0.0,0,8,5,0.78,0,90,80.2
+669,David Vance,67,Research,Low,Medium,2.2,0.0,0,5,1,0.85,1,75,70.1
+670,Emily Chen,67,Research,Low,Medium,2.2,0.17,0,3,4,0.87,2,95,64.3
+671,Alex Morgan,68,Ops,High,High,6.1,0.0,0,8,3,0.82,0,100,74.2
+672,Priya Kapoor,68,Ops,High,High,6.1,0.0,0,6,0,0.8,2,75,64.6
+673,Diego Alvarez,68,Ops,High,High,6.1,0.0,0,5,3,0.94,0,82,70.8
+674,Jordan Reyes,68,Ops,High,High,6.1,0.0,0,4,2,0.83,2,90,62.4
+675,Marcus Feld,68,Ops,High,High,6.1,0.0,0,7,2,0.75,0,82,71.3
+676,Sam Liu,68,Ops,High,High,6.1,0.0,0,4,4,0.8,1,82,68.5
+677,Elena Rostova,68,Ops,High,High,6.1,0.17,1,6,12,0.83,3,100,89.1
+678,Sarah Jenkins,68,Ops,High,High,6.1,0.0,0,8,0,0.84,2,90,64.7
+679,David Vance,68,Ops,High,High,6.1,0.0,0,5,3,0.9,1,75,69.7
+680,Emily Chen,68,Ops,High,High,6.1,0.0,0,3,2,0.85,3,95,54.6
+681,Alex Morgan,69,Platform,High,Urgent,11.4,0.0,0,8,0,0.77,2,100,66.9
+682,Priya Kapoor,69,Platform,High,Urgent,11.4,0.0,0,6,2,0.91,3,75,62.6
+683,Diego Alvarez,69,Platform,High,Urgent,11.4,0.0,0,5,2,0.95,2,82,64.1
+684,Jordan Reyes,69,Platform,High,Urgent,11.4,0.0,0,4,3,0.85,1,90,64.1
+685,Marcus Feld,69,Platform,High,Urgent,11.4,0.12,1,7,3,0.78,1,82,89.3
+686,Sam Liu,69,Platform,High,Urgent,11.4,0.0,0,4,5,0.92,1,82,63.8
+687,Elena Rostova,69,Platform,High,Urgent,11.4,0.0,0,6,1,0.84,0,100,76.7
+688,Sarah Jenkins,69,Platform,High,Urgent,11.4,0.14,1,8,20,0.76,3,90,95.8
+689,David Vance,69,Platform,High,Urgent,11.4,0.0,0,5,4,0.93,0,75,74.8
+690,Emily Chen,69,Platform,High,Urgent,11.4,0.0,0,3,0,0.9,3,95,57.9
+691,Alex Morgan,70,Growth,Low,Medium,3.0,0.0,0,8,2,0.8,2,100,67.0
+692,Priya Kapoor,70,Growth,Low,Medium,3.0,0.0,0,6,4,0.94,0,75,74.5
+693,Diego Alvarez,70,Growth,Low,Medium,3.0,0.0,0,5,0,0.9,2,82,64.1
+694,Jordan Reyes,70,Growth,Low,Medium,3.0,0.17,1,4,20,0.97,3,90,89.0
+695,Marcus Feld,70,Growth,Low,Medium,3.0,0.0,0,7,1,0.97,1,82,68.9
+696,Sam Liu,70,Growth,Low,Medium,3.0,0.0,0,4,5,0.9,3,82,58.4
+697,Elena Rostova,70,Growth,Low,Medium,3.0,0.0,0,6,4,0.9,2,100,68.9
+698,Sarah Jenkins,70,Growth,Low,Medium,3.0,0.0,0,8,1,0.94,3,90,63.2
+699,David Vance,70,Growth,Low,Medium,3.0,0.0,0,5,2,0.83,2,75,62.7
+700,Emily Chen,70,Growth,Low,Medium,3.0,0.0,0,3,4,0.94,1,95,66.9
+701,Alex Morgan,71,Design System,High,Urgent,6.3,0.0,0,8,2,0.82,0,100,75.3
+702,Priya Kapoor,71,Design System,High,Urgent,6.3,0.0,0,6,3,0.82,3,75,58.3
+703,Diego Alvarez,71,Design System,High,Urgent,6.3,0.14,1,5,12,0.89,0,82,97.4
+704,Jordan Reyes,71,Design System,High,Urgent,6.3,0.0,0,4,4,0.85,1,90,66.6
+705,Marcus Feld,71,Design System,High,Urgent,6.3,0.0,0,7,1,0.91,3,82,62.9
+706,Sam Liu,71,Design System,High,Urgent,6.3,0.14,0,4,0,0.85,1,82,65.5
+707,Elena Rostova,71,Design System,High,Urgent,6.3,0.0,0,6,4,0.93,2,100,66.6
+708,Sarah Jenkins,71,Design System,High,Urgent,6.3,0.0,0,8,2,0.84,0,90,79.1
+709,David Vance,71,Design System,High,Urgent,6.3,0.0,0,5,1,0.78,0,75,67.7
+710,Emily Chen,71,Design System,High,Urgent,6.3,0.0,0,3,2,0.91,3,95,55.2
+711,Alex Morgan,72,Strategy,Medium,Low,3.7,0.17,1,8,9,0.82,1,100,99.0
+712,Priya Kapoor,72,Strategy,Medium,Low,3.7,0.0,0,6,1,0.97,2,75,65.7
+713,Diego Alvarez,72,Strategy,Medium,Low,3.7,0.0,0,5,2,0.78,3,82,58.2
+714,Jordan Reyes,72,Strategy,Medium,Low,3.7,0.0,0,4,1,0.75,1,90,63.1
+715,Marcus Feld,72,Strategy,Medium,Low,3.7,0.0,0,7,2,0.85,3,82,64.3
+716,Sam Liu,72,Strategy,Medium,Low,3.7,0.0,0,4,0,0.83,1,82,64.4
+717,Elena Rostova,72,Strategy,Medium,Low,3.7,0.0,0,6,0,0.81,3,100,62.1
+718,Sarah Jenkins,72,Strategy,Medium,Low,3.7,0.0,0,8,1,0.96,2,90,69.6
+719,David Vance,72,Strategy,Medium,Low,3.7,0.0,0,5,3,0.94,0,75,75.3
+720,Emily Chen,72,Strategy,Medium,Low,3.7,0.0,0,3,3,0.93,3,95,57.5
+721,Alex Morgan,73,Design System,Medium,Medium,6.9,0.0,0,8,1,0.92,0,100,77.7
+722,Priya Kapoor,73,Design System,Medium,Medium,6.9,0.0,0,6,0,0.87,1,75,70.5
+723,Diego Alvarez,73,Design System,Medium,Medium,6.9,0.14,1,5,18,0.84,2,82,94.2
+724,Jordan Reyes,73,Design System,Medium,Medium,6.9,0.0,0,4,5,0.76,0,90,70.1
+725,Marcus Feld,73,Design System,Medium,Medium,6.9,0.0,0,7,2,0.86,2,82,67.5
+726,Sam Liu,73,Design System,Medium,Medium,6.9,0.0,0,4,5,0.8,0,82,74.6
+727,Elena Rostova,73,Design System,Medium,Medium,6.9,0.17,0,6,1,0.9,2,100,71.5
+728,Sarah Jenkins,73,Design System,Medium,Medium,6.9,0.0,0,8,4,0.78,1,90,72.6
+729,David Vance,73,Design System,Medium,Medium,6.9,0.0,0,5,0,0.97,3,75,58.5
+730,Emily Chen,73,Design System,Medium,Medium,6.9,0.0,0,3,0,0.81,3,95,54.3
+731,Alex Morgan,74,Strategy,Low,Medium,3.0,0.0,1,8,5,0.91,2,100,96.8
+732,Priya Kapoor,74,Strategy,Low,Medium,3.0,0.0,0,6,5,0.76,2,75,62.0
+733,Diego Alvarez,74,Strategy,Low,Medium,3.0,0.0,0,5,5,0.79,0,82,73.0
+734,Jordan Reyes,74,Strategy,Low,Medium,3.0,0.0,0,4,4,0.93,2,90,64.8
+735,Marcus Feld,74,Strategy,Low,Medium,3.0,0.12,0,7,3,0.92,0,82,76.5
+736,Sam Liu,74,Strategy,Low,Medium,3.0,0.0,0,4,1,0.81,0,82,67.0
+737,Elena Rostova,74,Strategy,Low,Medium,3.0,0.0,0,6,3,0.91,2,100,64.4
+738,Sarah Jenkins,74,Strategy,Low,Medium,3.0,0.0,0,8,4,0.79,2,90,67.8
+739,David Vance,74,Strategy,Low,Medium,3.0,0.0,0,5,2,0.92,2,75,65.3
+740,Emily Chen,74,Strategy,Low,Medium,3.0,0.0,0,3,4,0.79,1,95,63.2
+741,Alex Morgan,75,Research,High,Urgent,12.2,0.0,0,8,3,0.82,2,100,66.6
+742,Priya Kapoor,75,Research,High,Urgent,12.2,0.14,1,6,19,0.84,1,75,98.2
+743,Diego Alvarez,75,Research,High,Urgent,12.2,0.0,0,5,0,0.89,2,82,62.7
+744,Jordan Reyes,75,Research,High,Urgent,12.2,0.0,0,4,5,0.76,3,90,57.1
+745,Marcus Feld,75,Research,High,Urgent,12.2,0.0,0,7,1,0.87,3,82,61.9
+746,Sam Liu,75,Research,High,Urgent,12.2,0.0,0,4,2,0.82,2,82,60.1
+747,Elena Rostova,75,Research,High,Urgent,12.2,0.0,0,6,0,0.77,0,100,76.2
+748,Sarah Jenkins,75,Research,High,Urgent,12.2,0.0,0,8,1,0.95,1,90,73.8
+749,David Vance,75,Research,High,Urgent,12.2,0.0,0,5,0,0.86,0,75,72.7
+750,Emily Chen,75,Research,High,Urgent,12.2,0.0,0,3,3,0.9,2,95,62.3
+751,Alex Morgan,76,Strategy,Medium,Medium,6.2,0.0,1,8,4,0.83,0,100,99.0
+752,Priya Kapoor,76,Strategy,Medium,Medium,6.2,0.29,0,6,5,0.86,0,75,78.5
+753,Diego Alvarez,76,Strategy,Medium,Medium,6.2,0.0,0,5,3,0.93,0,82,70.3
+754,Jordan Reyes,76,Strategy,Medium,Medium,6.2,0.0,0,4,3,0.94,0,90,73.9
+755,Marcus Feld,76,Strategy,Medium,Medium,6.2,0.0,0,7,4,0.81,0,82,74.3
+756,Sam Liu,76,Strategy,Medium,Medium,6.2,0.0,0,4,0,0.97,0,82,66.0
+757,Elena Rostova,76,Strategy,Medium,Medium,6.2,0.0,0,6,0,0.92,3,100,62.1
+758,Sarah Jenkins,76,Strategy,Medium,Medium,6.2,0.0,0,8,1,0.88,1,90,74.1
+759,David Vance,76,Strategy,Medium,Medium,6.2,0.0,0,5,4,0.92,3,75,60.4
+760,Emily Chen,76,Strategy,Medium,Medium,6.2,0.0,0,3,4,0.83,3,95,54.1
+761,Alex Morgan,77,Research,High,Low,11.8,0.0,0,8,5,0.9,0,100,79.1
+762,Priya Kapoor,77,Research,High,Low,11.8,0.14,1,6,15,0.87,1,75,98.2
+763,Diego Alvarez,77,Research,High,Low,11.8,0.0,0,5,4,0.98,3,82,65.3
+764,Jordan Reyes,77,Research,High,Low,11.8,0.0,0,4,4,0.98,2,90,62.5
+765,Marcus Feld,77,Research,High,Low,11.8,0.0,0,7,2,0.84,3,82,62.8
+766,Sam Liu,77,Research,High,Low,11.8,0.0,0,4,1,0.88,1,82,63.8
+767,Elena Rostova,77,Research,High,Low,11.8,0.0,0,6,3,0.93,2,100,65.4
+768,Sarah Jenkins,77,Research,High,Low,11.8,0.0,0,8,3,0.75,0,90,77.2
+769,David Vance,77,Research,High,Low,11.8,0.0,0,5,2,0.89,1,75,68.8
+770,Emily Chen,77,Research,High,Low,11.8,0.0,0,3,2,0.98,1,95,66.0
+771,Alex Morgan,78,Design System,High,Low,7.0,0.0,0,8,2,0.75,2,100,69.6
+772,Priya Kapoor,78,Design System,High,Low,7.0,0.0,0,6,4,0.96,1,75,69.2
+773,Diego Alvarez,78,Design System,High,Low,7.0,0.0,1,5,6,0.76,2,82,85.1
+774,Jordan Reyes,78,Design System,High,Low,7.0,0.0,0,4,4,0.81,2,90,63.9
+775,Marcus Feld,78,Design System,High,Low,7.0,0.0,0,7,2,0.77,3,82,60.0
+776,Sam Liu,78,Design System,High,Low,7.0,0.0,0,4,0,0.92,3,82,56.7
+777,Elena Rostova,78,Design System,High,Low,7.0,0.0,0,6,1,0.86,0,100,71.7
+778,Sarah Jenkins,78,Design System,High,Low,7.0,0.0,0,8,5,0.94,3,90,65.4
+779,David Vance,78,Design System,High,Low,7.0,0.0,0,5,0,0.93,2,75,60.4
+780,Emily Chen,78,Design System,High,Low,7.0,0.0,0,3,3,0.96,0,95,73.4
+781,Alex Morgan,79,Platform,High,Medium,11.3,0.0,0,8,1,0.92,0,100,74.8
+782,Priya Kapoor,79,Platform,High,Medium,11.3,0.0,0,6,0,0.82,0,75,68.8
+783,Diego Alvarez,79,Platform,High,Medium,11.3,0.0,0,5,2,0.87,1,82,65.9
+784,Jordan Reyes,79,Platform,High,Medium,11.3,0.0,0,4,1,0.76,3,90,59.3
+785,Marcus Feld,79,Platform,High,Medium,11.3,0.12,1,7,17,0.92,0,82,99.0
+786,Sam Liu,79,Platform,High,Medium,11.3,0.0,0,4,3,0.78,2,82,63.0
+787,Elena Rostova,79,Platform,High,Medium,11.3,0.0,0,6,0,0.86,0,100,71.1
+788,Sarah Jenkins,79,Platform,High,Medium,11.3,0.14,1,8,15,0.87,1,90,99.0
+789,David Vance,79,Platform,High,Medium,11.3,0.0,0,5,1,0.86,1,75,63.5
+790,Emily Chen,79,Platform,High,Medium,11.3,0.0,0,3,1,0.88,1,95,64.8
+791,Alex Morgan,80,Research,Low,Medium,2.3,0.0,0,8,1,0.77,3,100,61.2
+792,Priya Kapoor,80,Research,Low,Medium,2.3,0.0,1,6,5,0.78,3,75,85.1
+793,Diego Alvarez,80,Research,Low,Medium,2.3,0.0,0,5,3,0.83,1,82,66.2
+794,Jordan Reyes,80,Research,Low,Medium,2.3,0.0,0,4,0,0.93,1,90,68.2
+795,Marcus Feld,80,Research,Low,Medium,2.3,0.0,0,7,2,0.89,3,82,61.0
+796,Sam Liu,80,Research,Low,Medium,2.3,0.0,0,4,1,0.8,2,82,59.1
+797,Elena Rostova,80,Research,Low,Medium,2.3,0.0,0,6,1,0.92,0,100,74.2
+798,Sarah Jenkins,80,Research,Low,Medium,2.3,0.0,0,8,4,0.96,2,90,70.5
+799,David Vance,80,Research,Low,Medium,2.3,0.0,0,5,0,0.83,0,75,68.8
+800,Emily Chen,80,Research,Low,Medium,2.3,0.0,0,3,2,0.8,1,95,66.4
+801,Alex Morgan,81,Platform,Medium,Medium,7.8,0.0,0,8,1,0.88,2,100,65.6
+802,Priya Kapoor,81,Platform,Medium,Medium,7.8,0.0,0,6,1,0.91,0,75,71.5
+803,Diego Alvarez,81,Platform,Medium,Medium,7.8,0.14,0,5,3,0.88,0,82,74.0
+804,Jordan Reyes,81,Platform,Medium,Medium,7.8,0.0,0,4,1,0.93,2,90,63.0
+805,Marcus Feld,81,Platform,Medium,Medium,7.8,0.0,1,7,4,0.86,0,82,97.9
+806,Sam Liu,81,Platform,Medium,Medium,7.8,0.0,0,4,5,0.95,2,82,65.3
+807,Elena Rostova,81,Platform,Medium,Medium,7.8,0.0,0,6,0,0.75,3,100,59.7
+808,Sarah Jenkins,81,Platform,Medium,Medium,7.8,0.0,1,8,6,0.96,3,90,89.0
+809,David Vance,81,Platform,Medium,Medium,7.8,0.0,0,5,4,0.87,1,75,69.6
+810,Emily Chen,81,Platform,Medium,Medium,7.8,0.0,0,3,4,0.96,0,95,75.8
+811,Alex Morgan,82,Ops,Medium,High,7.3,0.0,0,8,0,0.81,2,100,66.1
+812,Priya Kapoor,82,Ops,Medium,High,7.3,0.0,0,6,1,0.75,2,75,64.5
+813,Diego Alvarez,82,Ops,Medium,High,7.3,0.0,0,5,2,0.89,1,82,73.0
+814,Jordan Reyes,82,Ops,Medium,High,7.3,0.0,0,4,2,0.94,2,90,62.8
+815,Marcus Feld,82,Ops,Medium,High,7.3,0.0,0,7,3,0.95,0,82,80.2
+816,Sam Liu,82,Ops,Medium,High,7.3,0.0,0,4,1,0.78,3,82,54.7
+817,Elena Rostova,82,Ops,Medium,High,7.3,0.0,1,6,7,0.77,3,100,80.2
+818,Sarah Jenkins,82,Ops,Medium,High,7.3,0.0,0,8,5,0.91,3,90,65.7
+819,David Vance,82,Ops,Medium,High,7.3,0.0,0,5,1,0.88,3,75,62.9
+820,Emily Chen,82,Ops,Medium,High,7.3,0.0,0,3,2,0.85,1,95,63.9
+821,Alex Morgan,83,Strategy,High,Low,12.1,0.17,1,8,9,0.9,1,100,99.0
+822,Priya Kapoor,83,Strategy,High,Low,12.1,0.0,0,6,5,0.96,1,75,69.5
+823,Diego Alvarez,83,Strategy,High,Low,12.1,0.0,0,5,3,0.98,1,82,67.5
+824,Jordan Reyes,83,Strategy,High,Low,12.1,0.0,0,4,1,0.82,0,90,67.1
+825,Marcus Feld,83,Strategy,High,Low,12.1,0.0,0,7,1,0.82,1,82,68.8
+826,Sam Liu,83,Strategy,High,Low,12.1,0.0,0,4,3,0.97,2,82,59.9
+827,Elena Rostova,83,Strategy,High,Low,12.1,0.0,0,6,3,0.92,2,100,67.4
+828,Sarah Jenkins,83,Strategy,High,Low,12.1,0.0,0,8,1,0.79,2,90,68.0
+829,David Vance,83,Strategy,High,Low,12.1,0.0,0,5,4,0.88,1,75,66.9
+830,Emily Chen,83,Strategy,High,Low,12.1,0.0,0,3,0,0.83,3,95,54.7
+831,Alex Morgan,84,Platform,Medium,Medium,4.8,0.0,0,8,1,0.87,3,100,63.7
+832,Priya Kapoor,84,Platform,Medium,Medium,4.8,0.0,0,6,3,0.86,1,75,67.0
+833,Diego Alvarez,84,Platform,Medium,Medium,4.8,0.0,0,5,1,0.79,0,82,65.6
+834,Jordan Reyes,84,Platform,Medium,Medium,4.8,0.0,0,4,2,0.97,1,90,70.1
+835,Marcus Feld,84,Platform,Medium,Medium,4.8,0.0,1,7,9,0.92,0,82,99.0
+836,Sam Liu,84,Platform,Medium,Medium,4.8,0.0,0,4,3,0.95,3,82,63.6
+837,Elena Rostova,84,Platform,Medium,Medium,4.8,0.0,0,6,5,0.82,3,100,64.3
+838,Sarah Jenkins,84,Platform,Medium,Medium,4.8,0.0,1,8,4,0.89,3,90,84.0
+839,David Vance,84,Platform,Medium,Medium,4.8,0.0,0,5,5,0.82,0,75,69.8
+840,Emily Chen,84,Platform,Medium,Medium,4.8,0.0,0,3,0,0.95,1,95,64.5
+841,Alex Morgan,85,Ops,Medium,Low,5.7,0.0,0,8,4,0.87,0,100,75.4
+842,Priya Kapoor,85,Ops,Medium,Low,5.7,0.0,0,6,5,0.97,1,75,70.1
+843,Diego Alvarez,85,Ops,Medium,Low,5.7,0.0,0,5,2,0.85,2,82,63.3
+844,Jordan Reyes,85,Ops,Medium,Low,5.7,0.0,0,4,1,0.85,0,90,67.9
+845,Marcus Feld,85,Ops,Medium,Low,5.7,0.0,0,7,5,0.87,1,82,69.0
+846,Sam Liu,85,Ops,Medium,Low,5.7,0.0,0,4,0,0.92,0,82,70.0
+847,Elena Rostova,85,Ops,Medium,Low,5.7,0.0,1,6,8,0.93,1,100,91.9
+848,Sarah Jenkins,85,Ops,Medium,Low,5.7,0.0,0,8,0,0.79,1,90,71.5
+849,David Vance,85,Ops,Medium,Low,5.7,0.0,0,5,3,0.77,2,75,60.9
+850,Emily Chen,85,Ops,Medium,Low,5.7,0.0,0,3,1,0.92,0,95,64.9
+851,Alex Morgan,86,Research,Medium,Low,5.3,0.0,0,8,0,0.78,3,100,62.2
+852,Priya Kapoor,86,Research,Medium,Low,5.3,0.14,1,6,15,0.92,1,75,97.0
+853,Diego Alvarez,86,Research,Medium,Low,5.3,0.0,0,5,3,0.88,0,82,72.4
+854,Jordan Reyes,86,Research,Medium,Low,5.3,0.0,0,4,4,0.95,1,90,63.6
+855,Marcus Feld,86,Research,Medium,Low,5.3,0.0,0,7,1,0.95,1,82,70.7
+856,Sam Liu,86,Research,Medium,Low,5.3,0.0,0,4,2,0.82,3,82,56.7
+857,Elena Rostova,86,Research,Medium,Low,5.3,0.0,0,6,2,0.89,0,100,78.0
+858,Sarah Jenkins,86,Research,Medium,Low,5.3,0.0,0,8,0,0.89,2,90,64.4
+859,David Vance,86,Research,Medium,Low,5.3,0.0,0,5,0,0.86,3,75,57.6
+860,Emily Chen,86,Research,Medium,Low,5.3,0.0,0,3,3,0.8,3,95,56.7
+861,Alex Morgan,87,Growth,Medium,Medium,5.0,0.0,0,8,3,0.84,0,100,76.7
+862,Priya Kapoor,87,Growth,Medium,Medium,5.0,0.0,0,6,4,0.81,1,75,68.7
+863,Diego Alvarez,87,Growth,Medium,Medium,5.0,0.14,0,5,0,0.79,0,82,71.3
+864,Jordan Reyes,87,Growth,Medium,Medium,5.0,0.17,1,4,4,0.9,2,90,85.6
+865,Marcus Feld,87,Growth,Medium,Medium,5.0,0.0,0,7,2,0.96,0,82,80.1
+866,Sam Liu,87,Growth,Medium,Medium,5.0,0.0,0,4,1,0.9,1,82,69.6
+867,Elena Rostova,87,Growth,Medium,Medium,5.0,0.0,0,6,3,0.92,2,100,67.5
+868,Sarah Jenkins,87,Growth,Medium,Medium,5.0,0.0,0,8,2,0.82,3,90,63.3
+869,David Vance,87,Growth,Medium,Medium,5.0,0.0,0,5,0,0.92,0,75,70.2
+870,Emily Chen,87,Growth,Medium,Medium,5.0,0.0,0,3,5,0.95,2,95,64.3
+871,Alex Morgan,88,Platform,Medium,Low,4.9,0.0,0,8,4,0.85,1,100,72.6
+872,Priya Kapoor,88,Platform,Medium,Low,4.9,0.0,0,6,0,0.88,0,75,69.0
+873,Diego Alvarez,88,Platform,Medium,Low,4.9,0.14,0,5,3,0.92,2,82,63.0
+874,Jordan Reyes,88,Platform,Medium,Low,4.9,0.0,0,4,2,0.87,2,90,63.9
+875,Marcus Feld,88,Platform,Medium,Low,4.9,0.0,1,7,7,0.89,3,82,82.2
+876,Sam Liu,88,Platform,Medium,Low,4.9,0.0,0,4,3,0.94,1,82,66.7
+877,Elena Rostova,88,Platform,Medium,Low,4.9,0.0,0,6,5,0.82,1,100,71.1
+878,Sarah Jenkins,88,Platform,Medium,Low,4.9,0.0,1,8,6,0.92,1,90,94.7
+879,David Vance,88,Platform,Medium,Low,4.9,0.0,0,5,4,0.98,3,75,62.8
+880,Emily Chen,88,Platform,Medium,Low,4.9,0.0,0,3,5,0.8,1,95,66.3
+881,Alex Morgan,89,Research,High,High,13.4,0.0,0,8,5,0.81,0,100,76.8
+882,Priya Kapoor,89,Research,High,High,13.4,0.0,1,6,13,0.93,0,75,99.0
+883,Diego Alvarez,89,Research,High,High,13.4,0.0,0,5,5,0.83,3,82,60.0
+884,Jordan Reyes,89,Research,High,High,13.4,0.0,0,4,0,0.94,1,90,63.2
+885,Marcus Feld,89,Research,High,High,13.4,0.0,0,7,2,0.94,3,82,66.1
+886,Sam Liu,89,Research,High,High,13.4,0.0,0,4,5,0.78,1,82,64.6
+887,Elena Rostova,89,Research,High,High,13.4,0.0,0,6,5,0.86,2,100,63.5
+888,Sarah Jenkins,89,Research,High,High,13.4,0.0,0,8,5,0.76,2,90,69.5
+889,David Vance,89,Research,High,High,13.4,0.0,0,5,4,0.92,2,75,64.1
+890,Emily Chen,89,Research,High,High,13.4,0.0,0,3,4,0.91,2,95,62.2
+891,Alex Morgan,90,Ops,Low,Low,1.7,0.0,0,8,0,0.97,2,100,69.7
+892,Priya Kapoor,90,Ops,Low,Low,1.7,0.0,0,6,3,0.89,1,75,67.6
+893,Diego Alvarez,90,Ops,Low,Low,1.7,0.0,0,5,4,0.89,1,82,65.2
+894,Jordan Reyes,90,Ops,Low,Low,1.7,0.0,0,4,2,0.91,2,90,60.3
+895,Marcus Feld,90,Ops,Low,Low,1.7,0.12,0,7,5,0.76,3,82,68.1
+896,Sam Liu,90,Ops,Low,Low,1.7,0.0,0,4,2,0.85,2,82,63.7
+897,Elena Rostova,90,Ops,Low,Low,1.7,0.17,1,6,9,0.87,1,100,98.4
+898,Sarah Jenkins,90,Ops,Low,Low,1.7,0.0,0,8,1,0.96,3,90,66.9
+899,David Vance,90,Ops,Low,Low,1.7,0.0,0,5,4,0.76,3,75,59.8
+900,Emily Chen,90,Ops,Low,Low,1.7,0.0,0,3,2,0.96,2,95,61.2
+901,Alex Morgan,91,Growth,Medium,Low,6.0,0.0,0,8,2,0.78,0,100,77.9
+902,Priya Kapoor,91,Growth,Medium,Low,6.0,0.0,0,6,5,0.98,1,75,66.8
+903,Diego Alvarez,91,Growth,Medium,Low,6.0,0.14,0,5,5,0.76,3,82,61.3
+904,Jordan Reyes,91,Growth,Medium,Low,6.0,0.17,1,4,3,0.82,0,90,90.3
+905,Marcus Feld,91,Growth,Medium,Low,6.0,0.0,0,7,5,0.95,0,82,74.5
+906,Sam Liu,91,Growth,Medium,Low,6.0,0.0,0,4,0,0.87,2,82,64.4
+907,Elena Rostova,91,Growth,Medium,Low,6.0,0.0,0,6,0,0.88,2,100,63.9
+908,Sarah Jenkins,91,Growth,Medium,Low,6.0,0.0,0,8,1,0.79,2,90,65.8
+909,David Vance,91,Growth,Medium,Low,6.0,0.0,0,5,4,0.82,3,75,58.7
+910,Emily Chen,91,Growth,Medium,Low,6.0,0.0,0,3,1,0.81,0,95,66.4
+911,Alex Morgan,92,Design System,High,Medium,10.4,0.0,0,8,4,0.88,0,100,78.3
+912,Priya Kapoor,92,Design System,High,Medium,10.4,0.14,0,6,2,0.81,2,75,67.8
+913,Diego Alvarez,92,Design System,High,Medium,10.4,0.14,1,5,10,0.79,2,82,87.3
+914,Jordan Reyes,92,Design System,High,Medium,10.4,0.17,0,4,3,0.76,0,90,70.9
+915,Marcus Feld,92,Design System,High,Medium,10.4,0.0,0,7,3,0.96,0,82,76.2
+916,Sam Liu,92,Design System,High,Medium,10.4,0.0,0,4,3,0.84,3,82,58.4
+917,Elena Rostova,92,Design System,High,Medium,10.4,0.0,0,6,4,0.83,2,100,67.6
+918,Sarah Jenkins,92,Design System,High,Medium,10.4,0.0,0,8,5,0.94,0,90,75.5
+919,David Vance,92,Design System,High,Medium,10.4,0.0,0,5,3,0.88,0,75,73.3
+920,Emily Chen,92,Design System,High,Medium,10.4,0.0,0,3,3,0.77,2,95,56.3
+921,Alex Morgan,93,Growth,Low,Urgent,2.2,0.0,0,8,5,0.9,3,100,61.7
+922,Priya Kapoor,93,Growth,Low,Urgent,2.2,0.29,0,6,1,0.95,2,75,69.9
+923,Diego Alvarez,93,Growth,Low,Urgent,2.2,0.0,0,5,2,0.84,2,82,64.0
+924,Jordan Reyes,93,Growth,Low,Urgent,2.2,0.17,1,4,17,0.86,0,90,96.1
+925,Marcus Feld,93,Growth,Low,Urgent,2.2,0.0,0,7,3,0.78,3,82,60.7
+926,Sam Liu,93,Growth,Low,Urgent,2.2,0.0,0,4,2,0.89,1,82,66.3
+927,Elena Rostova,93,Growth,Low,Urgent,2.2,0.0,0,6,4,0.77,0,100,72.4
+928,Sarah Jenkins,93,Growth,Low,Urgent,2.2,0.0,0,8,2,0.87,3,90,66.8
+929,David Vance,93,Growth,Low,Urgent,2.2,0.0,0,5,4,0.85,1,75,62.6
+930,Emily Chen,93,Growth,Low,Urgent,2.2,0.0,0,3,3,0.77,1,95,62.8
+931,Alex Morgan,94,Strategy,High,Urgent,7.2,0.0,1,8,16,0.93,3,100,90.6
+932,Priya Kapoor,94,Strategy,High,Urgent,7.2,0.0,0,6,5,0.8,0,75,72.5
+933,Diego Alvarez,94,Strategy,High,Urgent,7.2,0.0,0,5,5,0.96,3,82,63.7
+934,Jordan Reyes,94,Strategy,High,Urgent,7.2,0.0,0,4,2,0.88,3,90,60.1
+935,Marcus Feld,94,Strategy,High,Urgent,7.2,0.0,0,7,1,0.82,3,82,62.2
+936,Sam Liu,94,Strategy,High,Urgent,7.2,0.0,0,4,4,0.93,3,82,59.8
+937,Elena Rostova,94,Strategy,High,Urgent,7.2,0.17,0,6,2,0.86,0,100,79.2
+938,Sarah Jenkins,94,Strategy,High,Urgent,7.2,0.0,0,8,4,0.96,0,90,80.1
+939,David Vance,94,Strategy,High,Urgent,7.2,0.0,0,5,1,0.9,3,75,56.8
+940,Emily Chen,94,Strategy,High,Urgent,7.2,0.0,0,3,4,0.85,1,95,65.4
+941,Alex Morgan,95,Design System,Medium,High,5.2,0.0,0,8,5,0.95,2,100,67.0
+942,Priya Kapoor,95,Design System,Medium,High,5.2,0.0,0,6,2,0.96,3,75,59.5
+943,Diego Alvarez,95,Design System,Medium,High,5.2,0.14,1,5,14,0.98,0,82,98.7
+944,Jordan Reyes,95,Design System,Medium,High,5.2,0.0,0,4,1,0.95,0,90,69.0
+945,Marcus Feld,95,Design System,Medium,High,5.2,0.0,0,7,2,0.96,0,82,77.8
+946,Sam Liu,95,Design System,Medium,High,5.2,0.0,0,4,2,0.78,2,82,60.9
+947,Elena Rostova,95,Design System,Medium,High,5.2,0.0,0,6,0,0.8,3,100,57.8
+948,Sarah Jenkins,95,Design System,Medium,High,5.2,0.0,0,8,3,0.84,1,90,70.2
+949,David Vance,95,Design System,Medium,High,5.2,0.0,0,5,5,0.79,1,75,68.4
+950,Emily Chen,95,Design System,Medium,High,5.2,0.0,0,3,2,0.94,1,95,67.5
+951,Alex Morgan,96,Ops,Medium,High,7.8,0.0,0,8,2,0.98,1,100,74.3
+952,Priya Kapoor,96,Ops,Medium,High,7.8,0.0,0,6,0,0.78,3,75,59.1
+953,Diego Alvarez,96,Ops,Medium,High,7.8,0.0,0,5,5,0.85,1,82,71.1
+954,Jordan Reyes,96,Ops,Medium,High,7.8,0.0,0,4,3,0.95,3,90,61.0
+955,Marcus Feld,96,Ops,Medium,High,7.8,0.0,0,7,4,0.79,3,82,60.4
+956,Sam Liu,96,Ops,Medium,High,7.8,0.0,0,4,2,0.8,3,82,56.4
+957,Elena Rostova,96,Ops,Medium,High,7.8,0.0,1,6,3,0.88,1,100,89.9
+958,Sarah Jenkins,96,Ops,Medium,High,7.8,0.0,0,8,4,0.88,0,90,75.8
+959,David Vance,96,Ops,Medium,High,7.8,0.0,0,5,0,0.88,2,75,63.8
+960,Emily Chen,96,Ops,Medium,High,7.8,0.0,0,3,5,0.77,2,95,62.9
+961,Alex Morgan,97,Growth,Medium,Low,3.8,0.0,0,8,3,0.87,0,100,77.3
+962,Priya Kapoor,97,Growth,Medium,Low,3.8,0.0,0,6,5,0.97,0,75,77.8
+963,Diego Alvarez,97,Growth,Medium,Low,3.8,0.14,0,5,5,0.9,2,82,64.0
+964,Jordan Reyes,97,Growth,Medium,Low,3.8,0.0,1,4,20,0.93,3,90,85.0
+965,Marcus Feld,97,Growth,Medium,Low,3.8,0.0,0,7,3,0.87,3,82,61.2
+966,Sam Liu,97,Growth,Medium,Low,3.8,0.0,0,4,2,0.97,2,82,62.0
+967,Elena Rostova,97,Growth,Medium,Low,3.8,0.0,0,6,2,0.79,2,100,64.5
+968,Sarah Jenkins,97,Growth,Medium,Low,3.8,0.0,0,8,0,0.89,1,90,68.9
+969,David Vance,97,Growth,Medium,Low,3.8,0.0,0,5,4,0.76,2,75,63.9
+970,Emily Chen,97,Growth,Medium,Low,3.8,0.0,0,3,2,0.86,1,95,62.2
+971,Alex Morgan,98,Ops,Low,Low,3.1,0.0,0,8,4,0.77,2,100,68.7
+972,Priya Kapoor,98,Ops,Low,Low,3.1,0.0,0,6,2,0.95,0,75,76.0
+973,Diego Alvarez,98,Ops,Low,Low,3.1,0.0,0,5,5,0.78,1,82,70.7
+974,Jordan Reyes,98,Ops,Low,Low,3.1,0.0,0,4,5,0.85,1,90,65.7
+975,Marcus Feld,98,Ops,Low,Low,3.1,0.0,0,7,2,0.93,1,82,67.3
+976,Sam Liu,98,Ops,Low,Low,3.1,0.0,0,4,0,0.83,0,82,68.7
+977,Elena Rostova,98,Ops,Low,Low,3.1,0.0,1,6,7,0.89,1,100,94.1
+978,Sarah Jenkins,98,Ops,Low,Low,3.1,0.0,0,8,3,0.93,1,90,70.5
+979,David Vance,98,Ops,Low,Low,3.1,0.0,0,5,5,0.85,1,75,69.0
+980,Emily Chen,98,Ops,Low,Low,3.1,0.0,0,3,2,0.76,2,95,63.0
+981,Alex Morgan,99,Design System,Medium,Urgent,6.5,0.0,0,8,0,0.76,3,100,61.2
+982,Priya Kapoor,99,Design System,Medium,Urgent,6.5,0.14,0,6,5,0.97,1,75,74.1
+983,Diego Alvarez,99,Design System,Medium,Urgent,6.5,0.14,1,5,15,0.91,3,82,87.2
+984,Jordan Reyes,99,Design System,Medium,Urgent,6.5,0.17,0,4,3,0.75,3,90,60.2
+985,Marcus Feld,99,Design System,Medium,Urgent,6.5,0.0,0,7,3,0.91,0,82,77.2
+986,Sam Liu,99,Design System,Medium,Urgent,6.5,0.0,0,4,2,0.97,3,82,60.2
+987,Elena Rostova,99,Design System,Medium,Urgent,6.5,0.0,0,6,4,0.96,2,100,66.8
+988,Sarah Jenkins,99,Design System,Medium,Urgent,6.5,0.0,0,8,0,0.81,3,90,64.0
+989,David Vance,99,Design System,Medium,Urgent,6.5,0.0,0,5,3,0.93,1,75,67.8
+990,Emily Chen,99,Design System,Medium,Urgent,6.5,0.0,0,3,1,0.87,1,95,61.8
+991,Alex Morgan,100,Ops,High,High,7.7,0.0,0,8,2,0.88,0,100,77.0
+992,Priya Kapoor,100,Ops,High,High,7.7,0.0,0,6,0,0.87,3,75,59.2
+993,Diego Alvarez,100,Ops,High,High,7.7,0.0,0,5,2,0.8,2,82,62.6
+994,Jordan Reyes,100,Ops,High,High,7.7,0.0,0,4,4,0.77,1,90,66.7
+995,Marcus Feld,100,Ops,High,High,7.7,0.0,0,7,4,0.9,0,82,77.9
+996,Sam Liu,100,Ops,High,High,7.7,0.0,0,4,3,0.9,1,82,68.0
+997,Elena Rostova,100,Ops,High,High,7.7,0.0,1,6,6,0.91,2,100,87.3
+998,Sarah Jenkins,100,Ops,High,High,7.7,0.0,0,8,0,0.9,2,90,70.3
+999,David Vance,100,Ops,High,High,7.7,0.0,0,5,3,0.91,2,75,63.7
+1000,Emily Chen,100,Ops,High,High,7.7,0.0,0,3,2,0.93,3,95,61.0
+1001,Alex Morgan,101,Platform,Medium,Medium,4.1,0.0,0,8,3,0.83,0,100,76.6
+1002,Priya Kapoor,101,Platform,Medium,Medium,4.1,0.0,0,6,1,0.85,3,75,63.4
+1003,Diego Alvarez,101,Platform,Medium,Medium,4.1,0.0,0,5,1,0.89,1,82,66.4
+1004,Jordan Reyes,101,Platform,Medium,Medium,4.1,0.0,0,4,4,0.93,1,90,67.0
+1005,Marcus Feld,101,Platform,Medium,Medium,4.1,0.12,1,7,6,0.96,2,82,91.7
+1006,Sam Liu,101,Platform,Medium,Medium,4.1,0.0,0,4,4,0.92,3,82,59.8
+1007,Elena Rostova,101,Platform,Medium,Medium,4.1,0.0,0,6,0,0.96,1,100,69.6
+1008,Sarah Jenkins,101,Platform,Medium,Medium,4.1,0.14,1,8,4,0.9,2,90,91.6
+1009,David Vance,101,Platform,Medium,Medium,4.1,0.0,0,5,1,0.91,3,75,56.7
+1010,Emily Chen,101,Platform,Medium,Medium,4.1,0.0,0,3,3,0.86,3,95,56.3
+1011,Alex Morgan,102,Platform,Medium,Medium,7.5,0.0,0,8,5,0.93,0,100,78.6
+1012,Priya Kapoor,102,Platform,Medium,Medium,7.5,0.0,0,6,5,0.94,3,75,62.6
+1013,Diego Alvarez,102,Platform,Medium,Medium,7.5,0.0,0,5,0,0.88,2,82,61.5
+1014,Jordan Reyes,102,Platform,Medium,Medium,7.5,0.0,0,4,0,0.9,0,90,71.0
+1015,Marcus Feld,102,Platform,Medium,Medium,7.5,0.12,1,7,14,0.87,2,82,96.1
+1016,Sam Liu,102,Platform,Medium,Medium,7.5,0.0,0,4,2,0.9,1,82,67.2
+1017,Elena Rostova,102,Platform,Medium,Medium,7.5,0.0,0,6,4,0.76,3,100,60.7
+1018,Sarah Jenkins,102,Platform,Medium,Medium,7.5,0.14,1,8,15,0.96,2,90,96.3
+1019,David Vance,102,Platform,Medium,Medium,7.5,0.0,0,5,3,0.77,3,75,58.3
+1020,Emily Chen,102,Platform,Medium,Medium,7.5,0.0,0,3,1,0.76,1,95,62.3
+1021,Alex Morgan,103,Research,Low,Low,2.8,0.0,0,8,3,0.84,2,100,63.7
+1022,Priya Kapoor,103,Research,Low,Low,2.8,0.0,1,6,17,0.97,0,75,99.0
+1023,Diego Alvarez,103,Research,Low,Low,2.8,0.0,0,5,0,0.83,2,82,62.0
+1024,Jordan Reyes,103,Research,Low,Low,2.8,0.0,0,4,0,0.8,3,90,55.9
+1025,Marcus Feld,103,Research,Low,Low,2.8,0.0,0,7,5,0.95,1,82,72.5
+1026,Sam Liu,103,Research,Low,Low,2.8,0.0,0,4,0,0.76,1,82,62.2
+1027,Elena Rostova,103,Research,Low,Low,2.8,0.0,0,6,3,0.9,3,100,64.8
+1028,Sarah Jenkins,103,Research,Low,Low,2.8,0.0,0,8,1,0.91,1,90,70.6
+1029,David Vance,103,Research,Low,Low,2.8,0.0,0,5,0,0.79,0,75,72.2
+1030,Emily Chen,103,Research,Low,Low,2.8,0.0,0,3,0,0.85,1,95,61.7
+1031,Alex Morgan,104,Platform,Low,High,3.0,0.0,0,8,4,0.76,0,100,78.6
+1032,Priya Kapoor,104,Platform,Low,High,3.0,0.0,0,6,4,0.8,1,75,70.5
+1033,Diego Alvarez,104,Platform,Low,High,3.0,0.0,0,5,3,0.83,3,82,56.9
+1034,Jordan Reyes,104,Platform,Low,High,3.0,0.0,0,4,4,0.88,2,90,68.2
+1035,Marcus Feld,104,Platform,Low,High,3.0,0.12,1,7,9,0.93,1,82,95.8
+1036,Sam Liu,104,Platform,Low,High,3.0,0.0,0,4,1,0.92,1,82,66.7
+1037,Elena Rostova,104,Platform,Low,High,3.0,0.0,0,6,5,0.84,1,100,66.7
+1038,Sarah Jenkins,104,Platform,Low,High,3.0,0.14,1,8,4,0.78,3,90,88.2
+1039,David Vance,104,Platform,Low,High,3.0,0.0,0,5,1,0.75,3,75,57.5
+1040,Emily Chen,104,Platform,Low,High,3.0,0.0,0,3,0,0.91,2,95,60.5
+1041,Alex Morgan,105,Platform,High,Medium,15.7,0.0,0,8,3,0.91,3,100,65.1
+1042,Priya Kapoor,105,Platform,High,Medium,15.7,0.0,0,6,5,0.81,3,75,60.1
+1043,Diego Alvarez,105,Platform,High,Medium,15.7,0.0,0,5,3,0.81,1,82,66.8
+1044,Jordan Reyes,105,Platform,High,Medium,15.7,0.0,0,4,1,0.91,0,90,69.7
+1045,Marcus Feld,105,Platform,High,Medium,15.7,0.0,1,7,12,0.83,0,82,97.7
+1046,Sam Liu,105,Platform,High,Medium,15.7,0.0,0,4,4,0.97,2,82,63.3
+1047,Elena Rostova,105,Platform,High,Medium,15.7,0.0,0,6,4,0.87,3,100,63.1
+1048,Sarah Jenkins,105,Platform,High,Medium,15.7,0.0,1,8,11,0.76,0,90,96.7
+1049,David Vance,105,Platform,High,Medium,15.7,0.0,0,5,1,0.91,3,75,57.7
+1050,Emily Chen,105,Platform,High,Medium,15.7,0.0,0,3,0,0.76,2,95,58.9
+1051,Alex Morgan,106,Platform,Medium,High,7.2,0.0,0,8,2,0.8,2,100,66.2
+1052,Priya Kapoor,106,Platform,Medium,High,7.2,0.0,0,6,3,0.76,0,75,75.0
+1053,Diego Alvarez,106,Platform,Medium,High,7.2,0.0,0,5,4,0.79,0,82,70.5
+1054,Jordan Reyes,106,Platform,Medium,High,7.2,0.0,0,4,1,0.92,2,90,62.3
+1055,Marcus Feld,106,Platform,Medium,High,7.2,0.12,1,7,16,0.8,2,82,94.6
+1056,Sam Liu,106,Platform,Medium,High,7.2,0.0,0,4,1,0.77,3,82,57.3
+1057,Elena Rostova,106,Platform,Medium,High,7.2,0.0,0,6,1,0.84,1,100,71.3
+1058,Sarah Jenkins,106,Platform,Medium,High,7.2,0.14,1,8,4,0.95,1,90,97.3
+1059,David Vance,106,Platform,Medium,High,7.2,0.0,0,5,1,0.96,3,75,60.2
+1060,Emily Chen,106,Platform,Medium,High,7.2,0.0,0,3,3,0.92,2,95,63.7
+1061,Alex Morgan,107,Ops,Medium,Medium,7.9,0.0,0,8,2,0.8,1,100,74.5
+1062,Priya Kapoor,107,Ops,Medium,Medium,7.9,0.0,0,6,2,0.78,3,75,60.1
+1063,Diego Alvarez,107,Ops,Medium,Medium,7.9,0.0,0,5,3,0.85,2,82,63.9
+1064,Jordan Reyes,107,Ops,Medium,Medium,7.9,0.0,0,4,1,0.93,1,90,67.9
+1065,Marcus Feld,107,Ops,Medium,Medium,7.9,0.0,0,7,4,0.97,1,82,75.7
+1066,Sam Liu,107,Ops,Medium,Medium,7.9,0.0,0,4,3,0.95,1,82,69.1
+1067,Elena Rostova,107,Ops,Medium,Medium,7.9,0.17,1,6,18,0.94,2,100,99.0
+1068,Sarah Jenkins,107,Ops,Medium,Medium,7.9,0.0,0,8,1,0.81,3,90,63.3
+1069,David Vance,107,Ops,Medium,Medium,7.9,0.0,0,5,4,0.8,1,75,70.9
+1070,Emily Chen,107,Ops,Medium,Medium,7.9,0.0,0,3,3,0.98,0,95,68.3
+1071,Alex Morgan,108,Strategy,Medium,Low,6.3,0.0,1,8,18,0.92,0,100,99.0
+1072,Priya Kapoor,108,Strategy,Medium,Low,6.3,0.29,0,6,5,0.94,3,75,67.8
+1073,Diego Alvarez,108,Strategy,Medium,Low,6.3,0.0,0,5,3,0.81,0,82,70.5
+1074,Jordan Reyes,108,Strategy,Medium,Low,6.3,0.0,0,4,1,0.78,2,90,58.9
+1075,Marcus Feld,108,Strategy,Medium,Low,6.3,0.0,0,7,1,0.9,0,82,77.1
+1076,Sam Liu,108,Strategy,Medium,Low,6.3,0.0,0,4,1,0.91,0,82,70.0
+1077,Elena Rostova,108,Strategy,Medium,Low,6.3,0.0,0,6,3,0.86,1,100,71.5
+1078,Sarah Jenkins,108,Strategy,Medium,Low,6.3,0.0,0,8,2,0.89,0,90,75.0
+1079,David Vance,108,Strategy,Medium,Low,6.3,0.0,0,5,5,0.77,2,75,61.8
+1080,Emily Chen,108,Strategy,Medium,Low,6.3,0.0,0,3,2,0.91,1,95,65.0
+1081,Alex Morgan,109,Design System,Low,Medium,3.6,0.0,0,8,5,0.77,2,100,69.1
+1082,Priya Kapoor,109,Design System,Low,Medium,3.6,0.0,0,6,5,0.83,0,75,72.9
+1083,Diego Alvarez,109,Design System,Low,Medium,3.6,0.0,1,5,6,0.84,3,82,79.6
+1084,Jordan Reyes,109,Design System,Low,Medium,3.6,0.0,0,4,1,0.9,0,90,68.7
+1085,Marcus Feld,109,Design System,Low,Medium,3.6,0.0,0,7,4,0.91,1,82,72.9
+1086,Sam Liu,109,Design System,Low,Medium,3.6,0.0,0,4,4,0.78,3,82,59.3
+1087,Elena Rostova,109,Design System,Low,Medium,3.6,0.0,0,6,5,0.97,1,100,72.3
+1088,Sarah Jenkins,109,Design System,Low,Medium,3.6,0.0,0,8,2,0.83,2,90,64.4
+1089,David Vance,109,Design System,Low,Medium,3.6,0.0,0,5,4,0.91,2,75,66.2
+1090,Emily Chen,109,Design System,Low,Medium,3.6,0.0,0,3,3,0.86,0,95,70.0
+1091,Alex Morgan,110,Research,High,High,6.1,0.0,0,8,3,0.91,2,100,67.8
+1092,Priya Kapoor,110,Research,High,High,6.1,0.0,1,6,5,0.79,3,75,81.7
+1093,Diego Alvarez,110,Research,High,High,6.1,0.0,0,5,0,0.77,1,82,64.1
+1094,Jordan Reyes,110,Research,High,High,6.1,0.0,0,4,0,0.79,0,90,73.3
+1095,Marcus Feld,110,Research,High,High,6.1,0.0,0,7,5,0.78,1,82,72.6
+1096,Sam Liu,110,Research,High,High,6.1,0.0,0,4,5,0.76,3,82,56.5
+1097,Elena Rostova,110,Research,High,High,6.1,0.0,0,6,5,0.87,1,100,69.1
+1098,Sarah Jenkins,110,Research,High,High,6.1,0.0,0,8,5,0.9,2,90,70.3
+1099,David Vance,110,Research,High,High,6.1,0.0,0,5,1,0.76,1,75,66.6
+1100,Emily Chen,110,Research,High,High,6.1,0.0,0,3,2,0.84,2,95,58.6
+1101,Alex Morgan,111,Design System,Low,High,3.8,0.0,0,8,5,0.9,2,100,67.5
+1102,Priya Kapoor,111,Design System,Low,High,3.8,0.14,0,6,4,0.94,3,75,64.6
+1103,Diego Alvarez,111,Design System,Low,High,3.8,0.14,1,5,17,0.82,1,82,97.8
+1104,Jordan Reyes,111,Design System,Low,High,3.8,0.17,0,4,2,0.8,2,90,63.0
+1105,Marcus Feld,111,Design System,Low,High,3.8,0.0,0,7,2,0.93,0,82,75.9
+1106,Sam Liu,111,Design System,Low,High,3.8,0.0,0,4,1,0.89,1,82,66.8
+1107,Elena Rostova,111,Design System,Low,High,3.8,0.0,0,6,5,0.87,1,100,75.0
+1108,Sarah Jenkins,111,Design System,Low,High,3.8,0.0,0,8,5,0.96,1,90,74.0
+1109,David Vance,111,Design System,Low,High,3.8,0.0,0,5,1,0.8,0,75,72.4
+1110,Emily Chen,111,Design System,Low,High,3.8,0.0,0,3,3,0.81,1,95,64.7
+1111,Alex Morgan,112,Research,Medium,Medium,5.6,0.0,0,8,1,0.88,0,100,73.5
+1112,Priya Kapoor,112,Research,Medium,Medium,5.6,0.0,1,6,7,0.84,1,75,85.9
+1113,Diego Alvarez,112,Research,Medium,Medium,5.6,0.0,0,5,4,0.82,0,82,69.9
+1114,Jordan Reyes,112,Research,Medium,Medium,5.6,0.0,0,4,1,0.97,2,90,64.0
+1115,Marcus Feld,112,Research,Medium,Medium,5.6,0.0,0,7,1,0.75,2,82,63.6
+1116,Sam Liu,112,Research,Medium,Medium,5.6,0.0,0,4,2,0.97,1,82,65.5
+1117,Elena Rostova,112,Research,Medium,Medium,5.6,0.0,0,6,4,0.92,3,100,62.7
+1118,Sarah Jenkins,112,Research,Medium,Medium,5.6,0.0,0,8,3,0.96,1,90,74.4
+1119,David Vance,112,Research,Medium,Medium,5.6,0.0,0,5,5,0.88,2,75,67.3
+1120,Emily Chen,112,Research,Medium,Medium,5.6,0.0,0,3,1,0.85,0,95,68.7
+1121,Alex Morgan,113,Growth,Low,Medium,3.6,0.0,0,8,2,0.76,1,100,70.4
+1122,Priya Kapoor,113,Growth,Low,Medium,3.6,0.0,0,6,2,0.8,0,75,71.0
+1123,Diego Alvarez,113,Growth,Low,Medium,3.6,0.0,0,5,4,0.95,0,82,75.1
+1124,Jordan Reyes,113,Growth,Low,Medium,3.6,0.17,1,4,18,0.82,0,90,99.0
+1125,Marcus Feld,113,Growth,Low,Medium,3.6,0.0,0,7,5,0.83,1,82,71.0
+1126,Sam Liu,113,Growth,Low,Medium,3.6,0.0,0,4,3,0.84,2,82,59.9
+1127,Elena Rostova,113,Growth,Low,Medium,3.6,0.0,0,6,2,0.83,3,100,61.9
+1128,Sarah Jenkins,113,Growth,Low,Medium,3.6,0.0,0,8,5,0.95,3,90,65.9
+1129,David Vance,113,Growth,Low,Medium,3.6,0.0,0,5,3,0.82,3,75,58.7
+1130,Emily Chen,113,Growth,Low,Medium,3.6,0.0,0,3,4,0.89,1,95,64.1
+1131,Alex Morgan,114,Design System,High,Medium,8.8,0.0,0,8,1,0.82,2,100,72.3
+1132,Priya Kapoor,114,Design System,High,Medium,8.8,0.0,0,6,3,0.77,3,75,62.0
+1133,Diego Alvarez,114,Design System,High,Medium,8.8,0.14,1,5,11,0.85,3,82,84.9
+1134,Jordan Reyes,114,Design System,High,Medium,8.8,0.0,0,4,1,0.8,3,90,53.7
+1135,Marcus Feld,114,Design System,High,Medium,8.8,0.0,0,7,2,0.88,0,82,75.1
+1136,Sam Liu,114,Design System,High,Medium,8.8,0.0,0,4,4,0.82,3,82,56.8
+1137,Elena Rostova,114,Design System,High,Medium,8.8,0.17,0,6,1,0.76,0,100,75.6
+1138,Sarah Jenkins,114,Design System,High,Medium,8.8,0.0,0,8,5,0.94,3,90,67.8
+1139,David Vance,114,Design System,High,Medium,8.8,0.0,0,5,0,0.9,2,75,60.2
+1140,Emily Chen,114,Design System,High,Medium,8.8,0.0,0,3,5,0.9,0,95,71.9
+1141,Alex Morgan,115,Platform,High,Medium,9.3,0.0,0,8,0,0.93,3,100,65.0
+1142,Priya Kapoor,115,Platform,High,Medium,9.3,0.0,0,6,5,0.83,3,75,61.5
+1143,Diego Alvarez,115,Platform,High,Medium,9.3,0.0,0,5,4,0.85,2,82,62.5
+1144,Jordan Reyes,115,Platform,High,Medium,9.3,0.0,0,4,5,0.94,2,90,62.8
+1145,Marcus Feld,115,Platform,High,Medium,9.3,0.12,1,7,19,0.92,0,82,99.0
+1146,Sam Liu,115,Platform,High,Medium,9.3,0.0,0,4,0,0.78,3,82,54.9
+1147,Elena Rostova,115,Platform,High,Medium,9.3,0.0,0,6,5,0.78,1,100,72.1
+1148,Sarah Jenkins,115,Platform,High,Medium,9.3,0.14,1,8,14,0.76,2,90,95.9
+1149,David Vance,115,Platform,High,Medium,9.3,0.0,0,5,4,0.9,0,75,68.9
+1150,Emily Chen,115,Platform,High,Medium,9.3,0.0,0,3,1,0.93,1,95,64.8
+1151,Alex Morgan,116,Platform,High,Low,14.6,0.0,0,8,4,0.82,2,100,70.6
+1152,Priya Kapoor,116,Platform,High,Low,14.6,0.0,0,6,2,0.81,2,75,61.2
+1153,Diego Alvarez,116,Platform,High,Low,14.6,0.0,0,5,0,0.87,2,82,62.4
+1154,Jordan Reyes,116,Platform,High,Low,14.6,0.0,0,4,4,0.81,3,90,58.3
+1155,Marcus Feld,116,Platform,High,Low,14.6,0.0,1,7,16,0.83,1,82,97.8
+1156,Sam Liu,116,Platform,High,Low,14.6,0.0,0,4,1,0.94,0,82,70.7
+1157,Elena Rostova,116,Platform,High,Low,14.6,0.0,0,6,3,0.86,0,100,74.9
+1158,Sarah Jenkins,116,Platform,High,Low,14.6,0.0,1,8,3,0.86,2,90,89.3
+1159,David Vance,116,Platform,High,Low,14.6,0.0,0,5,5,0.83,3,75,62.1
+1160,Emily Chen,116,Platform,High,Low,14.6,0.0,0,3,2,0.79,2,95,58.4
+1161,Alex Morgan,117,Design System,Medium,Medium,5.2,0.0,0,8,0,0.92,0,100,76.9
+1162,Priya Kapoor,117,Design System,Medium,Medium,5.2,0.14,0,6,1,0.91,2,75,70.4
+1163,Diego Alvarez,117,Design System,Medium,Medium,5.2,0.14,1,5,7,0.8,0,82,92.2
+1164,Jordan Reyes,117,Design System,Medium,Medium,5.2,0.17,0,4,0,0.77,3,90,60.2
+1165,Marcus Feld,117,Design System,Medium,Medium,5.2,0.0,0,7,3,0.76,0,82,76.6
+1166,Sam Liu,117,Design System,Medium,Medium,5.2,0.0,0,4,4,0.76,0,82,70.3
+1167,Elena Rostova,117,Design System,Medium,Medium,5.2,0.0,0,6,2,0.76,2,100,62.9
+1168,Sarah Jenkins,117,Design System,Medium,Medium,5.2,0.0,0,8,0,0.96,1,90,69.2
+1169,David Vance,117,Design System,Medium,Medium,5.2,0.0,0,5,4,0.96,1,75,68.6
+1170,Emily Chen,117,Design System,Medium,Medium,5.2,0.0,0,3,1,0.94,2,95,60.7
+1171,Alex Morgan,118,Growth,Low,Urgent,3.6,0.0,0,8,4,0.83,1,100,75.4
+1172,Priya Kapoor,118,Growth,Low,Urgent,3.6,0.0,0,6,4,0.81,0,75,70.1
+1173,Diego Alvarez,118,Growth,Low,Urgent,3.6,0.0,0,5,0,0.94,0,82,67.9
+1174,Jordan Reyes,118,Growth,Low,Urgent,3.6,0.17,1,4,12,0.79,0,90,96.3
+1175,Marcus Feld,118,Growth,Low,Urgent,3.6,0.0,0,7,5,0.77,1,82,74.2
+1176,Sam Liu,118,Growth,Low,Urgent,3.6,0.0,0,4,3,0.83,1,82,64.0
+1177,Elena Rostova,118,Growth,Low,Urgent,3.6,0.0,0,6,3,0.9,0,100,75.3
+1178,Sarah Jenkins,118,Growth,Low,Urgent,3.6,0.0,0,8,3,0.85,1,90,74.2
+1179,David Vance,118,Growth,Low,Urgent,3.6,0.0,0,5,3,0.78,2,75,63.2
+1180,Emily Chen,118,Growth,Low,Urgent,3.6,0.0,0,3,1,0.86,2,95,61.0
+1181,Alex Morgan,119,Design System,Medium,Medium,5.3,0.0,0,8,5,0.82,0,100,79.7
+1182,Priya Kapoor,119,Design System,Medium,Medium,5.3,0.14,0,6,3,0.82,2,75,67.7
+1183,Diego Alvarez,119,Design System,Medium,Medium,5.3,0.14,1,5,17,0.8,3,82,87.3
+1184,Jordan Reyes,119,Design System,Medium,Medium,5.3,0.17,0,4,1,0.95,3,90,64.8
+1185,Marcus Feld,119,Design System,Medium,Medium,5.3,0.0,0,7,5,0.83,0,82,77.7
+1186,Sam Liu,119,Design System,Medium,Medium,5.3,0.0,0,4,0,0.84,0,82,68.5
+1187,Elena Rostova,119,Design System,Medium,Medium,5.3,0.0,0,6,0,0.78,3,100,57.9
+1188,Sarah Jenkins,119,Design System,Medium,Medium,5.3,0.0,0,8,5,0.96,1,90,69.4
+1189,David Vance,119,Design System,Medium,Medium,5.3,0.0,0,5,0,0.83,1,75,64.1
+1190,Emily Chen,119,Design System,Medium,Medium,5.3,0.0,0,3,3,0.78,3,95,58.8
+1191,Alex Morgan,120,Design System,Medium,High,7.3,0.0,0,8,5,0.86,2,100,70.2
+1192,Priya Kapoor,120,Design System,Medium,High,7.3,0.0,0,6,3,0.83,3,75,57.0
+1193,Diego Alvarez,120,Design System,Medium,High,7.3,0.14,1,5,18,0.87,1,82,97.6
+1194,Jordan Reyes,120,Design System,Medium,High,7.3,0.0,0,4,2,0.86,1,90,65.1
+1195,Marcus Feld,120,Design System,Medium,High,7.3,0.0,0,7,5,0.97,0,82,77.3
+1196,Sam Liu,120,Design System,Medium,High,7.3,0.0,0,4,0,0.86,0,82,69.1
+1197,Elena Rostova,120,Design System,Medium,High,7.3,0.17,0,6,1,0.84,2,100,69.0
+1198,Sarah Jenkins,120,Design System,Medium,High,7.3,0.0,0,8,0,0.92,3,90,66.0
+1199,David Vance,120,Design System,Medium,High,7.3,0.0,0,5,3,0.8,3,75,57.2
+1200,Emily Chen,120,Design System,Medium,High,7.3,0.0,0,3,2,0.94,0,95,69.7
+1201,Alex Morgan,121,Research,High,High,14.7,0.0,0,8,0,0.98,0,100,75.5
+1202,Priya Kapoor,121,Research,High,High,14.7,0.0,1,6,15,0.85,0,75,99.0
+1203,Diego Alvarez,121,Research,High,High,14.7,0.0,0,5,0,0.79,2,82,62.4
+1204,Jordan Reyes,121,Research,High,High,14.7,0.0,0,4,3,0.78,3,90,57.0
+1205,Marcus Feld,121,Research,High,High,14.7,0.0,0,7,3,0.93,3,82,61.8
+1206,Sam Liu,121,Research,High,High,14.7,0.0,0,4,4,0.86,1,82,64.1
+1207,Elena Rostova,121,Research,High,High,14.7,0.0,0,6,4,0.76,2,100,60.3
+1208,Sarah Jenkins,121,Research,High,High,14.7,0.0,0,8,4,0.91,2,90,69.8
+1209,David Vance,121,Research,High,High,14.7,0.0,0,5,2,0.76,0,75,71.2
+1210,Emily Chen,121,Research,High,High,14.7,0.0,0,3,5,0.88,2,95,63.9
+1211,Alex Morgan,122,Research,High,High,13.6,0.0,0,8,3,0.77,2,100,70.3
+1212,Priya Kapoor,122,Research,High,High,13.6,0.0,1,6,4,0.9,1,75,89.6
+1213,Diego Alvarez,122,Research,High,High,13.6,0.0,0,5,1,0.9,0,82,71.7
+1214,Jordan Reyes,122,Research,High,High,13.6,0.0,0,4,2,0.78,1,90,64.9
+1215,Marcus Feld,122,Research,High,High,13.6,0.0,0,7,0,0.87,0,82,69.4
+1216,Sam Liu,122,Research,High,High,13.6,0.0,0,4,4,0.87,3,82,59.8
+1217,Elena Rostova,122,Research,High,High,13.6,0.0,0,6,2,0.75,3,100,55.5
+1218,Sarah Jenkins,122,Research,High,High,13.6,0.0,0,8,3,0.88,2,90,65.7
+1219,David Vance,122,Research,High,High,13.6,0.0,0,5,4,0.77,3,75,61.4
+1220,Emily Chen,122,Research,High,High,13.6,0.0,0,3,2,0.86,2,95,62.6
+1221,Alex Morgan,123,Research,Medium,High,5.0,0.0,0,8,1,0.89,2,100,69.7
+1222,Priya Kapoor,123,Research,Medium,High,5.0,0.14,1,6,5,0.94,1,75,92.5
+1223,Diego Alvarez,123,Research,Medium,High,5.0,0.0,0,5,2,0.81,2,82,64.7
+1224,Jordan Reyes,123,Research,Medium,High,5.0,0.0,0,4,1,0.89,0,90,69.9
+1225,Marcus Feld,123,Research,Medium,High,5.0,0.0,0,7,5,0.94,0,82,75.2
+1226,Sam Liu,123,Research,Medium,High,5.0,0.0,0,4,4,0.93,3,82,58.5
+1227,Elena Rostova,123,Research,Medium,High,5.0,0.0,0,6,3,0.8,0,100,72.5
+1228,Sarah Jenkins,123,Research,Medium,High,5.0,0.0,0,8,2,0.85,2,90,66.6
+1229,David Vance,123,Research,Medium,High,5.0,0.0,0,5,1,0.85,2,75,60.7
+1230,Emily Chen,123,Research,Medium,High,5.0,0.0,0,3,4,0.79,0,95,67.6
+1231,Alex Morgan,124,Design System,Medium,Medium,4.3,0.0,0,8,5,0.91,1,100,73.4
+1232,Priya Kapoor,124,Design System,Medium,Medium,4.3,0.0,0,6,5,0.97,2,75,66.3
+1233,Diego Alvarez,124,Design System,Medium,Medium,4.3,0.14,1,5,20,0.94,3,82,94.1
+1234,Jordan Reyes,124,Design System,Medium,Medium,4.3,0.0,0,4,0,0.87,2,90,59.9
+1235,Marcus Feld,124,Design System,Medium,Medium,4.3,0.0,0,7,3,0.78,1,82,69.8
+1236,Sam Liu,124,Design System,Medium,Medium,4.3,0.14,0,4,3,0.84,0,82,68.7
+1237,Elena Rostova,124,Design System,Medium,Medium,4.3,0.0,0,6,5,0.8,3,100,62.3
+1238,Sarah Jenkins,124,Design System,Medium,Medium,4.3,0.0,0,8,1,0.81,1,90,72.7
+1239,David Vance,124,Design System,Medium,Medium,4.3,0.0,0,5,3,0.8,1,75,67.3
+1240,Emily Chen,124,Design System,Medium,Medium,4.3,0.0,0,3,2,0.86,3,95,58.3
+1241,Alex Morgan,125,Strategy,High,High,15.1,0.0,1,8,16,0.9,0,100,99.0
+1242,Priya Kapoor,125,Strategy,High,High,15.1,0.29,0,6,0,0.81,2,75,68.7
+1243,Diego Alvarez,125,Strategy,High,High,15.1,0.0,0,5,5,0.88,0,82,75.1
+1244,Jordan Reyes,125,Strategy,High,High,15.1,0.0,0,4,0,0.76,0,90,67.6
+1245,Marcus Feld,125,Strategy,High,High,15.1,0.0,0,7,2,0.89,0,82,76.2
+1246,Sam Liu,125,Strategy,High,High,15.1,0.0,0,4,2,0.9,0,82,68.9
+1247,Elena Rostova,125,Strategy,High,High,15.1,0.0,0,6,3,0.97,1,100,71.4
+1248,Sarah Jenkins,125,Strategy,High,High,15.1,0.0,0,8,4,0.96,2,90,72.7
+1249,David Vance,125,Strategy,High,High,15.1,0.0,0,5,3,0.95,1,75,65.5
+1250,Emily Chen,125,Strategy,High,High,15.1,0.0,0,3,2,0.83,3,95,54.5
+1251,Alex Morgan,126,Platform,Low,Low,3.7,0.0,0,8,5,0.92,3,100,66.9
+1252,Priya Kapoor,126,Platform,Low,Low,3.7,0.0,0,6,1,0.97,3,75,61.9
+1253,Diego Alvarez,126,Platform,Low,Low,3.7,0.14,0,5,3,0.81,0,82,71.4
+1254,Jordan Reyes,126,Platform,Low,Low,3.7,0.0,0,4,0,0.82,3,90,56.8
+1255,Marcus Feld,126,Platform,Low,Low,3.7,0.0,1,7,18,0.91,2,82,98.1
+1256,Sam Liu,126,Platform,Low,Low,3.7,0.0,0,4,2,0.86,2,82,58.5
+1257,Elena Rostova,126,Platform,Low,Low,3.7,0.0,0,6,2,0.75,0,100,74.1
+1258,Sarah Jenkins,126,Platform,Low,Low,3.7,0.0,1,8,4,0.91,1,90,91.1
+1259,David Vance,126,Platform,Low,Low,3.7,0.0,0,5,2,0.88,2,75,61.1
+1260,Emily Chen,126,Platform,Low,Low,3.7,0.0,0,3,5,0.78,1,95,63.2
+1261,Alex Morgan,127,Research,Low,Urgent,2.9,0.0,0,8,3,0.84,3,100,68.9
+1262,Priya Kapoor,127,Research,Low,Urgent,2.9,0.0,1,6,12,0.77,1,75,90.5
+1263,Diego Alvarez,127,Research,Low,Urgent,2.9,0.0,0,5,2,0.8,1,82,69.0
+1264,Jordan Reyes,127,Research,Low,Urgent,2.9,0.0,0,4,5,0.84,0,90,70.0
+1265,Marcus Feld,127,Research,Low,Urgent,2.9,0.0,0,7,2,0.95,3,82,61.1
+1266,Sam Liu,127,Research,Low,Urgent,2.9,0.0,0,4,2,0.91,0,82,70.6
+1267,Elena Rostova,127,Research,Low,Urgent,2.9,0.0,0,6,1,0.91,0,100,72.0
+1268,Sarah Jenkins,127,Research,Low,Urgent,2.9,0.0,0,8,4,0.92,3,90,67.9
+1269,David Vance,127,Research,Low,Urgent,2.9,0.0,0,5,5,0.76,0,75,70.5
+1270,Emily Chen,127,Research,Low,Urgent,2.9,0.0,0,3,3,0.93,1,95,65.1
+1271,Alex Morgan,128,Platform,High,Urgent,9.8,0.0,0,8,0,0.84,2,100,67.1
+1272,Priya Kapoor,128,Platform,High,Urgent,9.8,0.0,0,6,1,0.81,1,75,68.1
+1273,Diego Alvarez,128,Platform,High,Urgent,9.8,0.0,0,5,4,0.91,2,82,60.8
+1274,Jordan Reyes,128,Platform,High,Urgent,9.8,0.0,0,4,1,0.81,2,90,62.3
+1275,Marcus Feld,128,Platform,High,Urgent,9.8,0.0,1,7,12,0.8,3,82,85.3
+1276,Sam Liu,128,Platform,High,Urgent,9.8,0.0,0,4,3,0.97,1,82,68.8
+1277,Elena Rostova,128,Platform,High,Urgent,9.8,0.0,0,6,0,0.97,1,100,74.2
+1278,Sarah Jenkins,128,Platform,High,Urgent,9.8,0.0,1,8,9,0.81,1,90,92.1
+1279,David Vance,128,Platform,High,Urgent,9.8,0.0,0,5,0,0.84,3,75,56.7
+1280,Emily Chen,128,Platform,High,Urgent,9.8,0.0,0,3,2,0.79,0,95,67.5
+1281,Alex Morgan,129,Platform,Low,High,1.8,0.0,0,8,0,0.92,3,100,64.9
+1282,Priya Kapoor,129,Platform,Low,High,1.8,0.0,0,6,5,0.86,1,75,65.3
+1283,Diego Alvarez,129,Platform,Low,High,1.8,0.0,0,5,5,0.8,2,82,63.5
+1284,Jordan Reyes,129,Platform,Low,High,1.8,0.0,0,4,1,0.85,1,90,67.8
+1285,Marcus Feld,129,Platform,Low,High,1.8,0.12,1,7,9,0.98,2,82,92.6
+1286,Sam Liu,129,Platform,Low,High,1.8,0.0,0,4,1,0.84,1,82,63.7
+1287,Elena Rostova,129,Platform,Low,High,1.8,0.0,0,6,0,0.82,2,100,64.4
+1288,Sarah Jenkins,129,Platform,Low,High,1.8,0.14,1,8,10,0.84,3,90,92.2
+1289,David Vance,129,Platform,Low,High,1.8,0.0,0,5,0,0.75,1,75,68.5
+1290,Emily Chen,129,Platform,Low,High,1.8,0.0,0,3,3,0.91,3,95,53.9
+1291,Alex Morgan,130,Research,High,Urgent,12.1,0.0,0,8,5,0.85,2,100,72.3
+1292,Priya Kapoor,130,Research,High,Urgent,12.1,0.14,1,6,4,0.83,1,75,92.3
+1293,Diego Alvarez,130,Research,High,Urgent,12.1,0.0,0,5,3,0.96,0,82,75.1
+1294,Jordan Reyes,130,Research,High,Urgent,12.1,0.0,0,4,3,0.82,3,90,58.3
+1295,Marcus Feld,130,Research,High,Urgent,12.1,0.0,0,7,5,0.84,0,82,74.1
+1296,Sam Liu,130,Research,High,Urgent,12.1,0.0,0,4,4,0.86,2,82,61.9
+1297,Elena Rostova,130,Research,High,Urgent,12.1,0.0,0,6,3,0.78,2,100,64.8
+1298,Sarah Jenkins,130,Research,High,Urgent,12.1,0.0,0,8,2,0.78,0,90,73.2
+1299,David Vance,130,Research,High,Urgent,12.1,0.0,0,5,1,0.86,2,75,62.3
+1300,Emily Chen,130,Research,High,Urgent,12.1,0.0,0,3,2,0.96,2,95,57.3
+1301,Alex Morgan,131,Platform,Medium,High,6.3,0.0,0,8,4,0.94,2,100,68.3
+1302,Priya Kapoor,131,Platform,Medium,High,6.3,0.0,0,6,1,0.82,3,75,59.2
+1303,Diego Alvarez,131,Platform,Medium,High,6.3,0.0,0,5,1,0.88,3,82,60.0
+1304,Jordan Reyes,131,Platform,Medium,High,6.3,0.0,0,4,1,0.79,3,90,57.3
+1305,Marcus Feld,131,Platform,Medium,High,6.3,0.0,1,7,11,0.79,3,82,80.0
+1306,Sam Liu,131,Platform,Medium,High,6.3,0.0,0,4,3,0.76,2,82,63.7
+1307,Elena Rostova,131,Platform,Medium,High,6.3,0.0,0,6,5,0.88,3,100,59.4
+1308,Sarah Jenkins,131,Platform,Medium,High,6.3,0.0,1,8,7,0.78,0,90,98.0
+1309,David Vance,131,Platform,Medium,High,6.3,0.0,0,5,1,0.95,1,75,68.9
+1310,Emily Chen,131,Platform,Medium,High,6.3,0.0,0,3,2,0.88,1,95,62.2
+1311,Alex Morgan,132,Platform,Low,Medium,3.7,0.0,0,8,4,0.98,0,100,76.2
+1312,Priya Kapoor,132,Platform,Low,Medium,3.7,0.0,0,6,3,0.96,1,75,69.4
+1313,Diego Alvarez,132,Platform,Low,Medium,3.7,0.14,0,5,3,0.91,2,82,69.3
+1314,Jordan Reyes,132,Platform,Low,Medium,3.7,0.0,0,4,5,0.78,2,90,63.3
+1315,Marcus Feld,132,Platform,Low,Medium,3.7,0.0,1,7,6,0.94,1,82,95.2
+1316,Sam Liu,132,Platform,Low,Medium,3.7,0.0,0,4,5,0.9,3,82,60.0
+1317,Elena Rostova,132,Platform,Low,Medium,3.7,0.0,0,6,5,0.97,0,100,75.9
+1318,Sarah Jenkins,132,Platform,Low,Medium,3.7,0.0,1,8,17,0.82,1,90,99.0
+1319,David Vance,132,Platform,Low,Medium,3.7,0.0,0,5,1,0.95,2,75,63.0
+1320,Emily Chen,132,Platform,Low,Medium,3.7,0.0,0,3,0,0.88,3,95,56.7
+1321,Alex Morgan,133,Platform,Low,High,2.5,0.0,0,8,0,0.84,1,100,71.6
+1322,Priya Kapoor,133,Platform,Low,High,2.5,0.0,0,6,3,0.77,1,75,71.4
+1323,Diego Alvarez,133,Platform,Low,High,2.5,0.14,0,5,1,0.84,3,82,59.9
+1324,Jordan Reyes,133,Platform,Low,High,2.5,0.0,0,4,5,0.79,2,90,66.2
+1325,Marcus Feld,133,Platform,Low,High,2.5,0.0,1,7,18,0.93,2,82,97.1
+1326,Sam Liu,133,Platform,Low,High,2.5,0.0,0,4,2,0.9,2,82,60.6
+1327,Elena Rostova,133,Platform,Low,High,2.5,0.0,0,6,4,0.8,3,100,63.7
+1328,Sarah Jenkins,133,Platform,Low,High,2.5,0.0,1,8,16,0.77,3,90,88.7
+1329,David Vance,133,Platform,Low,High,2.5,0.0,0,5,2,0.89,3,75,58.5
+1330,Emily Chen,133,Platform,Low,High,2.5,0.0,0,3,4,0.83,3,95,56.9
+1331,Alex Morgan,134,Design System,Medium,Medium,7.8,0.0,0,8,5,0.8,1,100,75.7
+1332,Priya Kapoor,134,Design System,Medium,Medium,7.8,0.0,0,6,5,0.87,2,75,64.9
+1333,Diego Alvarez,134,Design System,Medium,Medium,7.8,0.14,1,5,17,0.85,3,82,86.9
+1334,Jordan Reyes,134,Design System,Medium,Medium,7.8,0.0,0,4,5,0.96,1,90,74.1
+1335,Marcus Feld,134,Design System,Medium,Medium,7.8,0.0,0,7,4,0.85,0,82,70.9
+1336,Sam Liu,134,Design System,Medium,Medium,7.8,0.0,0,4,4,0.77,3,82,56.4
+1337,Elena Rostova,134,Design System,Medium,Medium,7.8,0.17,0,6,3,0.77,2,100,66.1
+1338,Sarah Jenkins,134,Design System,Medium,Medium,7.8,0.0,0,8,4,0.75,3,90,66.1
+1339,David Vance,134,Design System,Medium,Medium,7.8,0.0,0,5,1,0.93,3,75,61.0
+1340,Emily Chen,134,Design System,Medium,Medium,7.8,0.0,0,3,5,0.82,3,95,58.5
+1341,Alex Morgan,135,Growth,High,High,9.7,0.0,0,8,5,0.85,2,100,67.6
+1342,Priya Kapoor,135,Growth,High,High,9.7,0.0,0,6,1,0.8,0,75,75.0
+1343,Diego Alvarez,135,Growth,High,High,9.7,0.14,0,5,5,0.98,2,82,68.7
+1344,Jordan Reyes,135,Growth,High,High,9.7,0.0,1,4,20,0.75,3,90,85.3
+1345,Marcus Feld,135,Growth,High,High,9.7,0.0,0,7,0,0.75,3,82,58.1
+1346,Sam Liu,135,Growth,High,High,9.7,0.0,0,4,5,0.97,3,82,60.8
+1347,Elena Rostova,135,Growth,High,High,9.7,0.0,0,6,2,0.89,2,100,64.0
+1348,Sarah Jenkins,135,Growth,High,High,9.7,0.0,0,8,5,0.84,2,90,64.6
+1349,David Vance,135,Growth,High,High,9.7,0.0,0,5,0,0.78,0,75,70.4
+1350,Emily Chen,135,Growth,High,High,9.7,0.0,0,3,5,0.97,0,95,74.9
+1351,Alex Morgan,136,Ops,Medium,High,5.2,0.0,0,8,1,0.86,1,100,70.8
+1352,Priya Kapoor,136,Ops,Medium,High,5.2,0.0,0,6,5,0.95,1,75,69.0
+1353,Diego Alvarez,136,Ops,Medium,High,5.2,0.0,0,5,0,0.82,3,82,59.1
+1354,Jordan Reyes,136,Ops,Medium,High,5.2,0.0,0,4,0,0.79,1,90,66.1
+1355,Marcus Feld,136,Ops,Medium,High,5.2,0.0,0,7,5,0.91,3,82,60.3
+1356,Sam Liu,136,Ops,Medium,High,5.2,0.0,0,4,4,0.81,2,82,62.9
+1357,Elena Rostova,136,Ops,Medium,High,5.2,0.17,1,6,15,0.76,0,100,99.0
+1358,Sarah Jenkins,136,Ops,Medium,High,5.2,0.0,0,8,3,0.98,3,90,68.1
+1359,David Vance,136,Ops,Medium,High,5.2,0.0,0,5,5,0.88,2,75,66.5
+1360,Emily Chen,136,Ops,Medium,High,5.2,0.0,0,3,4,0.89,3,95,58.6
+1361,Alex Morgan,137,Research,Low,Low,3.7,0.0,0,8,1,0.91,0,100,75.1
+1362,Priya Kapoor,137,Research,Low,Low,3.7,0.0,1,6,5,0.81,3,75,82.2
+1363,Diego Alvarez,137,Research,Low,Low,3.7,0.0,0,5,3,0.78,2,82,60.9
+1364,Jordan Reyes,137,Research,Low,Low,3.7,0.0,0,4,1,0.82,1,90,65.9
+1365,Marcus Feld,137,Research,Low,Low,3.7,0.0,0,7,3,0.83,1,82,67.7
+1366,Sam Liu,137,Research,Low,Low,3.7,0.0,0,4,5,0.83,3,82,58.8
+1367,Elena Rostova,137,Research,Low,Low,3.7,0.0,0,6,1,0.95,3,100,65.7
+1368,Sarah Jenkins,137,Research,Low,Low,3.7,0.0,0,8,5,0.9,2,90,69.1
+1369,David Vance,137,Research,Low,Low,3.7,0.0,0,5,3,0.93,1,75,66.9
+1370,Emily Chen,137,Research,Low,Low,3.7,0.0,0,3,5,0.77,3,95,56.3
+1371,Alex Morgan,138,Growth,Medium,Medium,6.4,0.0,0,8,1,0.79,1,100,70.7
+1372,Priya Kapoor,138,Growth,Medium,Medium,6.4,0.29,0,6,3,0.97,3,75,65.7
+1373,Diego Alvarez,138,Growth,Medium,Medium,6.4,0.0,0,5,2,0.8,0,82,72.5
+1374,Jordan Reyes,138,Growth,Medium,Medium,6.4,0.17,1,4,11,0.83,1,90,92.8
+1375,Marcus Feld,138,Growth,Medium,Medium,6.4,0.0,0,7,1,0.94,0,82,75.1
+1376,Sam Liu,138,Growth,Medium,Medium,6.4,0.0,0,4,0,0.89,0,82,67.3
+1377,Elena Rostova,138,Growth,Medium,Medium,6.4,0.0,0,6,4,0.8,2,100,69.5
+1378,Sarah Jenkins,138,Growth,Medium,Medium,6.4,0.0,0,8,0,0.93,2,90,67.7
+1379,David Vance,138,Growth,Medium,Medium,6.4,0.0,0,5,1,0.95,0,75,70.0
+1380,Emily Chen,138,Growth,Medium,Medium,6.4,0.0,0,3,3,0.93,0,95,65.6
+1381,Alex Morgan,139,Strategy,High,Medium,7.0,0.0,1,8,6,0.93,0,100,99.0
+1382,Priya Kapoor,139,Strategy,High,Medium,7.0,0.0,0,6,0,0.79,0,75,70.1
+1383,Diego Alvarez,139,Strategy,High,Medium,7.0,0.0,0,5,1,0.96,1,82,67.3
+1384,Jordan Reyes,139,Strategy,High,Medium,7.0,0.0,0,4,4,0.86,0,90,68.0
+1385,Marcus Feld,139,Strategy,High,Medium,7.0,0.0,0,7,1,0.9,2,82,66.5
+1386,Sam Liu,139,Strategy,High,Medium,7.0,0.0,0,4,1,0.85,3,82,56.2
+1387,Elena Rostova,139,Strategy,High,Medium,7.0,0.17,0,6,0,0.81,3,100,61.3
+1388,Sarah Jenkins,139,Strategy,High,Medium,7.0,0.0,0,8,0,0.81,3,90,64.6
+1389,David Vance,139,Strategy,High,Medium,7.0,0.0,0,5,2,0.89,1,75,69.1
+1390,Emily Chen,139,Strategy,High,Medium,7.0,0.0,0,3,3,0.93,1,95,68.8
+1391,Alex Morgan,140,Design System,Medium,High,6.1,0.0,0,8,3,0.85,3,100,68.9
+1392,Priya Kapoor,140,Design System,Medium,High,6.1,0.0,0,6,4,0.93,2,75,63.1
+1393,Diego Alvarez,140,Design System,Medium,High,6.1,0.14,1,5,3,0.85,0,82,93.3
+1394,Jordan Reyes,140,Design System,Medium,High,6.1,0.0,0,4,0,0.77,2,90,57.8
+1395,Marcus Feld,140,Design System,Medium,High,6.1,0.0,0,7,3,0.98,1,82,70.1
+1396,Sam Liu,140,Design System,Medium,High,6.1,0.0,0,4,0,0.9,1,82,65.9
+1397,Elena Rostova,140,Design System,Medium,High,6.1,0.17,0,6,4,0.76,2,100,64.5
+1398,Sarah Jenkins,140,Design System,Medium,High,6.1,0.0,0,8,5,0.88,2,90,71.8
+1399,David Vance,140,Design System,Medium,High,6.1,0.0,0,5,5,0.92,2,75,66.6
+1400,Emily Chen,140,Design System,Medium,High,6.1,0.0,0,3,4,0.89,1,95,66.2
+1401,Alex Morgan,141,Research,High,High,12.2,0.0,0,8,5,0.84,1,100,76.0
+1402,Priya Kapoor,141,Research,High,High,12.2,0.14,1,6,17,0.91,3,75,88.7
+1403,Diego Alvarez,141,Research,High,High,12.2,0.0,0,5,1,0.95,0,82,73.4
+1404,Jordan Reyes,141,Research,High,High,12.2,0.0,0,4,5,0.92,1,90,68.6
+1405,Marcus Feld,141,Research,High,High,12.2,0.0,0,7,4,0.98,2,82,68.9
+1406,Sam Liu,141,Research,High,High,12.2,0.14,0,4,2,0.87,1,82,70.3
+1407,Elena Rostova,141,Research,High,High,12.2,0.0,0,6,0,0.76,2,100,63.8
+1408,Sarah Jenkins,141,Research,High,High,12.2,0.0,0,8,5,0.85,0,90,80.9
+1409,David Vance,141,Research,High,High,12.2,0.0,0,5,5,0.76,2,75,63.2
+1410,Emily Chen,141,Research,High,High,12.2,0.17,0,3,0,0.76,0,95,71.7
+1411,Alex Morgan,142,Research,Medium,Urgent,3.9,0.0,0,8,3,0.82,0,100,71.2
+1412,Priya Kapoor,142,Research,Medium,Urgent,3.9,0.0,1,6,20,0.94,1,75,99.0
+1413,Diego Alvarez,142,Research,Medium,Urgent,3.9,0.0,0,5,2,0.82,1,82,66.3
+1414,Jordan Reyes,142,Research,Medium,Urgent,3.9,0.0,0,4,1,0.77,1,90,62.3
+1415,Marcus Feld,142,Research,Medium,Urgent,3.9,0.0,0,7,2,0.85,1,82,69.2
+1416,Sam Liu,142,Research,Medium,Urgent,3.9,0.0,0,4,0,0.77,3,82,52.2
+1417,Elena Rostova,142,Research,Medium,Urgent,3.9,0.0,0,6,1,0.86,3,100,63.8
+1418,Sarah Jenkins,142,Research,Medium,Urgent,3.9,0.0,0,8,3,0.89,3,90,66.3
+1419,David Vance,142,Research,Medium,Urgent,3.9,0.0,0,5,2,0.88,3,75,62.1
+1420,Emily Chen,142,Research,Medium,Urgent,3.9,0.0,0,3,3,0.92,3,95,57.9
+1421,Alex Morgan,143,Research,Medium,Urgent,5.3,0.0,0,8,1,0.78,1,100,69.1
+1422,Priya Kapoor,143,Research,Medium,Urgent,5.3,0.0,1,6,19,0.95,0,75,99.0
+1423,Diego Alvarez,143,Research,Medium,Urgent,5.3,0.0,0,5,5,0.8,3,82,61.2
+1424,Jordan Reyes,143,Research,Medium,Urgent,5.3,0.0,0,4,4,0.83,0,90,71.0
+1425,Marcus Feld,143,Research,Medium,Urgent,5.3,0.0,0,7,4,0.95,0,82,78.0
+1426,Sam Liu,143,Research,Medium,Urgent,5.3,0.0,0,4,0,0.87,0,82,70.6
+1427,Elena Rostova,143,Research,Medium,Urgent,5.3,0.0,0,6,2,0.82,2,100,64.4
+1428,Sarah Jenkins,143,Research,Medium,Urgent,5.3,0.0,0,8,1,0.78,3,90,65.0
+1429,David Vance,143,Research,Medium,Urgent,5.3,0.0,0,5,0,0.97,2,75,64.0
+1430,Emily Chen,143,Research,Medium,Urgent,5.3,0.0,0,3,5,0.86,0,95,69.5
+1431,Alex Morgan,144,Design System,Medium,High,3.7,0.0,0,8,4,0.83,0,100,75.0
+1432,Priya Kapoor,144,Design System,Medium,High,3.7,0.14,0,6,4,0.85,2,75,68.7
+1433,Diego Alvarez,144,Design System,Medium,High,3.7,0.14,1,5,15,0.86,1,82,96.0
+1434,Jordan Reyes,144,Design System,Medium,High,3.7,0.17,0,4,3,0.93,3,90,59.4
+1435,Marcus Feld,144,Design System,Medium,High,3.7,0.0,0,7,1,0.95,2,82,69.0
+1436,Sam Liu,144,Design System,Medium,High,3.7,0.0,0,4,4,0.84,1,82,68.0
+1437,Elena Rostova,144,Design System,Medium,High,3.7,0.0,0,6,3,0.83,0,100,77.9
+1438,Sarah Jenkins,144,Design System,Medium,High,3.7,0.0,0,8,5,0.81,0,90,76.0
+1439,David Vance,144,Design System,Medium,High,3.7,0.0,0,5,1,0.91,2,75,61.9
+1440,Emily Chen,144,Design System,Medium,High,3.7,0.0,0,3,4,0.77,0,95,68.6
+1441,Alex Morgan,145,Platform,High,Low,8.1,0.0,0,8,4,0.87,3,100,65.3
+1442,Priya Kapoor,145,Platform,High,Low,8.1,0.0,0,6,5,0.97,1,75,70.9
+1443,Diego Alvarez,145,Platform,High,Low,8.1,0.0,0,5,0,0.81,1,82,65.8
+1444,Jordan Reyes,145,Platform,High,Low,8.1,0.0,0,4,4,0.85,2,90,66.1
+1445,Marcus Feld,145,Platform,High,Low,8.1,0.0,1,7,15,0.89,3,82,89.3
+1446,Sam Liu,145,Platform,High,Low,8.1,0.0,0,4,3,0.79,0,82,69.2
+1447,Elena Rostova,145,Platform,High,Low,8.1,0.0,0,6,4,0.82,2,100,70.9
+1448,Sarah Jenkins,145,Platform,High,Low,8.1,0.0,1,8,20,0.79,1,90,99.0
+1449,David Vance,145,Platform,High,Low,8.1,0.0,0,5,1,0.81,0,75,72.6
+1450,Emily Chen,145,Platform,High,Low,8.1,0.0,0,3,5,0.79,2,95,65.7
+1451,Alex Morgan,146,Platform,High,Medium,15.9,0.0,0,8,1,0.76,0,100,74.8
+1452,Priya Kapoor,146,Platform,High,Medium,15.9,0.0,0,6,1,0.84,2,75,64.5
+1453,Diego Alvarez,146,Platform,High,Medium,15.9,0.0,0,5,2,0.84,0,82,72.4
+1454,Jordan Reyes,146,Platform,High,Medium,15.9,0.0,0,4,4,0.88,3,90,59.8
+1455,Marcus Feld,146,Platform,High,Medium,15.9,0.0,1,7,19,0.92,3,82,92.8
+1456,Sam Liu,146,Platform,High,Medium,15.9,0.0,0,4,2,0.86,3,82,57.2
+1457,Elena Rostova,146,Platform,High,Medium,15.9,0.0,0,6,0,0.86,3,100,57.6
+1458,Sarah Jenkins,146,Platform,High,Medium,15.9,0.0,1,8,3,0.81,0,90,92.8
+1459,David Vance,146,Platform,High,Medium,15.9,0.0,0,5,1,0.93,1,75,66.4
+1460,Emily Chen,146,Platform,High,Medium,15.9,0.0,0,3,0,0.94,1,95,66.6
+1461,Alex Morgan,147,Ops,High,Low,7.3,0.0,0,8,1,0.84,1,100,72.4
+1462,Priya Kapoor,147,Ops,High,Low,7.3,0.0,0,6,3,0.97,3,75,59.5
+1463,Diego Alvarez,147,Ops,High,Low,7.3,0.0,0,5,0,0.75,3,82,59.8
+1464,Jordan Reyes,147,Ops,High,Low,7.3,0.0,0,4,5,0.97,0,90,72.0
+1465,Marcus Feld,147,Ops,High,Low,7.3,0.0,0,7,0,0.96,3,82,62.0
+1466,Sam Liu,147,Ops,High,Low,7.3,0.0,0,4,5,0.84,2,82,64.5
+1467,Elena Rostova,147,Ops,High,Low,7.3,0.0,1,6,9,0.88,2,100,92.4
+1468,Sarah Jenkins,147,Ops,High,Low,7.3,0.0,0,8,4,0.77,0,90,77.1
+1469,David Vance,147,Ops,High,Low,7.3,0.0,0,5,3,0.91,1,75,66.7
+1470,Emily Chen,147,Ops,High,Low,7.3,0.0,0,3,3,0.8,2,95,53.5
+1471,Alex Morgan,148,Ops,Low,Low,2.6,0.0,0,8,5,0.97,2,100,74.3
+1472,Priya Kapoor,148,Ops,Low,Low,2.6,0.0,0,6,2,0.81,2,75,63.4
+1473,Diego Alvarez,148,Ops,Low,Low,2.6,0.0,0,5,2,0.8,2,82,65.7
+1474,Jordan Reyes,148,Ops,Low,Low,2.6,0.0,0,4,5,0.96,3,90,60.9
+1475,Marcus Feld,148,Ops,Low,Low,2.6,0.0,0,7,0,0.96,1,82,66.6
+1476,Sam Liu,148,Ops,Low,Low,2.6,0.0,0,4,5,0.86,3,82,61.4
+1477,Elena Rostova,148,Ops,Low,Low,2.6,0.0,1,6,20,0.77,0,100,97.6
+1478,Sarah Jenkins,148,Ops,Low,Low,2.6,0.0,0,8,5,0.85,0,90,76.5
+1479,David Vance,148,Ops,Low,Low,2.6,0.0,0,5,2,0.97,3,75,60.8
+1480,Emily Chen,148,Ops,Low,Low,2.6,0.0,0,3,1,0.94,0,95,67.5
+1481,Alex Morgan,149,Research,Medium,High,4.0,0.0,0,8,0,0.86,1,100,70.3
+1482,Priya Kapoor,149,Research,Medium,High,4.0,0.14,1,6,3,0.92,2,75,88.1
+1483,Diego Alvarez,149,Research,Medium,High,4.0,0.0,0,5,1,0.77,2,82,62.3
+1484,Jordan Reyes,149,Research,Medium,High,4.0,0.0,0,4,3,0.97,0,90,70.4
+1485,Marcus Feld,149,Research,Medium,High,4.0,0.0,0,7,2,0.86,1,82,76.0
+1486,Sam Liu,149,Research,Medium,High,4.0,0.0,0,4,5,0.84,2,82,63.3
+1487,Elena Rostova,149,Research,Medium,High,4.0,0.0,0,6,4,0.87,1,100,67.9
+1488,Sarah Jenkins,149,Research,Medium,High,4.0,0.0,0,8,4,0.9,1,90,72.6
+1489,David Vance,149,Research,Medium,High,4.0,0.0,0,5,0,0.89,0,75,73.4
+1490,Emily Chen,149,Research,Medium,High,4.0,0.0,0,3,1,0.95,2,95,64.6
+1491,Alex Morgan,150,Strategy,Medium,High,8.0,0.0,1,8,9,0.94,0,100,99.0
+1492,Priya Kapoor,150,Strategy,Medium,High,8.0,0.29,0,6,4,0.89,3,75,65.8
+1493,Diego Alvarez,150,Strategy,Medium,High,8.0,0.0,0,5,0,0.97,0,82,72.4
+1494,Jordan Reyes,150,Strategy,Medium,High,8.0,0.0,0,4,3,0.81,3,90,56.7
+1495,Marcus Feld,150,Strategy,Medium,High,8.0,0.0,0,7,3,0.83,0,82,75.5
+1496,Sam Liu,150,Strategy,Medium,High,8.0,0.0,0,4,2,0.96,3,82,57.7
+1497,Elena Rostova,150,Strategy,Medium,High,8.0,0.0,0,6,2,0.75,1,100,66.4
+1498,Sarah Jenkins,150,Strategy,Medium,High,8.0,0.0,0,8,0,0.98,1,90,75.8
+1499,David Vance,150,Strategy,Medium,High,8.0,0.0,0,5,5,0.85,0,75,73.4
+1500,Emily Chen,150,Strategy,Medium,High,8.0,0.0,0,3,2,0.82,0,95,67.8
+1501,Alex Morgan,151,Design System,Medium,Urgent,4.9,0.0,0,8,0,0.86,0,100,73.3
+1502,Priya Kapoor,151,Design System,Medium,Urgent,4.9,0.0,0,6,2,0.94,1,75,67.6
+1503,Diego Alvarez,151,Design System,Medium,Urgent,4.9,0.0,1,5,6,0.86,2,82,87.0
+1504,Jordan Reyes,151,Design System,Medium,Urgent,4.9,0.0,0,4,4,0.93,0,90,68.6
+1505,Marcus Feld,151,Design System,Medium,Urgent,4.9,0.0,0,7,4,0.89,0,82,73.6
+1506,Sam Liu,151,Design System,Medium,Urgent,4.9,0.0,0,4,0,0.97,0,82,67.9
+1507,Elena Rostova,151,Design System,Medium,Urgent,4.9,0.0,0,6,3,0.82,0,100,73.8
+1508,Sarah Jenkins,151,Design System,Medium,Urgent,4.9,0.0,0,8,3,0.76,3,90,62.9
+1509,David Vance,151,Design System,Medium,Urgent,4.9,0.0,0,5,0,0.77,0,75,67.4
+1510,Emily Chen,151,Design System,Medium,Urgent,4.9,0.0,0,3,3,0.84,3,95,56.5
+1511,Alex Morgan,152,Ops,Medium,Medium,4.8,0.0,0,8,1,0.95,0,100,74.9
+1512,Priya Kapoor,152,Ops,Medium,Medium,4.8,0.0,0,6,3,0.95,0,75,74.4
+1513,Diego Alvarez,152,Ops,Medium,Medium,4.8,0.0,0,5,2,0.9,0,82,69.9
+1514,Jordan Reyes,152,Ops,Medium,Medium,4.8,0.0,0,4,1,0.77,0,90,69.2
+1515,Marcus Feld,152,Ops,Medium,Medium,4.8,0.12,0,7,4,0.91,1,82,74.4
+1516,Sam Liu,152,Ops,Medium,Medium,4.8,0.0,0,4,4,0.81,3,82,57.6
+1517,Elena Rostova,152,Ops,Medium,Medium,4.8,0.17,1,6,18,0.92,3,100,93.1
+1518,Sarah Jenkins,152,Ops,Medium,Medium,4.8,0.0,0,8,0,0.76,2,90,67.1
+1519,David Vance,152,Ops,Medium,Medium,4.8,0.0,0,5,4,0.85,2,75,62.2
+1520,Emily Chen,152,Ops,Medium,Medium,4.8,0.0,0,3,1,0.78,2,95,63.4
+1521,Alex Morgan,153,Ops,Medium,High,6.7,0.0,0,8,4,0.83,2,100,71.7
+1522,Priya Kapoor,153,Ops,Medium,High,6.7,0.0,0,6,5,0.91,0,75,73.9
+1523,Diego Alvarez,153,Ops,Medium,High,6.7,0.0,0,5,1,0.87,0,82,69.6
+1524,Jordan Reyes,153,Ops,Medium,High,6.7,0.0,0,4,1,0.9,1,90,66.6
+1525,Marcus Feld,153,Ops,Medium,High,6.7,0.12,0,7,0,0.83,3,82,60.8
+1526,Sam Liu,153,Ops,Medium,High,6.7,0.0,0,4,4,0.91,2,82,57.9
+1527,Elena Rostova,153,Ops,Medium,High,6.7,0.17,1,6,12,0.85,1,100,99.0
+1528,Sarah Jenkins,153,Ops,Medium,High,6.7,0.0,0,8,0,0.86,0,90,77.6
+1529,David Vance,153,Ops,Medium,High,6.7,0.0,0,5,5,0.8,1,75,66.4
+1530,Emily Chen,153,Ops,Medium,High,6.7,0.0,0,3,3,0.92,2,95,62.2
+1531,Alex Morgan,154,Growth,High,Medium,9.1,0.0,0,8,5,0.84,3,100,68.3
+1532,Priya Kapoor,154,Growth,High,Medium,9.1,0.0,0,6,2,0.75,2,75,68.8
+1533,Diego Alvarez,154,Growth,High,Medium,9.1,0.0,0,5,0,0.88,1,82,66.1
+1534,Jordan Reyes,154,Growth,High,Medium,9.1,0.17,1,4,14,0.76,0,90,98.9
+1535,Marcus Feld,154,Growth,High,Medium,9.1,0.0,0,7,1,0.8,1,82,69.4
+1536,Sam Liu,154,Growth,High,Medium,9.1,0.0,0,4,1,0.83,1,82,66.4
+1537,Elena Rostova,154,Growth,High,Medium,9.1,0.0,0,6,1,0.8,1,100,70.9
+1538,Sarah Jenkins,154,Growth,High,Medium,9.1,0.0,0,8,0,0.94,1,90,68.2
+1539,David Vance,154,Growth,High,Medium,9.1,0.0,0,5,3,0.9,0,75,71.0
+1540,Emily Chen,154,Growth,High,Medium,9.1,0.0,0,3,3,0.81,2,95,62.0
+1541,Alex Morgan,155,Platform,Medium,Low,3.9,0.0,0,8,5,0.79,3,100,65.9
+1542,Priya Kapoor,155,Platform,Medium,Low,3.9,0.0,0,6,1,0.95,1,75,68.2
+1543,Diego Alvarez,155,Platform,Medium,Low,3.9,0.0,0,5,1,0.79,3,82,57.4
+1544,Jordan Reyes,155,Platform,Medium,Low,3.9,0.0,0,4,3,0.97,1,90,66.1
+1545,Marcus Feld,155,Platform,Medium,Low,3.9,0.12,1,7,4,0.93,1,82,94.8
+1546,Sam Liu,155,Platform,Medium,Low,3.9,0.0,0,4,1,0.83,0,82,67.6
+1547,Elena Rostova,155,Platform,Medium,Low,3.9,0.0,0,6,5,0.93,1,100,74.9
+1548,Sarah Jenkins,155,Platform,Medium,Low,3.9,0.14,1,8,18,0.8,0,90,99.0
+1549,David Vance,155,Platform,Medium,Low,3.9,0.0,0,5,3,0.93,0,75,73.0
+1550,Emily Chen,155,Platform,Medium,Low,3.9,0.0,0,3,5,0.92,2,95,64.7
+1551,Alex Morgan,156,Research,High,Medium,11.6,0.0,0,8,3,0.87,1,100,72.4
+1552,Priya Kapoor,156,Research,High,Medium,11.6,0.0,1,6,18,0.91,3,75,90.6
+1553,Diego Alvarez,156,Research,High,Medium,11.6,0.0,0,5,3,0.81,3,82,56.9
+1554,Jordan Reyes,156,Research,High,Medium,11.6,0.0,0,4,5,0.76,1,90,63.9
+1555,Marcus Feld,156,Research,High,Medium,11.6,0.0,0,7,1,0.85,1,82,68.2
+1556,Sam Liu,156,Research,High,Medium,11.6,0.0,0,4,3,0.88,2,82,63.4
+1557,Elena Rostova,156,Research,High,Medium,11.6,0.0,0,6,2,0.88,1,100,69.8
+1558,Sarah Jenkins,156,Research,High,Medium,11.6,0.0,0,8,4,0.83,0,90,75.1
+1559,David Vance,156,Research,High,Medium,11.6,0.0,0,5,3,0.87,2,75,61.4
+1560,Emily Chen,156,Research,High,Medium,11.6,0.0,0,3,3,0.83,3,95,58.1
+1561,Alex Morgan,157,Research,Medium,High,7.4,0.0,0,8,2,0.81,0,100,76.7
+1562,Priya Kapoor,157,Research,Medium,High,7.4,0.14,1,6,5,0.83,0,75,97.0
+1563,Diego Alvarez,157,Research,Medium,High,7.4,0.0,0,5,2,0.94,0,82,73.0
+1564,Jordan Reyes,157,Research,Medium,High,7.4,0.0,0,4,0,0.78,2,90,55.8
+1565,Marcus Feld,157,Research,Medium,High,7.4,0.0,0,7,0,0.88,2,82,66.0
+1566,Sam Liu,157,Research,Medium,High,7.4,0.0,0,4,2,0.92,2,82,64.0
+1567,Elena Rostova,157,Research,Medium,High,7.4,0.0,0,6,1,0.91,1,100,72.9
+1568,Sarah Jenkins,157,Research,Medium,High,7.4,0.0,0,8,5,0.87,2,90,69.7
+1569,David Vance,157,Research,Medium,High,7.4,0.0,0,5,0,0.93,2,75,64.1
+1570,Emily Chen,157,Research,Medium,High,7.4,0.0,0,3,3,0.97,0,95,67.3
+1571,Alex Morgan,158,Ops,Medium,Medium,6.5,0.0,0,8,3,0.9,1,100,74.5
+1572,Priya Kapoor,158,Ops,Medium,Medium,6.5,0.0,0,6,5,0.92,3,75,61.4
+1573,Diego Alvarez,158,Ops,Medium,Medium,6.5,0.0,0,5,1,0.87,3,82,58.4
+1574,Jordan Reyes,158,Ops,Medium,Medium,6.5,0.0,0,4,0,0.82,1,90,62.5
+1575,Marcus Feld,158,Ops,Medium,Medium,6.5,0.0,0,7,3,0.93,3,82,63.9
+1576,Sam Liu,158,Ops,Medium,Medium,6.5,0.0,0,4,4,0.76,1,82,67.8
+1577,Elena Rostova,158,Ops,Medium,Medium,6.5,0.0,1,6,7,0.82,0,100,92.8
+1578,Sarah Jenkins,158,Ops,Medium,Medium,6.5,0.0,0,8,2,0.83,3,90,63.8
+1579,David Vance,158,Ops,Medium,Medium,6.5,0.0,0,5,3,0.91,3,75,60.1
+1580,Emily Chen,158,Ops,Medium,Medium,6.5,0.0,0,3,2,0.82,0,95,65.4
+1581,Alex Morgan,159,Growth,Medium,Medium,6.1,0.0,0,8,4,0.93,1,100,77.1
+1582,Priya Kapoor,159,Growth,Medium,Medium,6.1,0.29,0,6,2,0.88,3,75,68.9
+1583,Diego Alvarez,159,Growth,Medium,Medium,6.1,0.0,0,5,3,0.8,3,82,60.9
+1584,Jordan Reyes,159,Growth,Medium,Medium,6.1,0.17,1,4,18,0.77,3,90,88.5
+1585,Marcus Feld,159,Growth,Medium,Medium,6.1,0.0,0,7,5,0.96,0,82,78.1
+1586,Sam Liu,159,Growth,Medium,Medium,6.1,0.0,0,4,1,0.76,3,82,58.8
+1587,Elena Rostova,159,Growth,Medium,Medium,6.1,0.0,0,6,0,0.79,0,100,73.6
+1588,Sarah Jenkins,159,Growth,Medium,Medium,6.1,0.0,0,8,1,0.8,0,90,74.0
+1589,David Vance,159,Growth,Medium,Medium,6.1,0.0,0,5,3,0.76,0,75,72.2
+1590,Emily Chen,159,Growth,Medium,Medium,6.1,0.0,0,3,3,0.84,0,95,72.6
+1591,Alex Morgan,160,Ops,Medium,High,3.6,0.0,0,8,1,0.87,3,100,64.1
+1592,Priya Kapoor,160,Ops,Medium,High,3.6,0.0,0,6,1,0.78,1,75,65.1
+1593,Diego Alvarez,160,Ops,Medium,High,3.6,0.0,0,5,2,0.85,3,82,60.5
+1594,Jordan Reyes,160,Ops,Medium,High,3.6,0.0,0,4,2,0.89,3,90,60.6
+1595,Marcus Feld,160,Ops,Medium,High,3.6,0.12,0,7,2,0.8,1,82,68.0
+1596,Sam Liu,160,Ops,Medium,High,3.6,0.0,0,4,4,0.94,2,82,64.7
+1597,Elena Rostova,160,Ops,Medium,High,3.6,0.17,1,6,18,0.86,0,100,99.0
+1598,Sarah Jenkins,160,Ops,Medium,High,3.6,0.0,0,8,3,0.83,2,90,66.7
+1599,David Vance,160,Ops,Medium,High,3.6,0.0,0,5,3,0.89,1,75,66.6
+1600,Emily Chen,160,Ops,Medium,High,3.6,0.0,0,3,4,0.92,3,95,59.1
+1601,Alex Morgan,161,Platform,High,Medium,11.7,0.0,0,8,3,0.96,1,100,73.8
+1602,Priya Kapoor,161,Platform,High,Medium,11.7,0.0,0,6,5,0.97,1,75,70.1
+1603,Diego Alvarez,161,Platform,High,Medium,11.7,0.0,0,5,1,0.81,2,82,61.8
+1604,Jordan Reyes,161,Platform,High,Medium,11.7,0.0,0,4,5,0.92,1,90,67.6
+1605,Marcus Feld,161,Platform,High,Medium,11.7,0.12,1,7,18,0.84,0,82,99.0
+1606,Sam Liu,161,Platform,High,Medium,11.7,0.0,0,4,0,0.87,2,82,60.8
+1607,Elena Rostova,161,Platform,High,Medium,11.7,0.0,0,6,3,0.85,2,100,66.2
+1608,Sarah Jenkins,161,Platform,High,Medium,11.7,0.14,1,8,3,0.77,3,90,86.4
+1609,David Vance,161,Platform,High,Medium,11.7,0.0,0,5,3,0.83,3,75,60.3
+1610,Emily Chen,161,Platform,High,Medium,11.7,0.0,0,3,0,0.81,1,95,61.8
+1611,Alex Morgan,162,Research,Low,Medium,2.4,0.0,0,8,2,0.9,3,100,64.3
+1612,Priya Kapoor,162,Research,Low,Medium,2.4,0.14,1,6,20,0.9,3,75,92.0
+1613,Diego Alvarez,162,Research,Low,Medium,2.4,0.0,0,5,1,0.86,2,82,63.4
+1614,Jordan Reyes,162,Research,Low,Medium,2.4,0.0,0,4,0,0.89,1,90,64.4
+1615,Marcus Feld,162,Research,Low,Medium,2.4,0.0,0,7,2,0.78,3,82,62.9
+1616,Sam Liu,162,Research,Low,Medium,2.4,0.0,0,4,0,0.91,1,82,67.8
+1617,Elena Rostova,162,Research,Low,Medium,2.4,0.0,0,6,3,0.83,1,100,68.9
+1618,Sarah Jenkins,162,Research,Low,Medium,2.4,0.0,0,8,4,0.8,0,90,72.4
+1619,David Vance,162,Research,Low,Medium,2.4,0.0,0,5,5,0.94,0,75,71.8
+1620,Emily Chen,162,Research,Low,Medium,2.4,0.0,0,3,0,0.89,0,95,69.2
+1621,Alex Morgan,163,Growth,Medium,High,3.9,0.0,0,8,3,0.93,1,100,72.8
+1622,Priya Kapoor,163,Growth,Medium,High,3.9,0.0,0,6,0,0.75,0,75,71.3
+1623,Diego Alvarez,163,Growth,Medium,High,3.9,0.14,0,5,0,0.83,1,82,67.7
+1624,Jordan Reyes,163,Growth,Medium,High,3.9,0.17,1,4,6,0.93,1,90,90.6
+1625,Marcus Feld,163,Growth,Medium,High,3.9,0.0,0,7,5,0.79,3,82,59.3
+1626,Sam Liu,163,Growth,Medium,High,3.9,0.0,0,4,2,0.88,1,82,65.6
+1627,Elena Rostova,163,Growth,Medium,High,3.9,0.0,0,6,4,0.8,3,100,62.9
+1628,Sarah Jenkins,163,Growth,Medium,High,3.9,0.0,0,8,1,0.77,2,90,66.3
+1629,David Vance,163,Growth,Medium,High,3.9,0.0,0,5,1,0.75,2,75,62.6
+1630,Emily Chen,163,Growth,Medium,High,3.9,0.0,0,3,1,0.77,2,95,59.6
+1631,Alex Morgan,164,Ops,Medium,Medium,5.7,0.0,0,8,5,0.89,0,100,79.7
+1632,Priya Kapoor,164,Ops,Medium,Medium,5.7,0.0,0,6,2,0.93,3,75,61.6
+1633,Diego Alvarez,164,Ops,Medium,Medium,5.7,0.0,0,5,0,0.91,1,82,66.7
+1634,Jordan Reyes,164,Ops,Medium,Medium,5.7,0.0,0,4,2,0.98,3,90,60.2
+1635,Marcus Feld,164,Ops,Medium,Medium,5.7,0.0,0,7,5,0.96,1,82,71.3
+1636,Sam Liu,164,Ops,Medium,Medium,5.7,0.0,0,4,5,0.82,3,82,61.3
+1637,Elena Rostova,164,Ops,Medium,Medium,5.7,0.17,1,6,5,0.83,3,100,83.2
+1638,Sarah Jenkins,164,Ops,Medium,Medium,5.7,0.0,0,8,1,0.87,0,90,77.6
+1639,David Vance,164,Ops,Medium,Medium,5.7,0.0,0,5,1,0.75,0,75,68.1
+1640,Emily Chen,164,Ops,Medium,Medium,5.7,0.0,0,3,1,0.89,0,95,71.7
+1641,Alex Morgan,165,Design System,Low,High,2.3,0.0,0,8,1,0.84,2,100,68.5
+1642,Priya Kapoor,165,Design System,Low,High,2.3,0.0,0,6,5,0.76,3,75,62.7
+1643,Diego Alvarez,165,Design System,Low,High,2.3,0.0,1,5,13,0.78,2,82,85.8
+1644,Jordan Reyes,165,Design System,Low,High,2.3,0.0,0,4,4,0.93,3,90,57.1
+1645,Marcus Feld,165,Design System,Low,High,2.3,0.0,0,7,5,0.94,0,82,76.9
+1646,Sam Liu,165,Design System,Low,High,2.3,0.0,0,4,2,0.81,0,82,72.4
+1647,Elena Rostova,165,Design System,Low,High,2.3,0.0,0,6,5,0.98,1,100,70.8
+1648,Sarah Jenkins,165,Design System,Low,High,2.3,0.0,0,8,2,0.79,0,90,74.2
+1649,David Vance,165,Design System,Low,High,2.3,0.0,0,5,0,0.95,0,75,71.4
+1650,Emily Chen,165,Design System,Low,High,2.3,0.0,0,3,1,0.97,1,95,65.3
+1651,Alex Morgan,166,Design System,Low,Medium,1.0,0.0,0,8,0,0.79,1,100,71.0
+1652,Priya Kapoor,166,Design System,Low,Medium,1.0,0.0,0,6,5,0.86,1,75,70.7
+1653,Diego Alvarez,166,Design System,Low,Medium,1.0,0.14,1,5,9,0.81,1,82,91.0
+1654,Jordan Reyes,166,Design System,Low,Medium,1.0,0.0,0,4,4,0.85,1,90,66.0
+1655,Marcus Feld,166,Design System,Low,Medium,1.0,0.0,0,7,2,0.95,3,82,67.8
+1656,Sam Liu,166,Design System,Low,Medium,1.0,0.0,0,4,3,0.84,3,82,60.6
+1657,Elena Rostova,166,Design System,Low,Medium,1.0,0.0,0,6,3,0.85,3,100,62.2
+1658,Sarah Jenkins,166,Design System,Low,Medium,1.0,0.0,0,8,3,0.75,3,90,59.8
+1659,David Vance,166,Design System,Low,Medium,1.0,0.0,0,5,3,0.95,2,75,63.3
+1660,Emily Chen,166,Design System,Low,Medium,1.0,0.0,0,3,5,0.79,3,95,57.0
+1661,Alex Morgan,167,Platform,High,High,7.2,0.0,0,8,3,0.82,2,100,66.8
+1662,Priya Kapoor,167,Platform,High,High,7.2,0.0,0,6,0,0.83,3,75,61.0
+1663,Diego Alvarez,167,Platform,High,High,7.2,0.0,0,5,1,0.79,1,82,70.0
+1664,Jordan Reyes,167,Platform,High,High,7.2,0.0,0,4,5,0.92,3,90,60.3
+1665,Marcus Feld,167,Platform,High,High,7.2,0.0,1,7,15,0.96,3,82,91.6
+1666,Sam Liu,167,Platform,High,High,7.2,0.0,0,4,3,0.82,0,82,69.4
+1667,Elena Rostova,167,Platform,High,High,7.2,0.0,0,6,3,0.95,0,100,73.1
+1668,Sarah Jenkins,167,Platform,High,High,7.2,0.0,1,8,9,0.93,2,90,94.0
+1669,David Vance,167,Platform,High,High,7.2,0.0,0,5,5,0.83,3,75,58.8
+1670,Emily Chen,167,Platform,High,High,7.2,0.0,0,3,0,0.9,3,95,54.8
+1671,Alex Morgan,168,Growth,Medium,Low,3.8,0.0,0,8,5,0.81,3,100,69.2
+1672,Priya Kapoor,168,Growth,Medium,Low,3.8,0.0,0,6,5,0.91,0,75,75.1
+1673,Diego Alvarez,168,Growth,Medium,Low,3.8,0.0,0,5,5,0.9,1,82,68.9
+1674,Jordan Reyes,168,Growth,Medium,Low,3.8,0.17,1,4,7,0.81,1,90,92.8
+1675,Marcus Feld,168,Growth,Medium,Low,3.8,0.0,0,7,0,0.78,0,82,69.7
+1676,Sam Liu,168,Growth,Medium,Low,3.8,0.0,0,4,3,0.91,0,82,67.2
+1677,Elena Rostova,168,Growth,Medium,Low,3.8,0.0,0,6,4,0.96,3,100,64.7
+1678,Sarah Jenkins,168,Growth,Medium,Low,3.8,0.0,0,8,5,0.82,3,90,67.0
+1679,David Vance,168,Growth,Medium,Low,3.8,0.0,0,5,4,0.82,3,75,59.5
+1680,Emily Chen,168,Growth,Medium,Low,3.8,0.0,0,3,0,0.78,2,95,54.5
+1681,Alex Morgan,169,Research,Low,Urgent,2.7,0.0,0,8,1,0.81,1,100,73.4
+1682,Priya Kapoor,169,Research,Low,Urgent,2.7,0.14,1,6,12,0.75,1,75,93.5
+1683,Diego Alvarez,169,Research,Low,Urgent,2.7,0.0,0,5,3,0.75,0,82,70.9
+1684,Jordan Reyes,169,Research,Low,Urgent,2.7,0.0,0,4,3,0.9,3,90,56.9
+1685,Marcus Feld,169,Research,Low,Urgent,2.7,0.0,0,7,1,0.79,1,82,68.6
+1686,Sam Liu,169,Research,Low,Urgent,2.7,0.0,0,4,1,0.87,0,82,68.0
+1687,Elena Rostova,169,Research,Low,Urgent,2.7,0.0,0,6,3,0.88,1,100,70.6
+1688,Sarah Jenkins,169,Research,Low,Urgent,2.7,0.0,0,8,1,0.94,1,90,73.0
+1689,David Vance,169,Research,Low,Urgent,2.7,0.0,0,5,2,0.98,3,75,55.9
+1690,Emily Chen,169,Research,Low,Urgent,2.7,0.0,0,3,0,0.95,1,95,66.4
+1691,Alex Morgan,170,Design System,Low,Low,3.4,0.0,0,8,0,0.82,3,100,63.7
+1692,Priya Kapoor,170,Design System,Low,Low,3.4,0.0,0,6,0,0.88,3,75,60.1
+1693,Diego Alvarez,170,Design System,Low,Low,3.4,0.14,1,5,18,0.9,0,82,99.0
+1694,Jordan Reyes,170,Design System,Low,Low,3.4,0.0,0,4,0,0.9,0,90,69.6
+1695,Marcus Feld,170,Design System,Low,Low,3.4,0.0,0,7,0,0.8,0,82,70.9
+1696,Sam Liu,170,Design System,Low,Low,3.4,0.0,0,4,2,0.96,3,82,60.4
+1697,Elena Rostova,170,Design System,Low,Low,3.4,0.17,0,6,2,0.89,2,100,65.5
+1698,Sarah Jenkins,170,Design System,Low,Low,3.4,0.0,0,8,2,0.94,2,90,71.9
+1699,David Vance,170,Design System,Low,Low,3.4,0.0,0,5,5,0.84,0,75,76.2
+1700,Emily Chen,170,Design System,Low,Low,3.4,0.0,0,3,0,0.75,3,95,54.1
+1701,Alex Morgan,171,Ops,High,Urgent,14.4,0.0,0,8,5,0.94,1,100,75.9
+1702,Priya Kapoor,171,Ops,High,Urgent,14.4,0.0,0,6,4,0.81,1,75,69.0
+1703,Diego Alvarez,171,Ops,High,Urgent,14.4,0.0,0,5,2,0.85,3,82,56.2
+1704,Jordan Reyes,171,Ops,High,Urgent,14.4,0.0,0,4,0,0.98,2,90,62.0
+1705,Marcus Feld,171,Ops,High,Urgent,14.4,0.0,0,7,0,0.9,0,82,76.8
+1706,Sam Liu,171,Ops,High,Urgent,14.4,0.0,0,4,5,0.85,3,82,58.5
+1707,Elena Rostova,171,Ops,High,Urgent,14.4,0.0,1,6,15,0.92,0,100,98.0
+1708,Sarah Jenkins,171,Ops,High,Urgent,14.4,0.0,0,8,3,0.98,0,90,81.7
+1709,David Vance,171,Ops,High,Urgent,14.4,0.0,0,5,5,0.84,1,75,67.2
+1710,Emily Chen,171,Ops,High,Urgent,14.4,0.0,0,3,4,0.93,0,95,66.6
+1711,Alex Morgan,172,Ops,High,High,13.8,0.0,0,8,1,0.86,0,100,75.2
+1712,Priya Kapoor,172,Ops,High,High,13.8,0.0,0,6,4,0.98,3,75,65.4
+1713,Diego Alvarez,172,Ops,High,High,13.8,0.0,0,5,1,0.96,0,82,69.2
+1714,Jordan Reyes,172,Ops,High,High,13.8,0.0,0,4,1,0.8,0,90,69.3
+1715,Marcus Feld,172,Ops,High,High,13.8,0.0,0,7,0,0.85,0,82,75.6
+1716,Sam Liu,172,Ops,High,High,13.8,0.0,0,4,3,0.93,1,82,70.8
+1717,Elena Rostova,172,Ops,High,High,13.8,0.17,1,6,11,0.9,0,100,98.7
+1718,Sarah Jenkins,172,Ops,High,High,13.8,0.0,0,8,5,0.92,0,90,74.3
+1719,David Vance,172,Ops,High,High,13.8,0.0,0,5,5,0.83,1,75,71.2
+1720,Emily Chen,172,Ops,High,High,13.8,0.0,0,3,4,0.76,2,95,59.4
+1721,Alex Morgan,173,Strategy,Medium,Medium,5.1,0.0,1,8,15,0.96,3,100,90.1
+1722,Priya Kapoor,173,Strategy,Medium,Medium,5.1,0.29,0,6,3,0.94,1,75,71.0
+1723,Diego Alvarez,173,Strategy,Medium,Medium,5.1,0.0,0,5,2,0.78,0,82,71.8
+1724,Jordan Reyes,173,Strategy,Medium,Medium,5.1,0.0,0,4,4,0.97,0,90,73.4
+1725,Marcus Feld,173,Strategy,Medium,Medium,5.1,0.0,0,7,4,0.83,2,82,69.4
+1726,Sam Liu,173,Strategy,Medium,Medium,5.1,0.0,0,4,0,0.82,1,82,63.6
+1727,Elena Rostova,173,Strategy,Medium,Medium,5.1,0.0,0,6,3,0.98,2,100,67.8
+1728,Sarah Jenkins,173,Strategy,Medium,Medium,5.1,0.0,0,8,1,0.87,1,90,68.2
+1729,David Vance,173,Strategy,Medium,Medium,5.1,0.0,0,5,0,0.84,3,75,56.2
+1730,Emily Chen,173,Strategy,Medium,Medium,5.1,0.0,0,3,2,0.94,3,95,61.0
+1731,Alex Morgan,174,Growth,Low,Medium,1.5,0.0,0,8,5,0.85,2,100,71.8
+1732,Priya Kapoor,174,Growth,Low,Medium,1.5,0.0,0,6,5,0.76,2,75,67.2
+1733,Diego Alvarez,174,Growth,Low,Medium,1.5,0.14,0,5,2,0.87,0,82,72.9
+1734,Jordan Reyes,174,Growth,Low,Medium,1.5,0.0,1,4,18,0.9,1,90,98.3
+1735,Marcus Feld,174,Growth,Low,Medium,1.5,0.0,0,7,3,0.82,3,82,65.7
+1736,Sam Liu,174,Growth,Low,Medium,1.5,0.0,0,4,1,0.94,1,82,67.3
+1737,Elena Rostova,174,Growth,Low,Medium,1.5,0.0,0,6,5,0.96,1,100,71.9
+1738,Sarah Jenkins,174,Growth,Low,Medium,1.5,0.0,0,8,1,0.95,3,90,63.9
+1739,David Vance,174,Growth,Low,Medium,1.5,0.0,0,5,2,0.98,1,75,70.6
+1740,Emily Chen,174,Growth,Low,Medium,1.5,0.0,0,3,2,0.85,3,95,56.6
+1741,Alex Morgan,175,Research,High,High,13.6,0.0,0,8,2,0.92,3,100,68.1
+1742,Priya Kapoor,175,Research,High,High,13.6,0.14,1,6,12,0.91,1,75,97.4
+1743,Diego Alvarez,175,Research,High,High,13.6,0.0,0,5,5,0.95,3,82,63.0
+1744,Jordan Reyes,175,Research,High,High,13.6,0.0,0,4,4,0.95,0,90,73.0
+1745,Marcus Feld,175,Research,High,High,13.6,0.0,0,7,5,0.82,1,82,69.4
+1746,Sam Liu,175,Research,High,High,13.6,0.0,0,4,3,0.82,1,82,64.8
+1747,Elena Rostova,175,Research,High,High,13.6,0.0,0,6,1,0.8,1,100,68.5
+1748,Sarah Jenkins,175,Research,High,High,13.6,0.0,0,8,5,0.95,0,90,78.2
+1749,David Vance,175,Research,High,High,13.6,0.0,0,5,5,0.93,1,75,65.0
+1750,Emily Chen,175,Research,High,High,13.6,0.0,0,3,5,0.94,0,95,75.1
+1751,Alex Morgan,176,Ops,Medium,Urgent,5.5,0.0,0,8,0,0.83,3,100,63.6
+1752,Priya Kapoor,176,Ops,Medium,Urgent,5.5,0.0,0,6,4,0.9,3,75,62.3
+1753,Diego Alvarez,176,Ops,Medium,Urgent,5.5,0.0,0,5,1,0.89,3,82,59.0
+1754,Jordan Reyes,176,Ops,Medium,Urgent,5.5,0.0,0,4,3,0.86,1,90,67.6
+1755,Marcus Feld,176,Ops,Medium,Urgent,5.5,0.12,0,7,5,0.92,0,82,78.9
+1756,Sam Liu,176,Ops,Medium,Urgent,5.5,0.0,0,4,5,0.84,3,82,55.1
+1757,Elena Rostova,176,Ops,Medium,Urgent,5.5,0.17,1,6,14,0.75,0,100,99.0
+1758,Sarah Jenkins,176,Ops,Medium,Urgent,5.5,0.0,0,8,5,0.96,1,90,75.8
+1759,David Vance,176,Ops,Medium,Urgent,5.5,0.0,0,5,0,0.88,3,75,57.6
+1760,Emily Chen,176,Ops,Medium,Urgent,5.5,0.0,0,3,4,0.79,3,95,60.4
+1761,Alex Morgan,177,Design System,Medium,High,5.1,0.0,0,8,5,0.91,2,100,69.8
+1762,Priya Kapoor,177,Design System,Medium,High,5.1,0.0,0,6,0,0.91,1,75,67.5
+1763,Diego Alvarez,177,Design System,Medium,High,5.1,0.0,1,5,15,0.94,0,82,95.6
+1764,Jordan Reyes,177,Design System,Medium,High,5.1,0.0,0,4,4,0.86,0,90,73.4
+1765,Marcus Feld,177,Design System,Medium,High,5.1,0.0,0,7,1,0.97,0,82,75.9
+1766,Sam Liu,177,Design System,Medium,High,5.1,0.0,0,4,1,0.75,3,82,58.6
+1767,Elena Rostova,177,Design System,Medium,High,5.1,0.0,0,6,2,0.78,1,100,66.2
+1768,Sarah Jenkins,177,Design System,Medium,High,5.1,0.0,0,8,0,0.88,0,90,74.0
+1769,David Vance,177,Design System,Medium,High,5.1,0.0,0,5,0,0.98,2,75,61.4
+1770,Emily Chen,177,Design System,Medium,High,5.1,0.0,0,3,3,0.97,0,95,72.3
+1771,Alex Morgan,178,Strategy,High,Low,12.2,0.17,1,8,10,0.82,2,100,93.5
+1772,Priya Kapoor,178,Strategy,High,Low,12.2,0.0,0,6,4,0.86,2,75,63.5
+1773,Diego Alvarez,178,Strategy,High,Low,12.2,0.0,0,5,4,0.96,2,82,63.3
+1774,Jordan Reyes,178,Strategy,High,Low,12.2,0.0,0,4,5,0.77,0,90,69.2
+1775,Marcus Feld,178,Strategy,High,Low,12.2,0.0,0,7,1,0.76,1,82,67.5
+1776,Sam Liu,178,Strategy,High,Low,12.2,0.0,0,4,1,0.89,1,82,69.1
+1777,Elena Rostova,178,Strategy,High,Low,12.2,0.0,0,6,4,0.83,1,100,70.0
+1778,Sarah Jenkins,178,Strategy,High,Low,12.2,0.0,0,8,4,0.81,3,90,62.5
+1779,David Vance,178,Strategy,High,Low,12.2,0.0,0,5,5,0.96,3,75,56.7
+1780,Emily Chen,178,Strategy,High,Low,12.2,0.0,0,3,5,0.85,1,95,67.6
+1781,Alex Morgan,179,Ops,Medium,Medium,5.5,0.0,0,8,4,0.8,2,100,72.1
+1782,Priya Kapoor,179,Ops,Medium,Medium,5.5,0.0,0,6,1,0.91,1,75,68.3
+1783,Diego Alvarez,179,Ops,Medium,Medium,5.5,0.0,0,5,3,0.94,2,82,66.6
+1784,Jordan Reyes,179,Ops,Medium,Medium,5.5,0.0,0,4,0,0.97,1,90,66.1
+1785,Marcus Feld,179,Ops,Medium,Medium,5.5,0.0,0,7,0,0.81,0,82,71.9
+1786,Sam Liu,179,Ops,Medium,Medium,5.5,0.0,0,4,2,0.9,2,82,60.2
+1787,Elena Rostova,179,Ops,Medium,Medium,5.5,0.0,1,6,13,0.93,1,100,96.8
+1788,Sarah Jenkins,179,Ops,Medium,Medium,5.5,0.0,0,8,0,0.77,1,90,69.2
+1789,David Vance,179,Ops,Medium,Medium,5.5,0.0,0,5,3,0.97,0,75,73.9
+1790,Emily Chen,179,Ops,Medium,Medium,5.5,0.0,0,3,2,0.89,3,95,60.0
+1791,Alex Morgan,180,Platform,Medium,Low,4.0,0.0,0,8,0,0.87,2,100,65.1
+1792,Priya Kapoor,180,Platform,Medium,Low,4.0,0.0,0,6,0,0.79,3,75,57.8
+1793,Diego Alvarez,180,Platform,Medium,Low,4.0,0.0,0,5,1,0.83,3,82,57.4
+1794,Jordan Reyes,180,Platform,Medium,Low,4.0,0.0,0,4,0,0.91,1,90,65.8
+1795,Marcus Feld,180,Platform,Medium,Low,4.0,0.12,1,7,7,0.78,2,82,92.8
+1796,Sam Liu,180,Platform,Medium,Low,4.0,0.0,0,4,2,0.91,1,82,67.2
+1797,Elena Rostova,180,Platform,Medium,Low,4.0,0.0,0,6,5,0.89,3,100,65.8
+1798,Sarah Jenkins,180,Platform,Medium,Low,4.0,0.14,1,8,17,0.87,2,90,99.0
+1799,David Vance,180,Platform,Medium,Low,4.0,0.0,0,5,3,0.87,1,75,66.1
+1800,Emily Chen,180,Platform,Medium,Low,4.0,0.0,0,3,2,0.84,2,95,64.4
+1801,Alex Morgan,181,Platform,Low,High,2.6,0.0,0,8,0,0.9,0,100,75.4
+1802,Priya Kapoor,181,Platform,Low,High,2.6,0.0,0,6,1,0.88,0,75,67.3
+1803,Diego Alvarez,181,Platform,Low,High,2.6,0.0,0,5,5,0.82,3,82,60.4
+1804,Jordan Reyes,181,Platform,Low,High,2.6,0.0,0,4,3,0.91,1,90,66.8
+1805,Marcus Feld,181,Platform,Low,High,2.6,0.12,1,7,18,0.86,0,82,99.0
+1806,Sam Liu,181,Platform,Low,High,2.6,0.0,0,4,5,0.75,3,82,59.6
+1807,Elena Rostova,181,Platform,Low,High,2.6,0.0,0,6,5,0.87,2,100,67.3
+1808,Sarah Jenkins,181,Platform,Low,High,2.6,0.14,1,8,19,0.91,0,90,99.0
+1809,David Vance,181,Platform,Low,High,2.6,0.0,0,5,4,0.85,1,75,65.9
+1810,Emily Chen,181,Platform,Low,High,2.6,0.0,0,3,4,0.96,1,95,63.2
+1811,Alex Morgan,182,Platform,Medium,Medium,7.1,0.0,0,8,0,0.83,1,100,66.4
+1812,Priya Kapoor,182,Platform,Medium,Medium,7.1,0.0,0,6,3,0.86,1,75,68.4
+1813,Diego Alvarez,182,Platform,Medium,Medium,7.1,0.14,0,5,2,0.97,2,82,67.7
+1814,Jordan Reyes,182,Platform,Medium,Medium,7.1,0.0,0,4,4,0.95,0,90,71.2
+1815,Marcus Feld,182,Platform,Medium,Medium,7.1,0.0,1,7,12,0.82,2,82,90.8
+1816,Sam Liu,182,Platform,Medium,Medium,7.1,0.0,0,4,5,0.88,1,82,67.5
+1817,Elena Rostova,182,Platform,Medium,Medium,7.1,0.0,0,6,2,0.96,0,100,78.5
+1818,Sarah Jenkins,182,Platform,Medium,Medium,7.1,0.0,1,8,18,0.76,0,90,99.0
+1819,David Vance,182,Platform,Medium,Medium,7.1,0.0,0,5,4,0.86,2,75,63.7
+1820,Emily Chen,182,Platform,Medium,Medium,7.1,0.0,0,3,5,0.79,2,95,61.8
+1821,Alex Morgan,183,Research,Low,Low,1.9,0.0,0,8,0,0.77,3,100,63.5
+1822,Priya Kapoor,183,Research,Low,Low,1.9,0.0,1,6,7,0.84,3,75,85.0
+1823,Diego Alvarez,183,Research,Low,Low,1.9,0.0,0,5,0,0.79,2,82,61.8
+1824,Jordan Reyes,183,Research,Low,Low,1.9,0.0,0,4,2,0.83,1,90,67.8
+1825,Marcus Feld,183,Research,Low,Low,1.9,0.0,0,7,4,0.94,0,82,78.9
+1826,Sam Liu,183,Research,Low,Low,1.9,0.0,0,4,3,0.79,2,82,61.3
+1827,Elena Rostova,183,Research,Low,Low,1.9,0.0,0,6,5,0.85,2,100,69.3
+1828,Sarah Jenkins,183,Research,Low,Low,1.9,0.0,0,8,0,0.79,0,90,72.3
+1829,David Vance,183,Research,Low,Low,1.9,0.0,0,5,1,0.84,2,75,63.1
+1830,Emily Chen,183,Research,Low,Low,1.9,0.0,0,3,1,0.97,2,95,60.8
+1831,Alex Morgan,184,Ops,Low,High,3.9,0.0,0,8,0,0.85,3,100,64.5
+1832,Priya Kapoor,184,Ops,Low,High,3.9,0.0,0,6,2,0.92,3,75,57.9
+1833,Diego Alvarez,184,Ops,Low,High,3.9,0.0,0,5,4,0.92,3,82,64.2
+1834,Jordan Reyes,184,Ops,Low,High,3.9,0.0,0,4,0,0.78,2,90,64.0
+1835,Marcus Feld,184,Ops,Low,High,3.9,0.0,0,7,4,0.75,1,82,73.7
+1836,Sam Liu,184,Ops,Low,High,3.9,0.0,0,4,3,0.97,0,82,72.5
+1837,Elena Rostova,184,Ops,Low,High,3.9,0.0,1,6,16,0.86,2,100,89.2
+1838,Sarah Jenkins,184,Ops,Low,High,3.9,0.0,0,8,1,0.89,1,90,72.2
+1839,David Vance,184,Ops,Low,High,3.9,0.0,0,5,1,0.81,0,75,74.1
+1840,Emily Chen,184,Ops,Low,High,3.9,0.0,0,3,1,0.9,3,95,51.9
+1841,Alex Morgan,185,Research,Low,High,2.7,0.0,0,8,1,0.86,0,100,75.4
+1842,Priya Kapoor,185,Research,Low,High,2.7,0.14,1,6,8,0.79,1,75,90.5
+1843,Diego Alvarez,185,Research,Low,High,2.7,0.0,0,5,1,0.78,3,82,63.8
+1844,Jordan Reyes,185,Research,Low,High,2.7,0.0,0,4,1,0.85,1,90,67.0
+1845,Marcus Feld,185,Research,Low,High,2.7,0.0,0,7,0,0.95,3,82,60.7
+1846,Sam Liu,185,Research,Low,High,2.7,0.0,0,4,5,0.98,1,82,69.3
+1847,Elena Rostova,185,Research,Low,High,2.7,0.0,0,6,2,0.85,0,100,70.6
+1848,Sarah Jenkins,185,Research,Low,High,2.7,0.0,0,8,2,0.78,2,90,67.1
+1849,David Vance,185,Research,Low,High,2.7,0.0,0,5,2,0.97,3,75,60.0
+1850,Emily Chen,185,Research,Low,High,2.7,0.0,0,3,1,0.76,0,95,71.6
+1851,Alex Morgan,186,Growth,Low,High,1.1,0.0,0,8,5,0.92,1,100,74.3
+1852,Priya Kapoor,186,Growth,Low,High,1.1,0.0,0,6,4,0.77,1,75,70.0
+1853,Diego Alvarez,186,Growth,Low,High,1.1,0.14,0,5,2,0.97,2,82,66.0
+1854,Jordan Reyes,186,Growth,Low,High,1.1,0.0,1,4,3,0.91,1,90,87.9
+1855,Marcus Feld,186,Growth,Low,High,1.1,0.0,0,7,2,0.83,2,82,65.8
+1856,Sam Liu,186,Growth,Low,High,1.1,0.0,0,4,4,0.84,2,82,59.8
+1857,Elena Rostova,186,Growth,Low,High,1.1,0.0,0,6,1,0.88,0,100,74.1
+1858,Sarah Jenkins,186,Growth,Low,High,1.1,0.0,0,8,5,0.89,0,90,77.2
+1859,David Vance,186,Growth,Low,High,1.1,0.0,0,5,4,0.97,1,75,69.7
+1860,Emily Chen,186,Growth,Low,High,1.1,0.0,0,3,0,0.77,2,95,61.0
+1861,Alex Morgan,187,Platform,Medium,High,8.0,0.0,0,8,2,0.92,1,100,72.1
+1862,Priya Kapoor,187,Platform,Medium,High,8.0,0.0,0,6,1,0.79,2,75,62.9
+1863,Diego Alvarez,187,Platform,Medium,High,8.0,0.0,0,5,4,0.97,2,82,62.3
+1864,Jordan Reyes,187,Platform,Medium,High,8.0,0.0,0,4,3,0.77,3,90,58.7
+1865,Marcus Feld,187,Platform,Medium,High,8.0,0.0,1,7,19,0.96,0,82,99.0
+1866,Sam Liu,187,Platform,Medium,High,8.0,0.0,0,4,1,0.82,0,82,70.2
+1867,Elena Rostova,187,Platform,Medium,High,8.0,0.0,0,6,5,0.79,3,100,59.9
+1868,Sarah Jenkins,187,Platform,Medium,High,8.0,0.0,1,8,19,0.97,1,90,99.0
+1869,David Vance,187,Platform,Medium,High,8.0,0.0,0,5,3,0.92,3,75,58.1
+1870,Emily Chen,187,Platform,Medium,High,8.0,0.0,0,3,4,0.81,1,95,64.6
+1871,Alex Morgan,188,Strategy,High,High,12.6,0.0,1,8,3,0.79,1,100,92.2
+1872,Priya Kapoor,188,Strategy,High,High,12.6,0.29,0,6,4,0.85,2,75,69.4
+1873,Diego Alvarez,188,Strategy,High,High,12.6,0.0,0,5,2,0.95,2,82,63.4
+1874,Jordan Reyes,188,Strategy,High,High,12.6,0.0,0,4,1,0.8,1,90,62.6
+1875,Marcus Feld,188,Strategy,High,High,12.6,0.0,0,7,2,0.76,1,82,70.7
+1876,Sam Liu,188,Strategy,High,High,12.6,0.0,0,4,1,0.81,0,82,68.1
+1877,Elena Rostova,188,Strategy,High,High,12.6,0.0,0,6,5,0.98,1,100,72.2
+1878,Sarah Jenkins,188,Strategy,High,High,12.6,0.0,0,8,2,0.9,2,90,68.5
+1879,David Vance,188,Strategy,High,High,12.6,0.0,0,5,2,0.77,2,75,61.6
+1880,Emily Chen,188,Strategy,High,High,12.6,0.0,0,3,4,0.82,0,95,67.4
+1881,Alex Morgan,189,Ops,Medium,Low,7.1,0.0,0,8,5,0.94,2,100,71.9
+1882,Priya Kapoor,189,Ops,Medium,Low,7.1,0.0,0,6,1,0.81,0,75,76.4
+1883,Diego Alvarez,189,Ops,Medium,Low,7.1,0.0,0,5,4,0.9,0,82,72.1
+1884,Jordan Reyes,189,Ops,Medium,Low,7.1,0.0,0,4,5,0.81,1,90,64.1
+1885,Marcus Feld,189,Ops,Medium,Low,7.1,0.0,0,7,3,0.8,2,82,66.9
+1886,Sam Liu,189,Ops,Medium,Low,7.1,0.0,0,4,3,0.79,1,82,68.2
+1887,Elena Rostova,189,Ops,Medium,Low,7.1,0.0,1,6,16,0.83,3,100,89.4
+1888,Sarah Jenkins,189,Ops,Medium,Low,7.1,0.0,0,8,1,0.94,1,90,73.1
+1889,David Vance,189,Ops,Medium,Low,7.1,0.0,0,5,1,0.88,1,75,66.3
+1890,Emily Chen,189,Ops,Medium,Low,7.1,0.0,0,3,1,0.95,3,95,56.9
+1891,Alex Morgan,190,Design System,High,High,8.3,0.0,0,8,5,0.89,0,100,79.7
+1892,Priya Kapoor,190,Design System,High,High,8.3,0.0,0,6,3,0.96,3,75,63.5
+1893,Diego Alvarez,190,Design System,High,High,8.3,0.14,1,5,6,0.92,1,82,91.4
+1894,Jordan Reyes,190,Design System,High,High,8.3,0.0,0,4,4,0.77,3,90,54.6
+1895,Marcus Feld,190,Design System,High,High,8.3,0.0,0,7,0,0.78,0,82,72.6
+1896,Sam Liu,190,Design System,High,High,8.3,0.0,0,4,0,0.78,0,82,65.0
+1897,Elena Rostova,190,Design System,High,High,8.3,0.17,0,6,2,0.78,0,100,75.4
+1898,Sarah Jenkins,190,Design System,High,High,8.3,0.0,0,8,0,0.87,2,90,66.9
+1899,David Vance,190,Design System,High,High,8.3,0.0,0,5,5,0.77,1,75,64.9
+1900,Emily Chen,190,Design System,High,High,8.3,0.0,0,3,3,0.94,2,95,62.5
+1901,Alex Morgan,191,Growth,High,High,9.7,0.0,0,8,2,0.86,1,100,75.5
+1902,Priya Kapoor,191,Growth,High,High,9.7,0.0,0,6,5,0.88,0,75,75.1
+1903,Diego Alvarez,191,Growth,High,High,9.7,0.14,0,5,0,0.77,2,82,66.8
+1904,Jordan Reyes,191,Growth,High,High,9.7,0.17,1,4,16,0.78,1,90,97.3
+1905,Marcus Feld,191,Growth,High,High,9.7,0.0,0,7,0,0.8,3,82,62.4
+1906,Sam Liu,191,Growth,High,High,9.7,0.0,0,4,1,0.96,3,82,60.5
+1907,Elena Rostova,191,Growth,High,High,9.7,0.0,0,6,5,0.95,0,100,69.9
+1908,Sarah Jenkins,191,Growth,High,High,9.7,0.0,0,8,1,0.77,2,90,67.0
+1909,David Vance,191,Growth,High,High,9.7,0.0,0,5,2,0.77,2,75,65.3
+1910,Emily Chen,191,Growth,High,High,9.7,0.0,0,3,0,0.96,1,95,67.9
+1911,Alex Morgan,192,Design System,High,Medium,14.2,0.0,0,8,1,0.85,2,100,65.6
+1912,Priya Kapoor,192,Design System,High,Medium,14.2,0.0,0,6,1,0.96,2,75,63.1
+1913,Diego Alvarez,192,Design System,High,Medium,14.2,0.14,1,5,12,0.83,0,82,97.7
+1914,Jordan Reyes,192,Design System,High,Medium,14.2,0.0,0,4,2,0.96,0,90,73.4
+1915,Marcus Feld,192,Design System,High,Medium,14.2,0.0,0,7,0,0.95,1,82,70.3
+1916,Sam Liu,192,Design System,High,Medium,14.2,0.0,0,4,1,0.84,3,82,55.9
+1917,Elena Rostova,192,Design System,High,Medium,14.2,0.17,0,6,0,0.78,3,100,63.9
+1918,Sarah Jenkins,192,Design System,High,Medium,14.2,0.0,0,8,0,0.82,1,90,70.3
+1919,David Vance,192,Design System,High,Medium,14.2,0.0,0,5,1,0.93,2,75,62.2
+1920,Emily Chen,192,Design System,High,Medium,14.2,0.0,0,3,5,0.97,2,95,65.4
+1921,Alex Morgan,193,Ops,Low,Medium,3.8,0.0,0,8,1,0.93,1,100,70.9
+1922,Priya Kapoor,193,Ops,Low,Medium,3.8,0.0,0,6,4,0.87,1,75,71.1
+1923,Diego Alvarez,193,Ops,Low,Medium,3.8,0.0,0,5,3,0.77,3,82,55.4
+1924,Jordan Reyes,193,Ops,Low,Medium,3.8,0.0,0,4,5,0.8,0,90,70.4
+1925,Marcus Feld,193,Ops,Low,Medium,3.8,0.0,0,7,1,0.83,1,82,69.8
+1926,Sam Liu,193,Ops,Low,Medium,3.8,0.0,0,4,4,0.86,1,82,66.7
+1927,Elena Rostova,193,Ops,Low,Medium,3.8,0.0,1,6,6,0.76,2,100,84.1
+1928,Sarah Jenkins,193,Ops,Low,Medium,3.8,0.0,0,8,1,0.82,1,90,74.2
+1929,David Vance,193,Ops,Low,Medium,3.8,0.0,0,5,4,0.97,3,75,61.1
+1930,Emily Chen,193,Ops,Low,Medium,3.8,0.0,0,3,0,0.92,0,95,72.2
+1931,Alex Morgan,194,Strategy,Low,Low,1.4,0.17,1,8,7,0.84,0,100,99.0
+1932,Priya Kapoor,194,Strategy,Low,Low,1.4,0.0,0,6,0,0.91,0,75,69.9
+1933,Diego Alvarez,194,Strategy,Low,Low,1.4,0.0,0,5,3,0.94,1,82,70.4
+1934,Jordan Reyes,194,Strategy,Low,Low,1.4,0.0,0,4,0,0.81,0,90,69.0
+1935,Marcus Feld,194,Strategy,Low,Low,1.4,0.0,0,7,4,0.94,3,82,64.7
+1936,Sam Liu,194,Strategy,Low,Low,1.4,0.0,0,4,5,0.78,2,82,63.4
+1937,Elena Rostova,194,Strategy,Low,Low,1.4,0.0,0,6,3,0.84,2,100,63.2
+1938,Sarah Jenkins,194,Strategy,Low,Low,1.4,0.0,0,8,0,0.82,1,90,71.7
+1939,David Vance,194,Strategy,Low,Low,1.4,0.0,0,5,0,0.95,0,75,69.8
+1940,Emily Chen,194,Strategy,Low,Low,1.4,0.0,0,3,1,0.75,3,95,54.5
+1941,Alex Morgan,195,Design System,High,Low,15.3,0.0,0,8,5,0.97,3,100,63.7
+1942,Priya Kapoor,195,Design System,High,Low,15.3,0.14,0,6,4,0.87,1,75,70.3
+1943,Diego Alvarez,195,Design System,High,Low,15.3,0.14,1,5,16,0.96,2,82,95.7
+1944,Jordan Reyes,195,Design System,High,Low,15.3,0.17,0,4,1,0.92,3,90,60.3
+1945,Marcus Feld,195,Design System,High,Low,15.3,0.0,0,7,4,0.76,3,82,63.5
+1946,Sam Liu,195,Design System,High,Low,15.3,0.0,0,4,4,0.89,0,82,74.0
+1947,Elena Rostova,195,Design System,High,Low,15.3,0.0,0,6,5,0.86,2,100,65.9
+1948,Sarah Jenkins,195,Design System,High,Low,15.3,0.0,0,8,3,0.79,2,90,66.2
+1949,David Vance,195,Design System,High,Low,15.3,0.0,0,5,5,0.85,2,75,64.9
+1950,Emily Chen,195,Design System,High,Low,15.3,0.0,0,3,4,0.93,2,95,63.1
+1951,Alex Morgan,196,Platform,High,Medium,15.3,0.0,0,8,0,0.81,1,100,70.4
+1952,Priya Kapoor,196,Platform,High,Medium,15.3,0.0,0,6,4,0.75,2,75,64.1
+1953,Diego Alvarez,196,Platform,High,Medium,15.3,0.0,0,5,1,0.88,0,82,71.0
+1954,Jordan Reyes,196,Platform,High,Medium,15.3,0.0,0,4,4,0.88,3,90,60.1
+1955,Marcus Feld,196,Platform,High,Medium,15.3,0.0,1,7,4,0.76,0,82,94.4
+1956,Sam Liu,196,Platform,High,Medium,15.3,0.0,0,4,2,0.92,3,82,58.2
+1957,Elena Rostova,196,Platform,High,Medium,15.3,0.0,0,6,4,0.79,3,100,61.1
+1958,Sarah Jenkins,196,Platform,High,Medium,15.3,0.0,1,8,6,0.83,0,90,92.5
+1959,David Vance,196,Platform,High,Medium,15.3,0.0,0,5,4,0.94,1,75,72.2
+1960,Emily Chen,196,Platform,High,Medium,15.3,0.0,0,3,3,0.88,0,95,70.1
+1961,Alex Morgan,197,Research,High,Low,13.0,0.0,0,8,2,0.79,3,100,66.4
+1962,Priya Kapoor,197,Research,High,Low,13.0,0.0,1,6,10,0.95,1,75,94.6
+1963,Diego Alvarez,197,Research,High,Low,13.0,0.0,0,5,5,0.79,2,82,63.0
+1964,Jordan Reyes,197,Research,High,Low,13.0,0.0,0,4,2,0.83,3,90,58.1
+1965,Marcus Feld,197,Research,High,Low,13.0,0.0,0,7,0,0.95,3,82,62.6
+1966,Sam Liu,197,Research,High,Low,13.0,0.0,0,4,4,0.77,1,82,72.6
+1967,Elena Rostova,197,Research,High,Low,13.0,0.0,0,6,4,0.89,3,100,63.2
+1968,Sarah Jenkins,197,Research,High,Low,13.0,0.0,0,8,2,0.88,0,90,76.5
+1969,David Vance,197,Research,High,Low,13.0,0.0,0,5,3,0.77,2,75,63.3
+1970,Emily Chen,197,Research,High,Low,13.0,0.0,0,3,0,0.81,2,95,60.8
+1971,Alex Morgan,198,Design System,Low,Low,3.5,0.0,0,8,2,0.77,1,100,71.2
+1972,Priya Kapoor,198,Design System,Low,Low,3.5,0.0,0,6,3,0.98,3,75,59.9
+1973,Diego Alvarez,198,Design System,Low,Low,3.5,0.14,1,5,7,0.97,3,82,88.8
+1974,Jordan Reyes,198,Design System,Low,Low,3.5,0.0,0,4,3,0.84,1,90,67.4
+1975,Marcus Feld,198,Design System,Low,Low,3.5,0.0,0,7,3,0.83,2,82,64.3
+1976,Sam Liu,198,Design System,Low,Low,3.5,0.0,0,4,4,0.85,0,82,72.8
+1977,Elena Rostova,198,Design System,Low,Low,3.5,0.0,0,6,4,0.97,0,100,75.6
+1978,Sarah Jenkins,198,Design System,Low,Low,3.5,0.0,0,8,4,0.75,0,90,74.5
+1979,David Vance,198,Design System,Low,Low,3.5,0.0,0,5,2,0.84,3,75,59.5
+1980,Emily Chen,198,Design System,Low,Low,3.5,0.0,0,3,3,0.9,2,95,60.6
+1981,Alex Morgan,199,Ops,Low,Medium,1.1,0.0,0,8,3,0.86,3,100,66.1
+1982,Priya Kapoor,199,Ops,Low,Medium,1.1,0.0,0,6,0,0.96,3,75,61.1
+1983,Diego Alvarez,199,Ops,Low,Medium,1.1,0.0,0,5,3,0.8,2,82,64.8
+1984,Jordan Reyes,199,Ops,Low,Medium,1.1,0.0,0,4,4,0.86,3,90,59.8
+1985,Marcus Feld,199,Ops,Low,Medium,1.1,0.12,0,7,0,0.81,0,82,69.9
+1986,Sam Liu,199,Ops,Low,Medium,1.1,0.0,0,4,1,0.9,2,82,60.2
+1987,Elena Rostova,199,Ops,Low,Medium,1.1,0.17,1,6,4,0.98,3,100,89.7
+1988,Sarah Jenkins,199,Ops,Low,Medium,1.1,0.0,0,8,3,0.98,1,90,75.2
+1989,David Vance,199,Ops,Low,Medium,1.1,0.0,0,5,0,0.8,0,75,72.2
+1990,Emily Chen,199,Ops,Low,Medium,1.1,0.0,0,3,2,0.81,1,95,63.5
+1991,Alex Morgan,200,Design System,Low,Urgent,1.0,0.0,0,8,0,0.78,2,100,65.4
+1992,Priya Kapoor,200,Design System,Low,Urgent,1.0,0.14,0,6,5,0.85,3,75,64.8
+1993,Diego Alvarez,200,Design System,Low,Urgent,1.0,0.14,1,5,19,0.8,2,82,93.5
+1994,Jordan Reyes,200,Design System,Low,Urgent,1.0,0.17,0,4,3,0.83,2,90,65.4
+1995,Marcus Feld,200,Design System,Low,Urgent,1.0,0.0,0,7,1,0.8,3,82,58.6
+1996,Sam Liu,200,Design System,Low,Urgent,1.0,0.0,0,4,1,0.97,3,82,58.6
+1997,Elena Rostova,200,Design System,Low,Urgent,1.0,0.0,0,6,2,0.96,3,100,63.7
+1998,Sarah Jenkins,200,Design System,Low,Urgent,1.0,0.0,0,8,4,0.8,1,90,70.2
+1999,David Vance,200,Design System,Low,Urgent,1.0,0.0,0,5,2,0.9,2,75,67.5
+2000,Emily Chen,200,Design System,Low,Urgent,1.0,0.0,0,3,1,0.86,2,95,60.7
+2001,Alex Morgan,201,Ops,Low,Low,2.8,0.0,0,8,0,0.93,3,100,64.0
+2002,Priya Kapoor,201,Ops,Low,Low,2.8,0.0,0,6,3,0.97,1,75,73.1
+2003,Diego Alvarez,201,Ops,Low,Low,2.8,0.0,0,5,5,0.85,0,82,75.8
+2004,Jordan Reyes,201,Ops,Low,Low,2.8,0.0,0,4,1,0.85,1,90,66.3
+2005,Marcus Feld,201,Ops,Low,Low,2.8,0.12,0,7,4,0.84,2,82,69.2
+2006,Sam Liu,201,Ops,Low,Low,2.8,0.0,0,4,5,0.88,0,82,72.7
+2007,Elena Rostova,201,Ops,Low,Low,2.8,0.17,1,6,14,0.94,0,100,99.0
+2008,Sarah Jenkins,201,Ops,Low,Low,2.8,0.0,0,8,0,0.91,3,90,65.2
+2009,David Vance,201,Ops,Low,Low,2.8,0.0,0,5,3,0.84,2,75,64.1
+2010,Emily Chen,201,Ops,Low,Low,2.8,0.0,0,3,2,0.78,1,95,62.2
+2011,Alex Morgan,202,Research,Low,Medium,2.7,0.0,0,8,3,0.85,1,100,71.9
+2012,Priya Kapoor,202,Research,Low,Medium,2.7,0.14,1,6,16,0.84,3,75,88.9
+2013,Diego Alvarez,202,Research,Low,Medium,2.7,0.0,0,5,5,0.82,0,82,75.9
+2014,Jordan Reyes,202,Research,Low,Medium,2.7,0.0,0,4,0,0.77,0,90,68.1
+2015,Marcus Feld,202,Research,Low,Medium,2.7,0.0,0,7,4,0.96,0,82,72.9
+2016,Sam Liu,202,Research,Low,Medium,2.7,0.0,0,4,4,0.77,3,82,57.9
+2017,Elena Rostova,202,Research,Low,Medium,2.7,0.0,0,6,4,0.88,0,100,72.9
+2018,Sarah Jenkins,202,Research,Low,Medium,2.7,0.0,0,8,1,0.8,3,90,59.6
+2019,David Vance,202,Research,Low,Medium,2.7,0.0,0,5,4,0.84,1,75,70.7
+2020,Emily Chen,202,Research,Low,Medium,2.7,0.0,0,3,2,0.97,3,95,54.1
+2021,Alex Morgan,203,Design System,Low,Medium,3.2,0.0,0,8,3,0.96,3,100,68.0
+2022,Priya Kapoor,203,Design System,Low,Medium,3.2,0.0,0,6,1,0.87,2,75,64.0
+2023,Diego Alvarez,203,Design System,Low,Medium,3.2,0.0,1,5,11,0.82,3,82,83.2
+2024,Jordan Reyes,203,Design System,Low,Medium,3.2,0.0,0,4,3,0.76,0,90,69.4
+2025,Marcus Feld,203,Design System,Low,Medium,3.2,0.0,0,7,1,0.93,2,82,63.8
+2026,Sam Liu,203,Design System,Low,Medium,3.2,0.0,0,4,3,0.81,3,82,62.1
+2027,Elena Rostova,203,Design System,Low,Medium,3.2,0.0,0,6,1,0.89,3,100,63.1
+2028,Sarah Jenkins,203,Design System,Low,Medium,3.2,0.0,0,8,4,0.85,3,90,61.8
+2029,David Vance,203,Design System,Low,Medium,3.2,0.0,0,5,5,0.79,2,75,61.5
+2030,Emily Chen,203,Design System,Low,Medium,3.2,0.0,0,3,0,0.91,1,95,64.1
+2031,Alex Morgan,204,Growth,High,High,6.4,0.0,0,8,4,0.78,3,100,66.4
+2032,Priya Kapoor,204,Growth,High,High,6.4,0.29,0,6,2,0.94,1,75,71.1
+2033,Diego Alvarez,204,Growth,High,High,6.4,0.0,0,5,2,0.8,0,82,70.9
+2034,Jordan Reyes,204,Growth,High,High,6.4,0.17,1,4,7,0.76,0,90,94.1
+2035,Marcus Feld,204,Growth,High,High,6.4,0.0,0,7,4,0.84,1,82,73.8
+2036,Sam Liu,204,Growth,High,High,6.4,0.0,0,4,2,0.79,1,82,64.7
+2037,Elena Rostova,204,Growth,High,High,6.4,0.0,0,6,2,0.79,1,100,68.4
+2038,Sarah Jenkins,204,Growth,High,High,6.4,0.0,0,8,3,0.93,0,90,73.7
+2039,David Vance,204,Growth,High,High,6.4,0.0,0,5,2,0.77,1,75,64.0
+2040,Emily Chen,204,Growth,High,High,6.4,0.0,0,3,4,0.95,0,95,68.7
+2041,Alex Morgan,205,Ops,High,High,12.3,0.0,0,8,3,0.96,0,100,79.4
+2042,Priya Kapoor,205,Ops,High,High,12.3,0.0,0,6,1,0.77,3,75,60.0
+2043,Diego Alvarez,205,Ops,High,High,12.3,0.0,0,5,2,0.96,1,82,66.4
+2044,Jordan Reyes,205,Ops,High,High,12.3,0.0,0,4,0,0.85,3,90,58.5
+2045,Marcus Feld,205,Ops,High,High,12.3,0.0,0,7,5,0.77,3,82,61.6
+2046,Sam Liu,205,Ops,High,High,12.3,0.0,0,4,3,0.94,1,82,68.2
+2047,Elena Rostova,205,Ops,High,High,12.3,0.0,1,6,12,0.75,1,100,92.0
+2048,Sarah Jenkins,205,Ops,High,High,12.3,0.0,0,8,0,0.78,2,90,63.9
+2049,David Vance,205,Ops,High,High,12.3,0.0,0,5,2,0.86,0,75,72.6
+2050,Emily Chen,205,Ops,High,High,12.3,0.0,0,3,0,0.79,0,95,69.9
+2051,Alex Morgan,206,Design System,Low,Low,1.9,0.0,0,8,4,0.76,1,100,73.0
+2052,Priya Kapoor,206,Design System,Low,Low,1.9,0.14,0,6,1,0.76,1,75,70.9
+2053,Diego Alvarez,206,Design System,Low,Low,1.9,0.14,1,5,10,0.77,1,82,92.2
+2054,Jordan Reyes,206,Design System,Low,Low,1.9,0.17,0,4,0,0.83,2,90,65.6
+2055,Marcus Feld,206,Design System,Low,Low,1.9,0.0,0,7,3,0.92,3,82,58.8
+2056,Sam Liu,206,Design System,Low,Low,1.9,0.0,0,4,1,0.81,1,82,66.6
+2057,Elena Rostova,206,Design System,Low,Low,1.9,0.0,0,6,5,0.94,2,100,68.8
+2058,Sarah Jenkins,206,Design System,Low,Low,1.9,0.0,0,8,4,0.82,1,90,72.5
+2059,David Vance,206,Design System,Low,Low,1.9,0.0,0,5,5,0.86,3,75,57.4
+2060,Emily Chen,206,Design System,Low,Low,1.9,0.0,0,3,2,0.89,3,95,58.7
+2061,Alex Morgan,207,Platform,Medium,High,3.7,0.0,0,8,3,0.8,2,100,66.5
+2062,Priya Kapoor,207,Platform,Medium,High,3.7,0.0,0,6,0,0.85,0,75,73.3
+2063,Diego Alvarez,207,Platform,Medium,High,3.7,0.0,0,5,4,0.81,3,82,58.7
+2064,Jordan Reyes,207,Platform,Medium,High,3.7,0.0,0,4,5,0.97,2,90,68.3
+2065,Marcus Feld,207,Platform,Medium,High,3.7,0.12,1,7,15,0.76,1,82,98.3
+2066,Sam Liu,207,Platform,Medium,High,3.7,0.0,0,4,1,0.83,0,82,66.9
+2067,Elena Rostova,207,Platform,Medium,High,3.7,0.0,0,6,1,0.9,2,100,66.6
+2068,Sarah Jenkins,207,Platform,Medium,High,3.7,0.14,1,8,3,0.82,0,90,99.0
+2069,David Vance,207,Platform,Medium,High,3.7,0.0,0,5,5,0.83,3,75,58.4
+2070,Emily Chen,207,Platform,Medium,High,3.7,0.0,0,3,1,0.88,3,95,55.8
+2071,Alex Morgan,208,Strategy,Low,Medium,3.7,0.17,1,8,12,0.89,1,100,99.0
+2072,Priya Kapoor,208,Strategy,Low,Medium,3.7,0.0,0,6,4,0.97,0,75,75.4
+2073,Diego Alvarez,208,Strategy,Low,Medium,3.7,0.0,0,5,4,0.96,3,82,60.3
+2074,Jordan Reyes,208,Strategy,Low,Medium,3.7,0.0,0,4,2,0.8,0,90,67.6
+2075,Marcus Feld,208,Strategy,Low,Medium,3.7,0.0,0,7,3,0.86,2,82,65.8
+2076,Sam Liu,208,Strategy,Low,Medium,3.7,0.0,0,4,1,0.89,3,82,58.0
+2077,Elena Rostova,208,Strategy,Low,Medium,3.7,0.0,0,6,1,0.88,2,100,68.8
+2078,Sarah Jenkins,208,Strategy,Low,Medium,3.7,0.0,0,8,4,0.98,3,90,66.7
+2079,David Vance,208,Strategy,Low,Medium,3.7,0.0,0,5,2,0.78,3,75,60.5
+2080,Emily Chen,208,Strategy,Low,Medium,3.7,0.0,0,3,4,0.76,0,95,69.4
+2081,Alex Morgan,209,Design System,High,Medium,15.2,0.0,0,8,0,0.86,3,100,63.3
+2082,Priya Kapoor,209,Design System,High,Medium,15.2,0.0,0,6,2,0.84,2,75,62.6
+2083,Diego Alvarez,209,Design System,High,Medium,15.2,0.14,1,5,18,0.89,3,82,87.9
+2084,Jordan Reyes,209,Design System,High,Medium,15.2,0.0,0,4,3,0.95,0,90,77.0
+2085,Marcus Feld,209,Design System,High,Medium,15.2,0.0,0,7,2,0.97,0,82,75.9
+2086,Sam Liu,209,Design System,High,Medium,15.2,0.0,0,4,0,0.78,2,82,60.0
+2087,Elena Rostova,209,Design System,High,Medium,15.2,0.17,0,6,5,0.92,1,100,74.8
+2088,Sarah Jenkins,209,Design System,High,Medium,15.2,0.0,0,8,2,0.94,0,90,78.0
+2089,David Vance,209,Design System,High,Medium,15.2,0.0,0,5,5,0.95,2,75,65.7
+2090,Emily Chen,209,Design System,High,Medium,15.2,0.0,0,3,0,0.97,0,95,68.6
+2091,Alex Morgan,210,Research,Low,High,2.6,0.0,0,8,2,0.83,3,100,64.1
+2092,Priya Kapoor,210,Research,Low,High,2.6,0.14,1,6,7,0.88,0,75,98.4
+2093,Diego Alvarez,210,Research,Low,High,2.6,0.0,0,5,1,0.82,1,82,66.4
+2094,Jordan Reyes,210,Research,Low,High,2.6,0.0,0,4,3,0.9,0,90,66.8
+2095,Marcus Feld,210,Research,Low,High,2.6,0.0,0,7,4,0.87,3,82,60.4
+2096,Sam Liu,210,Research,Low,High,2.6,0.0,0,4,2,0.93,3,82,53.8
+2097,Elena Rostova,210,Research,Low,High,2.6,0.0,0,6,1,0.77,2,100,63.8
+2098,Sarah Jenkins,210,Research,Low,High,2.6,0.0,0,8,1,0.9,1,90,70.2
+2099,David Vance,210,Research,Low,High,2.6,0.0,0,5,5,0.77,3,75,59.8
+2100,Emily Chen,210,Research,Low,High,2.6,0.0,0,3,1,0.86,3,95,56.5
+2101,Alex Morgan,211,Platform,Medium,Medium,6.7,0.0,0,8,1,0.86,2,100,68.8
+2102,Priya Kapoor,211,Platform,Medium,Medium,6.7,0.0,0,6,4,0.87,2,75,68.0
+2103,Diego Alvarez,211,Platform,Medium,Medium,6.7,0.0,0,5,2,0.91,1,82,68.2
+2104,Jordan Reyes,211,Platform,Medium,Medium,6.7,0.0,0,4,1,0.8,2,90,60.2
+2105,Marcus Feld,211,Platform,Medium,Medium,6.7,0.12,1,7,15,0.97,1,82,99.0
+2106,Sam Liu,211,Platform,Medium,Medium,6.7,0.0,0,4,2,0.85,2,82,60.3
+2107,Elena Rostova,211,Platform,Medium,Medium,6.7,0.0,0,6,4,0.9,1,100,70.1
+2108,Sarah Jenkins,211,Platform,Medium,Medium,6.7,0.14,1,8,6,0.81,3,90,88.0
+2109,David Vance,211,Platform,Medium,Medium,6.7,0.0,0,5,1,0.81,3,75,56.7
+2110,Emily Chen,211,Platform,Medium,Medium,6.7,0.0,0,3,2,0.78,0,95,66.2
+2111,Alex Morgan,212,Design System,Medium,Urgent,4.7,0.0,0,8,2,0.85,1,100,70.8
+2112,Priya Kapoor,212,Design System,Medium,Urgent,4.7,0.14,0,6,2,0.76,2,75,66.8
+2113,Diego Alvarez,212,Design System,Medium,Urgent,4.7,0.14,1,5,14,0.77,3,82,86.2
+2114,Jordan Reyes,212,Design System,Medium,Urgent,4.7,0.17,0,4,2,0.79,1,90,65.8
+2115,Marcus Feld,212,Design System,Medium,Urgent,4.7,0.0,0,7,4,0.81,3,82,61.7
+2116,Sam Liu,212,Design System,Medium,Urgent,4.7,0.0,0,4,0,0.9,0,82,69.0
+2117,Elena Rostova,212,Design System,Medium,Urgent,4.7,0.0,0,6,1,0.78,0,100,71.0
+2118,Sarah Jenkins,212,Design System,Medium,Urgent,4.7,0.0,0,8,4,0.77,1,90,71.5
+2119,David Vance,212,Design System,Medium,Urgent,4.7,0.0,0,5,4,0.91,3,75,59.6
+2120,Emily Chen,212,Design System,Medium,Urgent,4.7,0.0,0,3,5,0.94,2,95,63.7
+2121,Alex Morgan,213,Strategy,Medium,Medium,7.8,0.17,1,8,18,0.8,1,100,99.0
+2122,Priya Kapoor,213,Strategy,Medium,Medium,7.8,0.0,0,6,4,0.82,0,75,74.3
+2123,Diego Alvarez,213,Strategy,Medium,Medium,7.8,0.0,0,5,0,0.79,3,82,57.2
+2124,Jordan Reyes,213,Strategy,Medium,Medium,7.8,0.0,0,4,5,0.8,2,90,59.1
+2125,Marcus Feld,213,Strategy,Medium,Medium,7.8,0.0,0,7,5,0.77,1,82,69.7
+2126,Sam Liu,213,Strategy,Medium,Medium,7.8,0.0,0,4,0,0.9,3,82,59.0
+2127,Elena Rostova,213,Strategy,Medium,Medium,7.8,0.0,0,6,2,0.75,2,100,65.4
+2128,Sarah Jenkins,213,Strategy,Medium,Medium,7.8,0.0,0,8,0,0.89,3,90,62.6
+2129,David Vance,213,Strategy,Medium,Medium,7.8,0.0,0,5,4,0.75,1,75,66.2
+2130,Emily Chen,213,Strategy,Medium,Medium,7.8,0.0,0,3,0,0.88,2,95,60.2
+2131,Alex Morgan,214,Design System,Low,High,2.1,0.0,0,8,1,0.87,1,100,72.3
+2132,Priya Kapoor,214,Design System,Low,High,2.1,0.14,0,6,0,0.82,2,75,61.6
+2133,Diego Alvarez,214,Design System,Low,High,2.1,0.14,1,5,17,0.86,2,82,94.4
+2134,Jordan Reyes,214,Design System,Low,High,2.1,0.17,0,4,3,0.81,3,90,60.5
+2135,Marcus Feld,214,Design System,Low,High,2.1,0.0,0,7,0,0.94,2,82,65.0
+2136,Sam Liu,214,Design System,Low,High,2.1,0.0,0,4,5,0.95,3,82,56.0
+2137,Elena Rostova,214,Design System,Low,High,2.1,0.0,0,6,0,0.81,0,100,73.3
+2138,Sarah Jenkins,214,Design System,Low,High,2.1,0.0,0,8,1,0.9,1,90,73.6
+2139,David Vance,214,Design System,Low,High,2.1,0.0,0,5,2,0.86,1,75,64.1
+2140,Emily Chen,214,Design System,Low,High,2.1,0.0,0,3,3,0.83,0,95,67.6
+2141,Alex Morgan,215,Ops,Medium,High,5.5,0.0,0,8,1,0.96,3,100,61.8
+2142,Priya Kapoor,215,Ops,Medium,High,5.5,0.0,0,6,5,0.91,3,75,58.4
+2143,Diego Alvarez,215,Ops,Medium,High,5.5,0.0,0,5,4,0.79,2,82,65.0
+2144,Jordan Reyes,215,Ops,Medium,High,5.5,0.0,0,4,3,0.97,2,90,62.4
+2145,Marcus Feld,215,Ops,Medium,High,5.5,0.0,0,7,2,0.79,2,82,66.0
+2146,Sam Liu,215,Ops,Medium,High,5.5,0.0,0,4,3,0.88,2,82,61.5
+2147,Elena Rostova,215,Ops,Medium,High,5.5,0.17,1,6,12,0.78,0,100,97.3
+2148,Sarah Jenkins,215,Ops,Medium,High,5.5,0.0,0,8,3,0.91,2,90,69.1
+2149,David Vance,215,Ops,Medium,High,5.5,0.0,0,5,4,0.88,1,75,67.5
+2150,Emily Chen,215,Ops,Medium,High,5.5,0.0,0,3,2,0.75,0,95,69.3
+2151,Alex Morgan,216,Platform,Medium,Medium,6.8,0.0,0,8,1,0.82,0,100,77.3
+2152,Priya Kapoor,216,Platform,Medium,Medium,6.8,0.0,0,6,3,0.83,0,75,73.1
+2153,Diego Alvarez,216,Platform,Medium,Medium,6.8,0.14,0,5,0,0.81,2,82,66.4
+2154,Jordan Reyes,216,Platform,Medium,Medium,6.8,0.0,0,4,4,0.9,1,90,65.1
+2155,Marcus Feld,216,Platform,Medium,Medium,6.8,0.0,1,7,5,0.91,1,82,93.5
+2156,Sam Liu,216,Platform,Medium,Medium,6.8,0.0,0,4,4,0.96,2,82,63.7
+2157,Elena Rostova,216,Platform,Medium,Medium,6.8,0.0,0,6,1,0.76,2,100,64.1
+2158,Sarah Jenkins,216,Platform,Medium,Medium,6.8,0.0,1,8,15,0.85,0,90,99.0
+2159,David Vance,216,Platform,Medium,Medium,6.8,0.0,0,5,2,0.96,2,75,64.8
+2160,Emily Chen,216,Platform,Medium,Medium,6.8,0.0,0,3,2,0.94,1,95,67.5
+2161,Alex Morgan,217,Design System,High,Low,13.0,0.0,0,8,5,0.93,2,100,72.5
+2162,Priya Kapoor,217,Design System,High,Low,13.0,0.0,0,6,2,0.82,2,75,65.9
+2163,Diego Alvarez,217,Design System,High,Low,13.0,0.14,1,5,17,0.88,3,82,89.8
+2164,Jordan Reyes,217,Design System,High,Low,13.0,0.0,0,4,0,0.78,3,90,52.6
+2165,Marcus Feld,217,Design System,High,Low,13.0,0.0,0,7,5,0.82,2,82,65.2
+2166,Sam Liu,217,Design System,High,Low,13.0,0.0,0,4,3,0.97,3,82,59.7
+2167,Elena Rostova,217,Design System,High,Low,13.0,0.0,0,6,0,0.96,0,100,75.6
+2168,Sarah Jenkins,217,Design System,High,Low,13.0,0.0,0,8,1,0.89,2,90,67.3
+2169,David Vance,217,Design System,High,Low,13.0,0.0,0,5,1,0.88,2,75,64.3
+2170,Emily Chen,217,Design System,High,Low,13.0,0.0,0,3,4,0.95,0,95,72.5
+2171,Alex Morgan,218,Research,Low,Low,1.5,0.0,0,8,3,0.78,0,100,73.0
+2172,Priya Kapoor,218,Research,Low,Low,1.5,0.14,1,6,19,0.86,0,75,99.0
+2173,Diego Alvarez,218,Research,Low,Low,1.5,0.0,0,5,0,0.76,0,82,68.7
+2174,Jordan Reyes,218,Research,Low,Low,1.5,0.0,0,4,2,0.88,2,90,63.1
+2175,Marcus Feld,218,Research,Low,Low,1.5,0.0,0,7,0,0.78,0,82,71.7
+2176,Sam Liu,218,Research,Low,Low,1.5,0.0,0,4,4,0.92,3,82,57.0
+2177,Elena Rostova,218,Research,Low,Low,1.5,0.0,0,6,1,0.8,1,100,68.0
+2178,Sarah Jenkins,218,Research,Low,Low,1.5,0.0,0,8,0,0.94,1,90,73.5
+2179,David Vance,218,Research,Low,Low,1.5,0.0,0,5,0,0.77,1,75,64.1
+2180,Emily Chen,218,Research,Low,Low,1.5,0.0,0,3,0,0.81,0,95,66.7
+2181,Alex Morgan,219,Research,High,High,12.7,0.0,0,8,3,0.76,3,100,60.6
+2182,Priya Kapoor,219,Research,High,High,12.7,0.14,1,6,12,0.84,1,75,98.2
+2183,Diego Alvarez,219,Research,High,High,12.7,0.0,0,5,1,0.94,2,82,64.8
+2184,Jordan Reyes,219,Research,High,High,12.7,0.0,0,4,5,0.89,3,90,57.2
+2185,Marcus Feld,219,Research,High,High,12.7,0.0,0,7,1,0.9,1,82,72.2
+2186,Sam Liu,219,Research,High,High,12.7,0.0,0,4,1,0.79,1,82,67.1
+2187,Elena Rostova,219,Research,High,High,12.7,0.0,0,6,3,0.86,2,100,63.6
+2188,Sarah Jenkins,219,Research,High,High,12.7,0.0,0,8,3,0.83,2,90,63.9
+2189,David Vance,219,Research,High,High,12.7,0.0,0,5,3,0.84,0,75,67.6
+2190,Emily Chen,219,Research,High,High,12.7,0.0,0,3,1,0.76,3,95,56.2
+2191,Alex Morgan,220,Platform,Medium,Urgent,7.1,0.0,0,8,0,0.88,0,100,75.3
+2192,Priya Kapoor,220,Platform,Medium,Urgent,7.1,0.0,0,6,5,0.96,3,75,62.6
+2193,Diego Alvarez,220,Platform,Medium,Urgent,7.1,0.0,0,5,0,0.96,2,82,65.4
+2194,Jordan Reyes,220,Platform,Medium,Urgent,7.1,0.0,0,4,5,0.86,0,90,71.1
+2195,Marcus Feld,220,Platform,Medium,Urgent,7.1,0.12,1,7,8,0.83,1,82,93.0
+2196,Sam Liu,220,Platform,Medium,Urgent,7.1,0.0,0,4,3,0.87,1,82,68.8
+2197,Elena Rostova,220,Platform,Medium,Urgent,7.1,0.0,0,6,5,0.78,2,100,62.5
+2198,Sarah Jenkins,220,Platform,Medium,Urgent,7.1,0.14,1,8,7,0.81,2,90,93.2
+2199,David Vance,220,Platform,Medium,Urgent,7.1,0.0,0,5,3,0.77,3,75,56.8
+2200,Emily Chen,220,Platform,Medium,Urgent,7.1,0.0,0,3,5,0.79,2,95,63.2
+2201,Alex Morgan,221,Ops,Low,Low,3.4,0.0,0,8,1,0.91,2,100,65.4
+2202,Priya Kapoor,221,Ops,Low,Low,3.4,0.0,0,6,0,0.76,1,75,64.4
+2203,Diego Alvarez,221,Ops,Low,Low,3.4,0.0,0,5,1,0.77,0,82,66.8
+2204,Jordan Reyes,221,Ops,Low,Low,3.4,0.0,0,4,2,0.92,1,90,66.7
+2205,Marcus Feld,221,Ops,Low,Low,3.4,0.0,0,7,0,0.96,1,82,69.9
+2206,Sam Liu,221,Ops,Low,Low,3.4,0.0,0,4,3,0.96,0,82,69.2
+2207,Elena Rostova,221,Ops,Low,Low,3.4,0.0,1,6,11,0.78,0,100,95.5
+2208,Sarah Jenkins,221,Ops,Low,Low,3.4,0.0,0,8,5,0.94,1,90,75.1
+2209,David Vance,221,Ops,Low,Low,3.4,0.0,0,5,2,0.77,3,75,53.6
+2210,Emily Chen,221,Ops,Low,Low,3.4,0.0,0,3,4,0.88,1,95,70.2
+2211,Alex Morgan,222,Platform,High,Medium,6.7,0.0,0,8,2,0.86,2,100,69.1
+2212,Priya Kapoor,222,Platform,High,Medium,6.7,0.0,0,6,3,0.94,1,75,72.9
+2213,Diego Alvarez,222,Platform,High,Medium,6.7,0.14,0,5,0,0.88,0,82,73.6
+2214,Jordan Reyes,222,Platform,High,Medium,6.7,0.0,0,4,0,0.83,3,90,60.3
+2215,Marcus Feld,222,Platform,High,Medium,6.7,0.0,1,7,20,0.95,2,82,97.4
+2216,Sam Liu,222,Platform,High,Medium,6.7,0.0,0,4,5,0.9,3,82,62.6
+2217,Elena Rostova,222,Platform,High,Medium,6.7,0.0,0,6,1,0.94,3,100,60.0
+2218,Sarah Jenkins,222,Platform,High,Medium,6.7,0.0,1,8,20,0.95,0,90,99.0
+2219,David Vance,222,Platform,High,Medium,6.7,0.0,0,5,3,0.85,3,75,61.1
+2220,Emily Chen,222,Platform,High,Medium,6.7,0.0,0,3,1,0.93,2,95,59.2
+2221,Alex Morgan,223,Design System,High,High,15.7,0.0,0,8,0,0.78,1,100,73.2
+2222,Priya Kapoor,223,Design System,High,High,15.7,0.0,0,6,0,0.8,2,75,63.5
+2223,Diego Alvarez,223,Design System,High,High,15.7,0.0,1,5,11,0.84,2,82,91.2
+2224,Jordan Reyes,223,Design System,High,High,15.7,0.0,0,4,2,0.77,1,90,66.9
+2225,Marcus Feld,223,Design System,High,High,15.7,0.0,0,7,4,0.96,2,82,67.6
+2226,Sam Liu,223,Design System,High,High,15.7,0.0,0,4,5,0.96,3,82,60.6
+2227,Elena Rostova,223,Design System,High,High,15.7,0.0,0,6,2,0.9,0,100,73.2
+2228,Sarah Jenkins,223,Design System,High,High,15.7,0.0,0,8,2,0.95,0,90,78.3
+2229,David Vance,223,Design System,High,High,15.7,0.0,0,5,1,0.8,2,75,64.4
+2230,Emily Chen,223,Design System,High,High,15.7,0.0,0,3,0,0.8,0,95,65.9
+2231,Alex Morgan,224,Research,Medium,Urgent,6.4,0.0,0,8,4,0.96,0,100,78.2
+2232,Priya Kapoor,224,Research,Medium,Urgent,6.4,0.0,1,6,16,0.89,0,75,99.0
+2233,Diego Alvarez,224,Research,Medium,Urgent,6.4,0.0,0,5,4,0.86,1,82,68.1
+2234,Jordan Reyes,224,Research,Medium,Urgent,6.4,0.0,0,4,0,0.86,1,90,65.7
+2235,Marcus Feld,224,Research,Medium,Urgent,6.4,0.0,0,7,5,0.83,3,82,62.1
+2236,Sam Liu,224,Research,Medium,Urgent,6.4,0.0,0,4,1,0.75,0,82,71.8
+2237,Elena Rostova,224,Research,Medium,Urgent,6.4,0.0,0,6,0,0.93,1,100,65.4
+2238,Sarah Jenkins,224,Research,Medium,Urgent,6.4,0.0,0,8,5,0.91,0,90,77.3
+2239,David Vance,224,Research,Medium,Urgent,6.4,0.0,0,5,4,0.86,3,75,60.2
+2240,Emily Chen,224,Research,Medium,Urgent,6.4,0.0,0,3,3,0.91,1,95,62.8
+2241,Alex Morgan,225,Growth,Medium,Urgent,5.8,0.0,0,8,0,0.85,2,100,66.4
+2242,Priya Kapoor,225,Growth,Medium,Urgent,5.8,0.0,0,6,0,0.8,0,75,72.2
+2243,Diego Alvarez,225,Growth,Medium,Urgent,5.8,0.14,0,5,4,0.75,3,82,61.2
+2244,Jordan Reyes,225,Growth,Medium,Urgent,5.8,0.0,1,4,20,0.88,0,90,95.1
+2245,Marcus Feld,225,Growth,Medium,Urgent,5.8,0.0,0,7,5,0.81,0,82,76.1
+2246,Sam Liu,225,Growth,Medium,Urgent,5.8,0.0,0,4,1,0.81,2,82,61.2
+2247,Elena Rostova,225,Growth,Medium,Urgent,5.8,0.0,0,6,2,0.89,1,100,71.0
+2248,Sarah Jenkins,225,Growth,Medium,Urgent,5.8,0.0,0,8,3,0.86,0,90,76.6
+2249,David Vance,225,Growth,Medium,Urgent,5.8,0.0,0,5,5,0.77,2,75,64.7
+2250,Emily Chen,225,Growth,Medium,Urgent,5.8,0.0,0,3,5,0.92,2,95,62.4
+2251,Alex Morgan,226,Research,High,Medium,8.5,0.0,0,8,1,0.85,2,100,71.2
+2252,Priya Kapoor,226,Research,High,Medium,8.5,0.14,1,6,12,0.95,1,75,95.1
+2253,Diego Alvarez,226,Research,High,Medium,8.5,0.0,0,5,4,0.96,2,82,64.4
+2254,Jordan Reyes,226,Research,High,Medium,8.5,0.0,0,4,0,0.83,3,90,54.6
+2255,Marcus Feld,226,Research,High,Medium,8.5,0.0,0,7,5,0.97,3,82,64.5
+2256,Sam Liu,226,Research,High,Medium,8.5,0.14,0,4,1,0.94,1,82,69.5
+2257,Elena Rostova,226,Research,High,Medium,8.5,0.0,0,6,2,0.92,1,100,72.5
+2258,Sarah Jenkins,226,Research,High,Medium,8.5,0.0,0,8,1,0.76,1,90,72.8
+2259,David Vance,226,Research,High,Medium,8.5,0.0,0,5,5,0.85,3,75,60.6
+2260,Emily Chen,226,Research,High,Medium,8.5,0.17,0,3,0,0.81,3,95,57.7
+2261,Alex Morgan,227,Research,Low,High,1.3,0.0,0,8,2,0.94,0,100,81.1
+2262,Priya Kapoor,227,Research,Low,High,1.3,0.0,1,6,15,0.86,3,75,88.3
+2263,Diego Alvarez,227,Research,Low,High,1.3,0.0,0,5,3,0.85,1,82,68.0
+2264,Jordan Reyes,227,Research,Low,High,1.3,0.0,0,4,3,0.87,2,90,63.9
+2265,Marcus Feld,227,Research,Low,High,1.3,0.0,0,7,0,0.87,2,82,69.4
+2266,Sam Liu,227,Research,Low,High,1.3,0.0,0,4,2,0.96,2,82,61.0
+2267,Elena Rostova,227,Research,Low,High,1.3,0.0,0,6,4,0.8,0,100,72.0
+2268,Sarah Jenkins,227,Research,Low,High,1.3,0.0,0,8,3,0.95,0,90,80.7
+2269,David Vance,227,Research,Low,High,1.3,0.0,0,5,0,0.88,2,75,65.0
+2270,Emily Chen,227,Research,Low,High,1.3,0.0,0,3,3,0.85,2,95,57.6
+2271,Alex Morgan,228,Ops,Low,High,3.5,0.0,0,8,1,0.97,3,100,65.1
+2272,Priya Kapoor,228,Ops,Low,High,3.5,0.0,0,6,1,0.96,2,75,60.3
+2273,Diego Alvarez,228,Ops,Low,High,3.5,0.0,0,5,5,0.97,0,82,77.2
+2274,Jordan Reyes,228,Ops,Low,High,3.5,0.0,0,4,2,0.83,3,90,57.8
+2275,Marcus Feld,228,Ops,Low,High,3.5,0.0,0,7,0,0.89,2,82,65.3
+2276,Sam Liu,228,Ops,Low,High,3.5,0.0,0,4,5,0.94,0,82,73.5
+2277,Elena Rostova,228,Ops,Low,High,3.5,0.0,1,6,6,0.82,2,100,89.2
+2278,Sarah Jenkins,228,Ops,Low,High,3.5,0.0,0,8,3,0.86,3,90,61.3
+2279,David Vance,228,Ops,Low,High,3.5,0.0,0,5,0,0.86,2,75,58.0
+2280,Emily Chen,228,Ops,Low,High,3.5,0.0,0,3,1,0.84,0,95,68.6
+2281,Alex Morgan,229,Ops,Low,Urgent,1.8,0.0,0,8,2,0.96,2,100,71.7
+2282,Priya Kapoor,229,Ops,Low,Urgent,1.8,0.0,0,6,2,0.93,2,75,64.4
+2283,Diego Alvarez,229,Ops,Low,Urgent,1.8,0.0,0,5,2,0.95,1,82,68.3
+2284,Jordan Reyes,229,Ops,Low,Urgent,1.8,0.0,0,4,4,0.9,1,90,68.7
+2285,Marcus Feld,229,Ops,Low,Urgent,1.8,0.0,0,7,0,0.9,1,82,68.0
+2286,Sam Liu,229,Ops,Low,Urgent,1.8,0.0,0,4,4,0.82,1,82,62.7
+2287,Elena Rostova,229,Ops,Low,Urgent,1.8,0.17,1,6,4,0.97,2,100,90.6
+2288,Sarah Jenkins,229,Ops,Low,Urgent,1.8,0.0,0,8,2,0.87,0,90,76.1
+2289,David Vance,229,Ops,Low,Urgent,1.8,0.0,0,5,4,0.8,0,75,73.2
+2290,Emily Chen,229,Ops,Low,Urgent,1.8,0.0,0,3,4,0.77,1,95,66.0
+2291,Alex Morgan,230,Ops,Medium,High,5.7,0.0,0,8,2,0.88,3,100,66.7
+2292,Priya Kapoor,230,Ops,Medium,High,5.7,0.0,0,6,2,0.78,2,75,64.5
+2293,Diego Alvarez,230,Ops,Medium,High,5.7,0.0,0,5,4,0.93,2,82,69.1
+2294,Jordan Reyes,230,Ops,Medium,High,5.7,0.0,0,4,2,0.86,2,90,61.4
+2295,Marcus Feld,230,Ops,Medium,High,5.7,0.0,0,7,4,0.76,2,82,70.6
+2296,Sam Liu,230,Ops,Medium,High,5.7,0.0,0,4,4,0.76,1,82,67.0
+2297,Elena Rostova,230,Ops,Medium,High,5.7,0.17,1,6,13,0.87,2,100,95.5
+2298,Sarah Jenkins,230,Ops,Medium,High,5.7,0.0,0,8,4,0.76,1,90,71.4
+2299,David Vance,230,Ops,Medium,High,5.7,0.0,0,5,3,0.93,0,75,76.9
+2300,Emily Chen,230,Ops,Medium,High,5.7,0.0,0,3,1,0.88,3,95,55.1
+2301,Alex Morgan,231,Research,Low,Low,2.3,0.0,0,8,4,0.92,0,100,75.9
+2302,Priya Kapoor,231,Research,Low,Low,2.3,0.14,1,6,19,0.85,2,75,93.1
+2303,Diego Alvarez,231,Research,Low,Low,2.3,0.0,0,5,1,0.94,2,82,65.0
+2304,Jordan Reyes,231,Research,Low,Low,2.3,0.0,0,4,2,0.8,2,90,60.6
+2305,Marcus Feld,231,Research,Low,Low,2.3,0.0,0,7,5,0.97,1,82,68.1
+2306,Sam Liu,231,Research,Low,Low,2.3,0.0,0,4,3,0.83,2,82,63.6
+2307,Elena Rostova,231,Research,Low,Low,2.3,0.0,0,6,4,0.87,2,100,65.1
+2308,Sarah Jenkins,231,Research,Low,Low,2.3,0.0,0,8,3,0.93,1,90,71.1
+2309,David Vance,231,Research,Low,Low,2.3,0.0,0,5,4,0.94,1,75,70.0
+2310,Emily Chen,231,Research,Low,Low,2.3,0.0,0,3,3,0.91,1,95,65.2
+2311,Alex Morgan,232,Ops,High,Medium,15.8,0.0,0,8,4,0.81,2,100,68.6
+2312,Priya Kapoor,232,Ops,High,Medium,15.8,0.0,0,6,3,0.85,1,75,69.6
+2313,Diego Alvarez,232,Ops,High,Medium,15.8,0.0,0,5,4,0.86,1,82,71.5
+2314,Jordan Reyes,232,Ops,High,Medium,15.8,0.0,0,4,0,0.79,3,90,54.0
+2315,Marcus Feld,232,Ops,High,Medium,15.8,0.0,0,7,2,0.93,3,82,62.9
+2316,Sam Liu,232,Ops,High,Medium,15.8,0.0,0,4,0,0.94,0,82,68.5
+2317,Elena Rostova,232,Ops,High,Medium,15.8,0.0,1,6,8,0.98,1,100,91.4
+2318,Sarah Jenkins,232,Ops,High,Medium,15.8,0.0,0,8,3,0.96,2,90,69.4
+2319,David Vance,232,Ops,High,Medium,15.8,0.0,0,5,1,0.84,1,75,65.9
+2320,Emily Chen,232,Ops,High,Medium,15.8,0.0,0,3,2,0.89,0,95,68.2
+2321,Alex Morgan,233,Growth,Medium,Low,4.1,0.0,0,8,5,0.76,2,100,73.3
+2322,Priya Kapoor,233,Growth,Medium,Low,4.1,0.0,0,6,5,0.85,3,75,60.4
+2323,Diego Alvarez,233,Growth,Medium,Low,4.1,0.14,0,5,2,0.92,1,82,69.6
+2324,Jordan Reyes,233,Growth,Medium,Low,4.1,0.17,1,4,19,0.77,0,90,97.0
+2325,Marcus Feld,233,Growth,Medium,Low,4.1,0.0,0,7,4,0.89,3,82,61.9
+2326,Sam Liu,233,Growth,Medium,Low,4.1,0.0,0,4,4,0.92,2,82,64.8
+2327,Elena Rostova,233,Growth,Medium,Low,4.1,0.0,0,6,0,0.8,3,100,58.6
+2328,Sarah Jenkins,233,Growth,Medium,Low,4.1,0.0,0,8,4,0.88,3,90,67.5
+2329,David Vance,233,Growth,Medium,Low,4.1,0.0,0,5,2,0.82,2,75,62.7
+2330,Emily Chen,233,Growth,Medium,Low,4.1,0.0,0,3,0,0.94,1,95,59.7
+2331,Alex Morgan,234,Strategy,High,Urgent,15.6,0.17,1,8,16,0.87,2,100,99.0
+2332,Priya Kapoor,234,Strategy,High,Urgent,15.6,0.0,0,6,0,0.82,3,75,59.9
+2333,Diego Alvarez,234,Strategy,High,Urgent,15.6,0.0,0,5,3,0.8,1,82,66.0
+2334,Jordan Reyes,234,Strategy,High,Urgent,15.6,0.0,0,4,4,0.92,1,90,72.0
+2335,Marcus Feld,234,Strategy,High,Urgent,15.6,0.0,0,7,5,0.81,0,82,76.2
+2336,Sam Liu,234,Strategy,High,Urgent,15.6,0.0,0,4,1,0.76,0,82,71.9
+2337,Elena Rostova,234,Strategy,High,Urgent,15.6,0.0,0,6,4,0.87,1,100,74.5
+2338,Sarah Jenkins,234,Strategy,High,Urgent,15.6,0.0,0,8,0,0.83,2,90,67.0
+2339,David Vance,234,Strategy,High,Urgent,15.6,0.0,0,5,4,0.85,3,75,56.0
+2340,Emily Chen,234,Strategy,High,Urgent,15.6,0.0,0,3,2,0.96,0,95,69.4
+2341,Alex Morgan,235,Growth,Low,Low,2.5,0.0,0,8,3,0.95,3,100,65.7
+2342,Priya Kapoor,235,Growth,Low,Low,2.5,0.0,0,6,2,0.92,0,75,76.9
+2343,Diego Alvarez,235,Growth,Low,Low,2.5,0.14,0,5,2,0.93,1,82,69.8
+2344,Jordan Reyes,235,Growth,Low,Low,2.5,0.17,1,4,19,0.83,3,90,87.0
+2345,Marcus Feld,235,Growth,Low,Low,2.5,0.0,0,7,5,0.92,0,82,75.8
+2346,Sam Liu,235,Growth,Low,Low,2.5,0.0,0,4,0,0.85,2,82,58.9
+2347,Elena Rostova,235,Growth,Low,Low,2.5,0.0,0,6,1,0.94,0,100,76.6
+2348,Sarah Jenkins,235,Growth,Low,Low,2.5,0.0,0,8,1,0.78,3,90,61.9
+2349,David Vance,235,Growth,Low,Low,2.5,0.0,0,5,1,0.9,2,75,60.5
+2350,Emily Chen,235,Growth,Low,Low,2.5,0.0,0,3,1,0.92,2,95,61.4
+2351,Alex Morgan,236,Design System,Medium,Low,3.7,0.0,0,8,1,0.8,0,100,79.3
+2352,Priya Kapoor,236,Design System,Medium,Low,3.7,0.0,0,6,5,0.8,3,75,60.1
+2353,Diego Alvarez,236,Design System,Medium,Low,3.7,0.14,1,5,5,0.86,1,82,90.7
+2354,Jordan Reyes,236,Design System,Medium,Low,3.7,0.0,0,4,5,0.81,3,90,58.6
+2355,Marcus Feld,236,Design System,Medium,Low,3.7,0.0,0,7,5,0.88,2,82,65.0
+2356,Sam Liu,236,Design System,Medium,Low,3.7,0.0,0,4,1,0.95,1,82,66.4
+2357,Elena Rostova,236,Design System,Medium,Low,3.7,0.0,0,6,2,0.9,3,100,62.6
+2358,Sarah Jenkins,236,Design System,Medium,Low,3.7,0.0,0,8,2,0.87,2,90,66.3
+2359,David Vance,236,Design System,Medium,Low,3.7,0.0,0,5,0,0.8,2,75,59.3
+2360,Emily Chen,236,Design System,Medium,Low,3.7,0.0,0,3,1,0.9,0,95,69.8
+2361,Alex Morgan,237,Platform,Medium,High,4.8,0.0,0,8,1,0.86,2,100,67.1
+2362,Priya Kapoor,237,Platform,Medium,High,4.8,0.0,0,6,3,0.91,3,75,59.8
+2363,Diego Alvarez,237,Platform,Medium,High,4.8,0.14,0,5,3,0.89,1,82,71.7
+2364,Jordan Reyes,237,Platform,Medium,High,4.8,0.0,0,4,1,0.95,3,90,58.8
+2365,Marcus Feld,237,Platform,Medium,High,4.8,0.0,1,7,4,0.88,2,82,87.3
+2366,Sam Liu,237,Platform,Medium,High,4.8,0.0,0,4,3,0.94,3,82,60.7
+2367,Elena Rostova,237,Platform,Medium,High,4.8,0.0,0,6,3,0.81,0,100,73.2
+2368,Sarah Jenkins,237,Platform,Medium,High,4.8,0.0,1,8,13,0.9,0,90,99.0
+2369,David Vance,237,Platform,Medium,High,4.8,0.0,0,5,2,0.85,1,75,65.7
+2370,Emily Chen,237,Platform,Medium,High,4.8,0.0,0,3,1,0.93,0,95,68.5
+2371,Alex Morgan,238,Growth,High,Medium,11.7,0.0,0,8,4,0.89,1,100,73.6
+2372,Priya Kapoor,238,Growth,High,Medium,11.7,0.0,0,6,5,0.75,3,75,60.5
+2373,Diego Alvarez,238,Growth,High,Medium,11.7,0.14,0,5,0,0.93,2,82,67.9
+2374,Jordan Reyes,238,Growth,High,Medium,11.7,0.17,1,4,20,0.76,0,90,98.8
+2375,Marcus Feld,238,Growth,High,Medium,11.7,0.0,0,7,4,0.8,1,82,74.4
+2376,Sam Liu,238,Growth,High,Medium,11.7,0.0,0,4,3,0.95,1,82,66.7
+2377,Elena Rostova,238,Growth,High,Medium,11.7,0.0,0,6,2,0.93,2,100,65.6
+2378,Sarah Jenkins,238,Growth,High,Medium,11.7,0.0,0,8,5,0.81,0,90,78.3
+2379,David Vance,238,Growth,High,Medium,11.7,0.0,0,5,0,0.94,0,75,67.1
+2380,Emily Chen,238,Growth,High,Medium,11.7,0.0,0,3,0,0.79,2,95,59.1
+2381,Alex Morgan,239,Growth,Medium,Low,6.9,0.0,0,8,0,0.8,1,100,74.3
+2382,Priya Kapoor,239,Growth,Medium,Low,6.9,0.0,0,6,3,0.9,1,75,70.0
+2383,Diego Alvarez,239,Growth,Medium,Low,6.9,0.14,0,5,5,0.95,0,82,77.8
+2384,Jordan Reyes,239,Growth,Medium,Low,6.9,0.17,1,4,16,0.75,1,90,95.6
+2385,Marcus Feld,239,Growth,Medium,Low,6.9,0.0,0,7,0,0.92,3,82,62.7
+2386,Sam Liu,239,Growth,Medium,Low,6.9,0.0,0,4,2,0.93,3,82,61.0
+2387,Elena Rostova,239,Growth,Medium,Low,6.9,0.0,0,6,4,0.92,2,100,67.0
+2388,Sarah Jenkins,239,Growth,Medium,Low,6.9,0.0,0,8,2,0.97,3,90,66.5
+2389,David Vance,239,Growth,Medium,Low,6.9,0.0,0,5,3,0.82,0,75,71.3
+2390,Emily Chen,239,Growth,Medium,Low,6.9,0.0,0,3,2,0.86,1,95,66.9
+2391,Alex Morgan,240,Research,Low,Urgent,3.4,0.0,0,8,3,0.75,3,100,63.3
+2392,Priya Kapoor,240,Research,Low,Urgent,3.4,0.0,1,6,20,0.91,3,75,85.0
+2393,Diego Alvarez,240,Research,Low,Urgent,3.4,0.0,0,5,1,0.88,0,82,69.7
+2394,Jordan Reyes,240,Research,Low,Urgent,3.4,0.0,0,4,2,0.86,0,90,71.0
+2395,Marcus Feld,240,Research,Low,Urgent,3.4,0.0,0,7,5,0.82,1,82,73.3
+2396,Sam Liu,240,Research,Low,Urgent,3.4,0.0,0,4,0,0.88,1,82,59.8
+2397,Elena Rostova,240,Research,Low,Urgent,3.4,0.0,0,6,3,0.89,0,100,76.1
+2398,Sarah Jenkins,240,Research,Low,Urgent,3.4,0.0,0,8,3,0.87,1,90,74.8
+2399,David Vance,240,Research,Low,Urgent,3.4,0.0,0,5,0,0.93,2,75,59.8
+2400,Emily Chen,240,Research,Low,Urgent,3.4,0.0,0,3,1,0.76,3,95,57.1
+2401,Alex Morgan,241,Platform,High,Low,11.0,0.0,0,8,0,0.81,1,100,71.2
+2402,Priya Kapoor,241,Platform,High,Low,11.0,0.0,0,6,4,0.86,1,75,65.8
+2403,Diego Alvarez,241,Platform,High,Low,11.0,0.0,0,5,2,0.86,3,82,55.3
+2404,Jordan Reyes,241,Platform,High,Low,11.0,0.0,0,4,5,0.77,0,90,70.3
+2405,Marcus Feld,241,Platform,High,Low,11.0,0.12,1,7,16,0.91,3,82,91.8
+2406,Sam Liu,241,Platform,High,Low,11.0,0.0,0,4,4,0.92,1,82,67.5
+2407,Elena Rostova,241,Platform,High,Low,11.0,0.0,0,6,1,0.85,0,100,75.0
+2408,Sarah Jenkins,241,Platform,High,Low,11.0,0.14,1,8,8,0.89,3,90,90.1
+2409,David Vance,241,Platform,High,Low,11.0,0.0,0,5,1,0.92,3,75,57.6
+2410,Emily Chen,241,Platform,High,Low,11.0,0.0,0,3,3,0.98,2,95,63.5
+2411,Alex Morgan,242,Platform,Medium,Low,5.0,0.0,0,8,4,0.82,2,100,68.1
+2412,Priya Kapoor,242,Platform,Medium,Low,5.0,0.0,0,6,2,0.87,1,75,68.0
+2413,Diego Alvarez,242,Platform,Medium,Low,5.0,0.14,0,5,4,0.97,2,82,65.9
+2414,Jordan Reyes,242,Platform,Medium,Low,5.0,0.0,0,4,3,0.8,2,90,61.8
+2415,Marcus Feld,242,Platform,Medium,Low,5.0,0.0,1,7,7,0.79,3,82,86.1
+2416,Sam Liu,242,Platform,Medium,Low,5.0,0.0,0,4,1,0.86,0,82,69.3
+2417,Elena Rostova,242,Platform,Medium,Low,5.0,0.0,0,6,2,0.91,1,100,69.2
+2418,Sarah Jenkins,242,Platform,Medium,Low,5.0,0.0,1,8,13,0.77,3,90,86.4
+2419,David Vance,242,Platform,Medium,Low,5.0,0.0,0,5,4,0.79,2,75,60.4
+2420,Emily Chen,242,Platform,Medium,Low,5.0,0.0,0,3,2,0.89,1,95,62.0
+2421,Alex Morgan,243,Ops,Low,Urgent,2.8,0.0,0,8,2,0.82,3,100,62.7
+2422,Priya Kapoor,243,Ops,Low,Urgent,2.8,0.0,0,6,4,0.93,2,75,65.2
+2423,Diego Alvarez,243,Ops,Low,Urgent,2.8,0.0,0,5,4,0.87,1,82,69.3
+2424,Jordan Reyes,243,Ops,Low,Urgent,2.8,0.0,0,4,5,0.8,1,90,67.5
+2425,Marcus Feld,243,Ops,Low,Urgent,2.8,0.0,0,7,2,0.88,1,82,71.2
+2426,Sam Liu,243,Ops,Low,Urgent,2.8,0.0,0,4,3,0.83,2,82,59.4
+2427,Elena Rostova,243,Ops,Low,Urgent,2.8,0.0,1,6,18,0.8,0,100,99.0
+2428,Sarah Jenkins,243,Ops,Low,Urgent,2.8,0.0,0,8,0,0.96,1,90,66.2
+2429,David Vance,243,Ops,Low,Urgent,2.8,0.0,0,5,1,0.79,0,75,67.8
+2430,Emily Chen,243,Ops,Low,Urgent,2.8,0.0,0,3,0,0.78,3,95,58.9
+2431,Alex Morgan,244,Design System,Medium,Low,7.9,0.0,0,8,3,0.9,2,100,68.4
+2432,Priya Kapoor,244,Design System,Medium,Low,7.9,0.0,0,6,1,0.88,3,75,63.2
+2433,Diego Alvarez,244,Design System,Medium,Low,7.9,0.14,1,5,15,0.91,2,82,91.4
+2434,Jordan Reyes,244,Design System,Medium,Low,7.9,0.0,0,4,4,0.77,1,90,68.4
+2435,Marcus Feld,244,Design System,Medium,Low,7.9,0.0,0,7,1,0.97,2,82,65.9
+2436,Sam Liu,244,Design System,Medium,Low,7.9,0.0,0,4,4,0.85,2,82,58.9
+2437,Elena Rostova,244,Design System,Medium,Low,7.9,0.0,0,6,5,0.78,3,100,61.6
+2438,Sarah Jenkins,244,Design System,Medium,Low,7.9,0.0,0,8,2,0.95,2,90,68.0
+2439,David Vance,244,Design System,Medium,Low,7.9,0.0,0,5,5,0.85,1,75,67.3
+2440,Emily Chen,244,Design System,Medium,Low,7.9,0.0,0,3,5,0.98,1,95,68.4
+2441,Alex Morgan,245,Ops,High,High,12.0,0.0,0,8,3,0.83,1,100,74.5
+2442,Priya Kapoor,245,Ops,High,High,12.0,0.0,0,6,0,0.96,2,75,64.4
+2443,Diego Alvarez,245,Ops,High,High,12.0,0.0,0,5,4,0.96,2,82,66.8
+2444,Jordan Reyes,245,Ops,High,High,12.0,0.0,0,4,3,0.84,2,90,62.7
+2445,Marcus Feld,245,Ops,High,High,12.0,0.0,0,7,2,0.89,0,82,77.5
+2446,Sam Liu,245,Ops,High,High,12.0,0.0,0,4,4,0.9,3,82,55.6
+2447,Elena Rostova,245,Ops,High,High,12.0,0.0,1,6,8,0.86,0,100,97.1
+2448,Sarah Jenkins,245,Ops,High,High,12.0,0.0,0,8,5,0.79,1,90,73.0
+2449,David Vance,245,Ops,High,High,12.0,0.0,0,5,1,0.77,0,75,72.1
+2450,Emily Chen,245,Ops,High,High,12.0,0.0,0,3,0,0.82,2,95,60.4
+2451,Alex Morgan,246,Ops,Low,Low,2.6,0.0,0,8,1,0.9,0,100,75.0
+2452,Priya Kapoor,246,Ops,Low,Low,2.6,0.0,0,6,2,0.96,1,75,71.9
+2453,Diego Alvarez,246,Ops,Low,Low,2.6,0.0,0,5,4,0.92,2,82,60.1
+2454,Jordan Reyes,246,Ops,Low,Low,2.6,0.0,0,4,3,0.85,0,90,70.0
+2455,Marcus Feld,246,Ops,Low,Low,2.6,0.12,0,7,0,0.79,1,82,70.3
+2456,Sam Liu,246,Ops,Low,Low,2.6,0.0,0,4,3,0.76,1,82,64.4
+2457,Elena Rostova,246,Ops,Low,Low,2.6,0.17,1,6,19,0.84,0,100,99.0
+2458,Sarah Jenkins,246,Ops,Low,Low,2.6,0.0,0,8,0,0.83,0,90,77.2
+2459,David Vance,246,Ops,Low,Low,2.6,0.0,0,5,4,0.96,0,75,73.5
+2460,Emily Chen,246,Ops,Low,Low,2.6,0.0,0,3,5,0.77,2,95,62.0
+2461,Alex Morgan,247,Research,Low,High,3.8,0.0,0,8,4,0.89,0,100,78.3
+2462,Priya Kapoor,247,Research,Low,High,3.8,0.0,1,6,9,0.9,3,75,80.7
+2463,Diego Alvarez,247,Research,Low,High,3.8,0.0,0,5,0,0.95,1,82,66.0
+2464,Jordan Reyes,247,Research,Low,High,3.8,0.0,0,4,1,0.92,1,90,69.0
+2465,Marcus Feld,247,Research,Low,High,3.8,0.0,0,7,2,0.76,2,82,65.7
+2466,Sam Liu,247,Research,Low,High,3.8,0.0,0,4,2,0.85,1,82,66.6
+2467,Elena Rostova,247,Research,Low,High,3.8,0.0,0,6,2,0.95,1,100,72.0
+2468,Sarah Jenkins,247,Research,Low,High,3.8,0.0,0,8,3,0.81,3,90,63.9
+2469,David Vance,247,Research,Low,High,3.8,0.0,0,5,2,0.88,2,75,63.4
+2470,Emily Chen,247,Research,Low,High,3.8,0.0,0,3,5,0.91,1,95,64.4
+2471,Alex Morgan,248,Platform,Low,High,3.3,0.0,0,8,0,0.97,3,100,66.1
+2472,Priya Kapoor,248,Platform,Low,High,3.3,0.0,0,6,5,0.85,2,75,67.9
+2473,Diego Alvarez,248,Platform,Low,High,3.3,0.14,0,5,1,0.83,2,82,67.4
+2474,Jordan Reyes,248,Platform,Low,High,3.3,0.0,0,4,2,0.8,2,90,63.4
+2475,Marcus Feld,248,Platform,Low,High,3.3,0.0,1,7,4,0.96,1,82,90.0
+2476,Sam Liu,248,Platform,Low,High,3.3,0.0,0,4,2,0.84,3,82,57.8
+2477,Elena Rostova,248,Platform,Low,High,3.3,0.0,0,6,5,0.89,0,100,75.0
+2478,Sarah Jenkins,248,Platform,Low,High,3.3,0.0,1,8,14,0.95,0,90,99.0
+2479,David Vance,248,Platform,Low,High,3.3,0.0,0,5,1,0.85,2,75,60.0
+2480,Emily Chen,248,Platform,Low,High,3.3,0.0,0,3,1,0.96,2,95,65.0
+2481,Alex Morgan,249,Design System,Medium,Medium,8.0,0.0,0,8,1,0.86,1,100,72.1
+2482,Priya Kapoor,249,Design System,Medium,Medium,8.0,0.14,0,6,4,0.85,3,75,61.2
+2483,Diego Alvarez,249,Design System,Medium,Medium,8.0,0.14,1,5,15,0.86,1,82,95.8
+2484,Jordan Reyes,249,Design System,Medium,Medium,8.0,0.17,0,4,2,0.86,3,90,62.5
+2485,Marcus Feld,249,Design System,Medium,Medium,8.0,0.0,0,7,2,0.76,1,82,69.6
+2486,Sam Liu,249,Design System,Medium,Medium,8.0,0.0,0,4,4,0.77,3,82,53.5
+2487,Elena Rostova,249,Design System,Medium,Medium,8.0,0.0,0,6,2,0.97,3,100,61.7
+2488,Sarah Jenkins,249,Design System,Medium,Medium,8.0,0.0,0,8,1,0.96,1,90,71.9
+2489,David Vance,249,Design System,Medium,Medium,8.0,0.0,0,5,4,0.92,1,75,66.6
+2490,Emily Chen,249,Design System,Medium,Medium,8.0,0.0,0,3,0,0.97,2,95,57.9
+2491,Alex Morgan,250,Growth,Medium,High,6.2,0.0,0,8,1,0.93,3,100,63.0
+2492,Priya Kapoor,250,Growth,Medium,High,6.2,0.0,0,6,5,0.78,1,75,70.4
+2493,Diego Alvarez,250,Growth,Medium,High,6.2,0.0,0,5,2,0.82,1,82,66.9
+2494,Jordan Reyes,250,Growth,Medium,High,6.2,0.17,1,4,5,0.92,1,90,92.0
+2495,Marcus Feld,250,Growth,Medium,High,6.2,0.0,0,7,5,0.88,2,82,69.1
+2496,Sam Liu,250,Growth,Medium,High,6.2,0.0,0,4,0,0.86,3,82,56.7
+2497,Elena Rostova,250,Growth,Medium,High,6.2,0.0,0,6,5,0.8,3,100,60.6
+2498,Sarah Jenkins,250,Growth,Medium,High,6.2,0.0,0,8,5,0.81,0,90,73.8
+2499,David Vance,250,Growth,Medium,High,6.2,0.0,0,5,3,0.78,1,75,65.1
+2500,Emily Chen,250,Growth,Medium,High,6.2,0.0,0,3,2,0.94,3,95,58.7
