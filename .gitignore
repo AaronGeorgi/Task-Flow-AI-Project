@@ -1,18 +1,22 @@
-# Python
+# Python cache
 __pycache__/
 *.py[cod]
 *.pyo
+*.so
 
-# Virtual environment
+# Virtual environments
 venv/
 .venv/
 env/
 ENV/
+env.bak/
+venv.bak/
 
 # SQLite database
 *.db
 *.sqlite
 *.sqlite3
+*.db-journal
 
 # Environment / secrets
 .env
@@ -27,10 +31,43 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Python testing/cache
+# Testing / coverage
 .pytest_cache/
 .coverage
+.coverage.*
 htmlcov/
+.tox/
+.nox/
+.cache/
 
 # Logs
 *.log
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MyPy / type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Ruff
+.ruff_cache/
+
+# Flask
+instance/
+.webassets-cache
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Temporary files
+tempCodeRunnerFile.py
+*.tmp
+*.temp
